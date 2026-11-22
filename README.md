@@ -64,20 +64,11 @@ positives without corresponding recall gains).
 
 | RQ | Question |
 |---|---|
-| **RQ1** | Does schema-aware deterministic pipeline (`C1`) detect more injected
-   faults than a legacy template baseline (`C0_legacy`)? |
-| **RQ2** | Does adding seeded randomized request values (`C1R_randomized`) affect
-   clean-pass reliability or expose additional boundary/value faults without
-   degrading detection rates? |
-| **RQ3** | Does decomposing the testing pipeline into independent planning,
-   generation, validation, and repair roles (`C2_single_llm`, `C3_multi_llm`)
-   improve fault detection or case validity compared with a single monolithic
-   LLM call? |
-| **RQ4** | What is the impact of removing individual pipeline components
-   (planner, validator, repair, schema oracle) on fault detection rates,
-   precision, recall, and F1-score? |
-| **RQ5** | Under what conditions does increasing the number of agents and adding
-   feedback loops improve or degrade REST API fault detection performance? |
+| **RQ1** | Does schema-aware deterministic pipeline (`C1`) detect more injected faults than a legacy template baseline (`C0_legacy`)? |
+| **RQ2** | Does adding seeded randomized request values (`C1R_randomized`) affect clean-pass reliability or expose additional boundary/value faults without degrading detection rates? |
+| **RQ3** | Does decomposing the testing pipeline into independent planning, generation, validation, and repair roles (`C2_single_llm`, `C3_multi_llm`) improve fault detection or case validity compared with a single monolithic LLM call? |
+| **RQ4** | What is the impact of removing individual pipeline components (planner, validator, repair, schema oracle) on fault detection rates, precision, recall, and F1-score? |
+| **RQ5** | Under what conditions does increasing the number of agents and adding feedback loops improve or degrade REST API fault detection performance? |
 
 ---
 
