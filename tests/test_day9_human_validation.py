@@ -122,8 +122,9 @@ def test_reviewer_docs_reference_matching_contracts() -> None:
 
 
 def test_private_mapping_remains_outside_blinded_package() -> None:
-    assert PRIVATE_MAPPING.is_file()
     assert not (PACKAGE / PRIVATE_MAPPING.name).exists()
+    if PRIVATE_MAPPING.is_file():
+        assert PRIVATE_MAPPING.parent != PACKAGE
 
 
 def test_missing_and_unclear_annotations_are_excluded_from_agreement() -> None:

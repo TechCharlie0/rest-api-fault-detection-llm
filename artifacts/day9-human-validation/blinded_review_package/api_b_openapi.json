@@ -1,0 +1,821 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "API-B",
+    "version": "1.0.0",
+    "description": "Blinded reviewer contract for API-B."
+  },
+  "tags": [
+    {
+      "name": "sites",
+      "description": "Campus sites"
+    },
+    {
+      "name": "tickets",
+      "description": "Repair tickets"
+    },
+    {
+      "name": "technicians",
+      "description": "Technician assignments"
+    },
+    {
+      "name": "history",
+      "description": "Ticket event history"
+    }
+  ],
+  "x-workflows": [
+    [
+      "create_ticket",
+      "get_ticket",
+      "cancel_ticket"
+    ],
+    [
+      "create_ticket",
+      "get_ticket",
+      "get_ticket_history"
+    ]
+  ],
+  "x-business-rules": [
+    {
+      "id": "ticket_idempotency",
+      "operation_id": "create_ticket",
+      "description": "Repeating a create with the same Idempotency-Key must return the same ticket id.",
+      "oracle": "idempotent_create"
+    }
+  ],
+  "paths": {
+    "/sites": {
+      "get": {
+        "operationId": "list_sites",
+        "summary": "List campus sites",
+        "tags": [
+          "sites"
+        ],
+        "parameters": [
+          {
+            "name": "region",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "north",
+                "south",
+                "east",
+                "west"
+              ],
+              "example": "north"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50,
+              "example": 20
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Sites",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Site"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid query",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/tickets": {
+      "get": {
+        "operationId": "list_tickets",
+        "summary": "List repair tickets",
+        "tags": [
+          "tickets"
+        ],
+        "parameters": [
+          {
+            "name": "status",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "open",
+                "assigned",
+                "resolved",
+                "cancelled"
+              ],
+              "example": "open"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50,
+              "example": 20
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Tickets",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Ticket"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid query",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "operationId": "create_ticket",
+        "summary": "Create a repair ticket",
+        "tags": [
+          "tickets"
+        ],
+        "security": [
+          {
+            "apiAuth": []
+          }
+        ],
+        "x-techniques": [
+          "functional",
+          "negative",
+          "boundary",
+          "auth",
+          "idempotency"
+        ],
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 64,
+              "example": "api-key-1"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewTicket"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created ticket",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Ticket"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Validation error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Site not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/tickets/{ticket_id}": {
+      "get": {
+        "operationId": "get_ticket",
+        "summary": "Read one repair ticket",
+        "tags": [
+          "tickets"
+        ],
+        "parameters": [
+          {
+            "name": "ticket_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^TK-[0-9]+$",
+              "example": "TK-1001"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Ticket",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Ticket"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "operationId": "cancel_ticket",
+        "summary": "Cancel a repair ticket",
+        "tags": [
+          "tickets"
+        ],
+        "security": [
+          {
+            "apiAuth": []
+          }
+        ],
+        "x-required-role": "dispatcher",
+        "x-techniques": [
+          "functional",
+          "auth",
+          "authz",
+          "stateful"
+        ],
+        "parameters": [
+          {
+            "name": "ticket_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^TK-[0-9]+$",
+              "example": "TK-2001"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Cancelled"
+          },
+          "400": {
+            "description": "Invalid id",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/tickets/{ticket_id}/history": {
+      "get": {
+        "operationId": "get_ticket_history",
+        "summary": "Read the event history of a ticket",
+        "tags": [
+          "history"
+        ],
+        "security": [
+          {
+            "apiAuth": []
+          }
+        ],
+        "x-techniques": [
+          "functional",
+          "negative",
+          "auth"
+        ],
+        "parameters": [
+          {
+            "name": "ticket_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^TK-[0-9]+$",
+              "example": "TK-1001"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Ticket events",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/TicketEvent"
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/technicians/{tech_id}/tickets": {
+      "get": {
+        "operationId": "list_technician_tickets",
+        "summary": "List tickets assigned to a technician",
+        "tags": [
+          "technicians"
+        ],
+        "security": [
+          {
+            "apiAuth": []
+          }
+        ],
+        "x-required-role": "dispatcher",
+        "x-authz": {
+          "model": "owner_or_dispatcher",
+          "owner_field": "assignee"
+        },
+        "x-techniques": [
+          "functional",
+          "negative",
+          "boundary",
+          "auth",
+          "authz"
+        ],
+        "parameters": [
+          {
+            "name": "tech_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^tech-[a-z]+$",
+              "example": "tech-a"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50,
+              "example": 20
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Assigned tickets",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Ticket"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid query",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "apiAuth": {
+        "type": "http",
+        "scheme": "bearer",
+        "bearerFormat": "api-session"
+      }
+    },
+    "schemas": {
+      "Site": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "region"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "example": "site-north-1"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80,
+            "example": "North Hall"
+          },
+          "region": {
+            "type": "string",
+            "enum": [
+              "north",
+              "south",
+              "east",
+              "west"
+            ],
+            "example": "north"
+          }
+        }
+      },
+      "Ticket": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "status",
+          "severity",
+          "owner",
+          "site_id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^TK-[0-9]+$",
+            "example": "TK-1001"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120,
+            "example": "Leaking faucet in Room 204"
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 500,
+            "example": "Water dripping from ceiling fixture"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "open",
+              "assigned",
+              "resolved",
+              "cancelled"
+            ],
+            "example": "open"
+          },
+          "severity": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5,
+            "example": 3
+          },
+          "owner": {
+            "type": "string",
+            "minLength": 1,
+            "example": "reporter-a"
+          },
+          "site_id": {
+            "type": "string",
+            "example": "site-north-1"
+          },
+          "assignee": {
+            "type": "string",
+            "example": "tech-a"
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "example": "2026-11-21T09:00:00Z"
+          }
+        }
+      },
+      "NewTicket": {
+        "type": "object",
+        "required": [
+          "name",
+          "email",
+          "user_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120,
+            "example": "Broken HVAC"
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 500,
+            "example": "Second floor corridor"
+          },
+          "email": {
+            "type": "string",
+            "format": "email",
+            "example": "reporter@example.edu"
+          },
+          "user_id": {
+            "type": "string",
+            "minLength": 1,
+            "example": "reporter-a"
+          }
+        }
+      },
+      "TicketEvent": {
+        "type": "object",
+        "required": [
+          "id",
+          "ticket_id",
+          "status",
+          "at"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "example": "EV-1"
+          },
+          "ticket_id": {
+            "type": "string",
+            "example": "TK-1001"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "open",
+              "assigned",
+              "resolved",
+              "cancelled"
+            ],
+            "example": "open"
+          },
+          "at": {
+            "type": "string",
+            "format": "date-time",
+            "example": "2026-11-21T09:00:00Z"
+          }
+        }
+      },
+      "ApiError": {
+        "type": "object",
+        "required": [
+          "code",
+          "message"
+        ],
+        "properties": {
+          "code": {
+            "type": "string",
+            "enum": [
+              "invalid_query",
+              "validation_error",
+              "unauthorized",
+              "forbidden",
+              "not_found",
+              "conflict",
+              "injected_failure"
+            ],
+            "example": "validation_error"
+          },
+          "message": {
+            "type": "string",
+            "minLength": 1,
+            "example": "name is required"
+          }
+        }
+      }
+    }
+  }
+}
