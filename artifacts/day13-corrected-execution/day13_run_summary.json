@@ -1,0 +1,99 @@
+{
+  "missing_condition_seed_rows": 15,
+  "observed_condition_seed_rows": 21,
+  "run_count": 3,
+  "runs": [
+    {
+      "expected_condition_seeds": 6,
+      "missing_condition_seeds": [],
+      "observed_condition_seeds": 6,
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "state": "complete",
+      "status_counts": {
+        "COMPLETED": 6
+      }
+    },
+    {
+      "expected_condition_seeds": 24,
+      "missing_condition_seeds": [
+        {
+          "condition": "C4_no_planner",
+          "seed": 1
+        },
+        {
+          "condition": "C4_no_planner",
+          "seed": 2
+        },
+        {
+          "condition": "C4_no_planner",
+          "seed": 3
+        },
+        {
+          "condition": "C5_no_validator",
+          "seed": 1
+        },
+        {
+          "condition": "C5_no_validator",
+          "seed": 2
+        },
+        {
+          "condition": "C5_no_validator",
+          "seed": 3
+        },
+        {
+          "condition": "D7_no_repair",
+          "seed": 1
+        },
+        {
+          "condition": "D7_no_repair",
+          "seed": 2
+        },
+        {
+          "condition": "D7_no_repair",
+          "seed": 3
+        },
+        {
+          "condition": "D7_execution_feedback",
+          "seed": 1
+        },
+        {
+          "condition": "D7_execution_feedback",
+          "seed": 2
+        },
+        {
+          "condition": "D7_execution_feedback",
+          "seed": 3
+        },
+        {
+          "condition": "C8_status_oracle",
+          "seed": 1
+        },
+        {
+          "condition": "C8_status_oracle",
+          "seed": 2
+        },
+        {
+          "condition": "C8_status_oracle",
+          "seed": 3
+        }
+      ],
+      "observed_condition_seeds": 9,
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "state": "partial",
+      "status_counts": {
+        "BLOCKED": 3,
+        "COMPLETED": 6
+      }
+    },
+    {
+      "expected_condition_seeds": 6,
+      "missing_condition_seeds": [],
+      "observed_condition_seeds": 6,
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "state": "complete",
+      "status_counts": {
+        "COMPLETED": 6
+      }
+    }
+  ]
+}

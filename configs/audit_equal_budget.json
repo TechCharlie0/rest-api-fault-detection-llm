@@ -1,0 +1,19 @@
+{
+  "name": "agenticapi-audit-equal-budget",
+  "spec_path": "datasets/shop_openapi3.json",
+  "conditions": [
+    "C0_full_oracle",
+    "C1_equal_budget",
+    "C1_full_budget",
+    "C2_equal_budget",
+    "C3_equal_budget"
+  ],
+  "seeds": [1],
+  "output_dir": "artifacts/runs",
+  "max_cases_per_operation": 8,
+  "max_repairs": 2,
+  "max_llm_calls": 60,
+  "max_cost_usd": 1.0,
+  "allow_llm_fallback": false,
+  "notes": "Confound-controlled audit: equal-budget conditions use 15 cases and the full oracle; LLM conditions require a configured provider."
+}

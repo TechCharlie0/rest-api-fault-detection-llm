@@ -17,6 +17,7 @@ from agenticapi.config import Settings
 from agenticapi.llm import (
     GENERATION_SCHEMA,
     PLANNING_SCHEMA,
+    REPAIR_SCHEMA,
     SCHEMAS,
     TASK_PROMPTS,
     DeterministicProvider,
@@ -357,6 +358,46 @@ def test_generation_schema_requires_core_case_fields() -> None:
     with pytest.raises(jsonschema.ValidationError):
         jsonschema.validate(
             {"cases": [{"operation_id": "get_pet", "technique": "functional"}]},
+            GENERATION_SCHEMA,
+        )
+
+
+def test_generation_and_repair_schemas_bound_loop_prone_arrays() -> None:
+    generation_case = GENERATION_SCHEMA["properties"]["cases"]["items"]
+    assert generation_case["properties"]["assertions"]["maxItems"] == 3
+    assert generation_case["properties"]["oracle_rules"]["maxItems"] == 2
+    assert generation_case["properties"]["steps"]["maxItems"] == 2
+    repair_case = REPAIR_SCHEMA["properties"]["cases"]["items"]
+    assert repair_case["properties"]["assertions"]["maxItems"] == 3
+    assert repair_case["properties"]["oracle_rules"]["maxItems"] == 2
+    assert REPAIR_SCHEMA["properties"]["cases"]["maxItems"] == 12
+    assert GENERATION_SCHEMA["additionalProperties"] is False
+    assert REPAIR_SCHEMA["additionalProperties"] is False
+    assert generation_case["properties"]["description"]["maxLength"] <= 80
+    assertion = generation_case["properties"]["assertions"]["items"]
+    assert set(assertion["properties"]["kind"]["enum"]) == {
+        "status", "schema", "json_path", "header", "same_as_step"
+    }
+    assert assertion["additionalProperties"] is False
+    assert "object" not in assertion["properties"]["expected"]["type"]
+    step = generation_case["properties"]["steps"]["items"]
+    assert step["properties"]["body"]["additionalProperties"] is False
+    with pytest.raises(jsonschema.ValidationError):
+        jsonschema.validate(
+            {
+                "cases": [
+                    {
+                        "case_id": "c1",
+                        "operation_id": "get_pet",
+                        "technique": "functional",
+                        "steps": [{"method": "GET", "path": "/pet/1"}],
+                        "assertions": [
+                            {"kind": "status", "expected": 200} for _ in range(4)
+                        ],
+                        "expected_status": 200,
+                    }
+                ]
+            },
             GENERATION_SCHEMA,
         )
 

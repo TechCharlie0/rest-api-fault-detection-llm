@@ -85,16 +85,27 @@ class PlannerAgent(BaseAgent):
 
     def run(self, context: AgentContext, analysis: SpecAnalysis) -> TestPlan:
         started = time.perf_counter()
+        feedback = context.extra.get("execution_feedback") or {}
+        failed_operations = {
+            str(item)
+            for item in (feedback.get("operation_ids") or [])
+            if isinstance(item, str)
+        }
         items: list[TestPlanItem] = []
         for op in context.spec.operations:
             techniques = _infer_techniques(context, op)
+            priority = analysis.risk_by_operation.get(op.operation_id, 0)
+            rationale = "deterministic heuristic from method, parameters, auth, graph degree, and declared rules"
+            if op.operation_id in failed_operations:
+                priority += 1000
+                rationale = "reprioritized from clean execution feedback"
             items.append(
                 TestPlanItem(
                     operation_id=op.operation_id,
                     techniques=techniques,
-                    priority=analysis.risk_by_operation.get(op.operation_id, 0),
+                    priority=priority,
                     max_cases=max(1, context.config.max_cases_per_operation),
-                    rationale="deterministic heuristic from method, parameters, auth, graph degree, and declared rules",
+                    rationale=rationale,
                 )
             )
         plan = TestPlan(items=items, generated_by="deterministic")
@@ -121,6 +132,7 @@ class PlannerAgent(BaseAgent):
                     "business_rules": context.spec.extensions.get(
                         "x-agenticapi-business-rules", []
                     ),
+                    "execution_feedback": feedback,
                 },
             )
             if response.parsed and isinstance(response.parsed, dict):

@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "status": "complete_with_disclosed_exception",
+    "day10_outputs": 7,
+    "new_source_files": 1,
+    "baseline_head": "bd84d12c86149061cb88d1f1447b55cabcf2385d",
+    "branch": "main",
+    "disclosed_exception": "Ruff cache entry .ruff_cache/0.14.6/14780313363954777744 changed; no research artifact, source, dataset, annotation, report or historical experiment file changed."
+  },
+  "checks": [
+    {
+      "name": "py_compile",
+      "result": "PASS",
+      "detail": "scripts/day10_statistical_analysis.py compiles."
+    },
+    {
+      "name": "pytest",
+      "result": "PASS",
+      "detail": "123 passed in 13.02s."
+    },
+    {
+      "name": "ruff",
+      "result": "PASS",
+      "detail": "ruff check agenticapi scripts tests: All checks passed."
+    },
+    {
+      "name": "mypy",
+      "result": "PASS",
+      "detail": "mypy agenticapi: Success, no issues found in 56 source files."
+    },
+    {
+      "name": "secret_scan",
+      "result": "PASS",
+      "detail": "scripts/check_secrets.py: no credential-like strings found in scanned files."
+    },
+    {
+      "name": "dataset_hashes",
+      "result": "PASS",
+      "detail": "3 dataset SHA-256 values match baseline."
+    },
+    {
+      "name": "historical_hashes",
+      "result": "PASS",
+      "detail": "12 dataset and experiment hashes match baseline using find/sort/sha256sum method."
+    },
+    {
+      "name": "canonical_inventory",
+      "result": "PASS",
+      "detail": "246 expected and 246 observed completed per-seed condition records; 0 missing, 0 duplicates, 0 non-completed."
+    },
+    {
+      "name": "manifest_no_overwrite",
+      "result": "PARTIAL",
+      "detail": "19494 of 19495 pre-existing files unchanged; 0 missing; 1 changed file is Ruff cache .ruff_cache/0.14.6/14780313363954777744."
+    },
+    {
+      "name": "reproducibility",
+      "result": "PASS",
+      "detail": "Rerun to /tmp/day10-repro.XIJ5Xd produced byte-identical outputs to artifacts/day10-statistical-analysis."
+    },
+    {
+      "name": "git_state",
+      "result": "PASS",
+      "detail": "HEAD bd84d12c86149061cb88d1f1447b55cabcf2385d, branch main, 10142 status entries: 27 modified, 10115 untracked, 0 deleted; 8 new entries are the Day 10 script, six analysis outputs and this verification record."
+    }
+  ]
+}

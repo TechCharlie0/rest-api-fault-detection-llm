@@ -1,0 +1,11 @@
+condition,seed,status,provider,is_llm,cases_generated,cases_valid,cases_executed,max_cases_total,max_cases_per_operation,audit_group,oracle_variant,pass_rate,valid_test_rate,clean_false_alarm_rate,faults_detected,faults_no_opportunity,fault_detection_rate,fault_detection_rate_with_opportunity,precision,recall,f1,accuracy,repair_attempted,repair_llm_repaired,execution_feedback_requested,execution_feedback_applied,execution_feedback_events,execution_feedback_adaptations,coverage_operation,coverage_technique,llm_calls,prompt_tokens,completion_tokens,cost_usd,duration_seconds,errors
+C3_multi_llm,1,COMPLETED,ollama,True,7,4,4,7,1,core,canonical,1.0,1.0,0.0,0,6,0.0,0.0,0.0,0.0,0.0,0.0,3,0,True,False,0,0,0.5714285714285714,0.125,4,4633,2317,,255.8235,
+C3_multi_llm,2,COMPLETED,ollama,True,7,4,4,7,1,core,canonical,1.0,1.0,0.0,0,6,0.0,0.0,0.0,0.0,0.0,0.0,3,0,True,False,0,0,0.5714285714285714,0.125,4,4633,2317,,263.0428,
+C3_multi_llm,3,COMPLETED,ollama,True,7,4,4,7,1,core,canonical,1.0,1.0,0.0,0,6,0.0,0.0,0.0,0.0,0.0,0.0,3,0,True,False,0,0,0.5714285714285714,0.125,4,4633,2317,,219.2001,
+C3_multi_llm,4,COMPLETED,ollama,True,7,4,4,7,1,core,canonical,1.0,1.0,0.0,0,6,0.0,0.0,0.0,0.0,0.0,0.0,3,0,True,False,0,0,0.5714285714285714,0.125,4,4633,2317,,218.1159,
+C3_multi_llm,5,COMPLETED,ollama,True,7,4,4,7,1,core,canonical,1.0,1.0,0.0,0,6,0.0,0.0,0.0,0.0,0.0,0.0,3,0,True,False,0,0,0.5714285714285714,0.125,4,4633,2317,,242.0778,
+C3_multi_llm,6,COMPLETED,ollama,True,7,4,4,7,1,core,canonical,1.0,1.0,0.0,0,6,0.0,0.0,0.0,0.0,0.0,0.0,3,0,True,False,0,0,0.5714285714285714,0.125,4,4633,2317,,260.2823,
+C3_multi_llm,7,COMPLETED,ollama,True,7,4,4,7,1,core,canonical,1.0,1.0,0.0,0,6,0.0,0.0,0.0,0.0,0.0,0.0,3,0,True,False,0,0,0.5714285714285714,0.125,4,4633,2317,,257.5493,
+C3_multi_llm,8,COMPLETED,ollama,True,7,4,4,7,1,core,canonical,1.0,1.0,0.0,0,6,0.0,0.0,0.0,0.0,0.0,0.0,3,0,True,False,0,0,0.5714285714285714,0.125,4,4633,2317,,257.9882,
+C3_multi_llm,9,COMPLETED,ollama,True,7,4,4,7,1,core,canonical,1.0,1.0,0.0,0,6,0.0,0.0,0.0,0.0,0.0,0.0,3,0,True,False,0,0,0.5714285714285714,0.125,4,4633,2317,,258.1168,
+C3_multi_llm,10,COMPLETED,ollama,True,7,4,4,7,1,core,canonical,1.0,1.0,0.0,0,6,0.0,0.0,0.0,0.0,0.0,0.0,3,0,True,False,0,0,0.5714285714285714,0.125,4,4633,2317,,257.5902,

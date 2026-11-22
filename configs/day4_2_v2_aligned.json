@@ -1,0 +1,15 @@
+{
+  "name": "day4-2-v2-aligned",
+  "spec_path": "datasets/shop_openapi3_v2.json",
+  "conditions": [
+    "C1_schema"
+  ],
+  "seeds": [1],
+  "output_dir": "artifacts/day4-2-v2-aligned",
+  "max_cases_per_operation": 8,
+  "max_repairs": 2,
+  "max_llm_calls": 60,
+  "max_cost_usd": 0.0,
+  "allow_llm_fallback": false,
+  "notes": "Day 4.2 isolated rerun after aligning v2 Order.id/product_id to string, steering create_order negative mutation to quantity, and sending non-binary multipart text fields; artifacts/day4 and artifacts/day4-1-v2-aligned remain untouched."
+}

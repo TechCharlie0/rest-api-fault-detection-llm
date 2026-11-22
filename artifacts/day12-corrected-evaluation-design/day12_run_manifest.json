@@ -1,0 +1,81 @@
+{
+  "design_id": "day12-corrected-evaluation-v1",
+  "created_from_head": "bd84d12c86149061cb88d1f1447b55cabcf2385d",
+  "approved_methodology": {
+    "generation_accounting": "max_cases_total bounds deduplicated base cases; feedback is separately accounted and may exceed the base budget; repair replacements do not consume another base slot; no C0-specific exception.",
+    "ground_truth": "Tri-state True/False/None; unresolved evidence is excluded from binary denominators; zero comparable denominator yields None; oracle_gap remains GT True and oracle not detected."
+  },
+  "datasets": [
+    {
+      "path": "datasets/shop_openapi3_v2.json",
+      "mock_server": "shop",
+      "sha256": "cb105d2b393f062153910b6b97e003e9fa45f47ec205ecab31a9b79917fc3f9b",
+      "role": "corrected Shop v2 primary dataset"
+    },
+    {
+      "path": "datasets/deskops_openapi3.json",
+      "mock_server": "deskops",
+      "sha256": "7a8b3147f77a55962a84d6a2143a32d20909d15c06d65a40c3843705fface5b6",
+      "role": "corrected second-domain robustness dataset"
+    }
+  ],
+  "configs": [
+    "day12_corrected_shop_v2.json",
+    "day12_corrected_deskops.json",
+    "day12_corrected_deterministic_shop_v2.json"
+  ],
+  "seeds": [1, 2, 3],
+  "base_budget": {
+    "max_cases_total": 7,
+    "max_cases_per_operation": 1,
+    "feedback_policy": "separately accounted; not clipped by base budget",
+    "comparability_statement": "This is not an equal-total-execution-budget comparison."
+  },
+  "comparable_groups": [
+    {
+      "group": "deterministic_generation",
+      "conditions": ["C1_schema", "C1R_randomized"],
+      "question": "Does seeded value randomization change deterministic schema-pipeline outcomes under the same base budget and full oracle?"
+    },
+    {
+      "group": "llm_baseline_vs_single_variable_ablations",
+      "conditions": ["C3_multi_llm", "C4_no_planner", "C5_no_validator", "D7_no_repair", "D7_execution_feedback"],
+      "question": "How do planner, validator, repair, and execution-feedback changes affect outcomes relative to C3_multi_llm?"
+    },
+    {
+      "group": "measurement_ablation",
+      "conditions": ["C8_status_oracle"],
+      "question": "How does status-only oracle scoring change measured outcomes? Do not combine with pipeline-ablation causal claims."
+    },
+    {
+      "group": "cross_domain_robustness",
+      "conditions": ["C1_schema", "C1R_randomized", "C3_multi_llm", "C4_no_planner", "C5_no_validator", "D7_no_repair", "D7_execution_feedback", "C8_status_oracle"],
+      "question": "Are directional patterns stable across Shop v2 and DeskOps? Treat as robustness, not independent human replication."
+    }
+  ],
+  "excluded_conditions": [
+    {"id": "C6_no_execution_feedback", "reason": "runtime no-op"},
+    {"id": "C7_no_repair", "reason": "changes repair and feedback together"},
+    {"id": "C0_legacy", "reason": "legacy oracle and case-count confound"},
+    {"id": "C0_full_oracle", "reason": "legacy generation path with separate oracle-control purpose"},
+    {"id": "C9_oracle_status_only", "reason": "oracle-defect condition from a different design"},
+    {"id": "C10_oracle_too_strong", "reason": "oracle-defect condition from a different design"},
+    {"id": "C11_oracle_auth_blind", "reason": "oracle-defect condition from a different design"},
+    {"id": "C12_oracle_state_blind", "reason": "oracle-defect condition from a different design"},
+    {"id": "C13_oracle_false_positive_bias", "reason": "oracle-defect condition from a different design"}
+  ],
+  "metrics": {
+    "per_condition": ["fault_detection_rate", "fault_detection_rate_with_opportunity", "pass_rate", "case_budget", "ground_truth"],
+    "required_audits": ["base_cases_after_cap", "feedback_added_cases", "feedback_executed_cases", "final_executable_cases", "unresolved_case_pairs", "unresolved_fault_count", "ground_truth_comparable_cases"],
+    "inference_policy": "Descriptive statistics only unless an independently sampled design justifies inference."
+  },
+  "execution_policy": {
+    "provider": "local Ollama only via AGENTICAPI_LLM_PROVIDER=ollama",
+    "model": "qwen2.5:1.5b if available locally",
+    "paid_api": false,
+    "production_requests": false,
+    "fallback": false,
+    "output_root": "artifacts/day13-corrected-execution/runs",
+    "run_directory_rule": "unique UTC-stamped label per config; never reuse or overwrite an existing run directory"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "day12-corrected-deterministic-shop-v2",
+  "spec_path": "datasets/shop_openapi3_v2.json",
+  "mock_server": "shop",
+  "conditions": ["C1_schema", "C1R_randomized"],
+  "seeds": [1, 2, 3],
+  "output_dir": "artifacts/day13-corrected-execution/runs/shop_v2_deterministic",
+  "max_cases_per_operation": 1,
+  "max_cases_total": 7,
+  "max_repairs": 2,
+  "pytest_timeout_seconds": 180,
+  "llm_timeout_seconds": 60,
+  "max_llm_calls": 0,
+  "max_cost_usd": 0.0,
+  "allow_llm_fallback": false,
+  "llm_provider": "ollama",
+  "llm_model": "qwen2.5:1.5b",
+  "notes": "Day12 deterministic-only fallback design. It requires no LLM provider and can still exercise Day11.3 accounting and tri-state GT when local Ollama is unavailable."
+}

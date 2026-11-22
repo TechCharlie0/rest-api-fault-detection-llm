@@ -1,0 +1,313 @@
+{
+  "conditions": [
+    "C1_schema",
+    "C1R_randomized",
+    "C3_multi_llm",
+    "C4_no_planner",
+    "C5_no_validator",
+    "D7_no_repair",
+    "D7_execution_feedback",
+    "C8_status_oracle"
+  ],
+  "config": {
+    "allow_llm_fallback": false,
+    "condition_id": "",
+    "conditions": [
+      "C1_schema",
+      "C1R_randomized",
+      "C3_multi_llm",
+      "C4_no_planner",
+      "C5_no_validator",
+      "D7_no_repair",
+      "D7_execution_feedback",
+      "C8_status_oracle"
+    ],
+    "fault_ids": [],
+    "llm_model": "qwen2.5:1.5b",
+    "llm_provider": "ollama",
+    "llm_timeout_seconds": 180,
+    "max_cases_per_operation": 1,
+    "max_cases_total": 7,
+    "max_cost_usd": 0.0,
+    "max_llm_calls": 60,
+    "max_repairs": 2,
+    "mock_server": "deskops",
+    "name": "day8-second-dataset",
+    "notes": "Day 8 independent second-dataset replication on the DeskOps Facilities Repair API (7 operations, L01-L06 fault catalogue). Same 7-case shared ceiling and seeds 1-10 as Day 7. C1_schema and C1R_randomized are deterministic references; C3_multi_llm is the unchanged baseline; C4_no_planner, C5_no_validator, C8_status_oracle, D7_no_repair and D7_execution_feedback repeat the Day 7 single-variable ablations. C6_no_execution_feedback and C7_no_repair remain excluded as invalid/confounded. Local Ollama qwen2.5:1.5b only, fallback disabled.",
+    "output_dir": "artifacts/day8-second-dataset",
+    "pytest_timeout_seconds": 180,
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "spec_path": "datasets/deskops_openapi3.json"
+  },
+  "faults": [
+    {
+      "activation": {
+        "injected_status": 500,
+        "resource_id": "TK-1001"
+      },
+      "category": "status",
+      "description": "GET /tickets/{ticket_id} returns HTTP 500 instead of 200 for the seeded ticket.",
+      "expected_behavior": "A valid ticket read must return HTTP 200.",
+      "fault_id": "L01",
+      "ground_truth": {
+        "detectable_by": [
+          "status assertion"
+        ]
+      },
+      "location": "response.status",
+      "method": "GET",
+      "operation_id": "get_ticket",
+      "path": "/tickets/{ticket_id}"
+    },
+    {
+      "activation": {
+        "field": "severity",
+        "injected_type": "string"
+      },
+      "category": "schema",
+      "description": "GET /tickets returns severity as a string instead of an integer.",
+      "expected_behavior": "severity must be an integer between 1 and 5.",
+      "fault_id": "L02",
+      "ground_truth": {
+        "detectable_by": [
+          "response schema validation"
+        ]
+      },
+      "location": "response.body[0].severity",
+      "method": "GET",
+      "operation_id": "list_tickets",
+      "path": "/tickets"
+    },
+    {
+      "activation": {
+        "bypass": "missing_token"
+      },
+      "category": "auth",
+      "description": "GET /tickets/{ticket_id}/history allows an anonymous request.",
+      "expected_behavior": "missing credentials must return HTTP 401.",
+      "fault_id": "L03",
+      "ground_truth": {
+        "detectable_by": [
+          "authentication test"
+        ]
+      },
+      "location": "request.authorization",
+      "method": "GET",
+      "operation_id": "get_ticket_history",
+      "path": "/tickets/{ticket_id}/history"
+    },
+    {
+      "activation": {
+        "cross_user": "tech-b",
+        "resource_id": "tech-a"
+      },
+      "category": "authz",
+      "description": "GET /technicians/{tech_id}/tickets allows a non-owner to read another technician's tickets.",
+      "expected_behavior": "a non-owner must receive HTTP 403.",
+      "fault_id": "L04",
+      "ground_truth": {
+        "detectable_by": [
+          "authorization test"
+        ]
+      },
+      "location": "request.authorization",
+      "method": "GET",
+      "operation_id": "list_technician_tickets",
+      "path": "/technicians/{tech_id}/tickets"
+    },
+    {
+      "activation": {
+        "state_inconsistency": "cancelled_but_readable"
+      },
+      "category": "state",
+      "description": "DELETE /tickets/{ticket_id} succeeds but a later GET still returns the cancelled ticket.",
+      "expected_behavior": "after a successful cancel, GET must return HTTP 404.",
+      "fault_id": "L05",
+      "ground_truth": {
+        "detectable_by": [
+          "stateful cancel-then-read test"
+        ]
+      },
+      "location": "resource.state",
+      "method": "DELETE",
+      "operation_id": "cancel_ticket",
+      "path": "/tickets/{ticket_id}"
+    },
+    {
+      "activation": {
+        "duplicate": true,
+        "header": "Idempotency-Key"
+      },
+      "category": "idempotency",
+      "description": "POST /tickets ignores Idempotency-Key and creates tickets with different ids.",
+      "expected_behavior": "the same Idempotency-Key must return the same ticket id.",
+      "fault_id": "L06",
+      "ground_truth": {
+        "detectable_by": [
+          "idempotency state test"
+        ]
+      },
+      "location": "request.headers.Idempotency-Key",
+      "method": "POST",
+      "operation_id": "create_ticket",
+      "path": "/tickets"
+    }
+  ],
+  "graph": {
+    "auth_edges": 0,
+    "auth_protected_operations": 4,
+    "avg_schema_depth": 1.0,
+    "declared_workflows": 2,
+    "definitions": {
+      "auth_edges": "Number of login-to-protected-operation edges.",
+      "declared_workflows": "Number of x-agenticapi-workflows sequences in the specification.",
+      "max_operation_in_degree": "Maximum number of incoming dependency edges for an operation.",
+      "max_operation_out_degree": "Maximum number of outgoing dependency edges for an operation.",
+      "max_schema_depth": "Maximum number of schema-reference hops from a named schema.",
+      "operation_edges": "Number of distinct operation dependency edges (CRUD, auth, workflow).",
+      "schema_edges": "Number of distinct schema-to-schema $ref dependencies.",
+      "schema_nodes": "Number of named schemas in the specification."
+    },
+    "max_operation_in_degree": 4,
+    "max_operation_out_degree": 4,
+    "max_schema_depth": 1,
+    "operation_edges": 8,
+    "operation_nodes": 7,
+    "schema_edges": 0,
+    "schema_nodes": 5
+  },
+  "manifest": {
+    "code": {
+      "source_root": "<repo-root>",
+      "source_sha256": "738e334544ac19e03508d8e9c52542acfb4b952172ce8d415dcce0b485dfc5ff"
+    },
+    "conditions": [
+      "C1_schema",
+      "C1R_randomized",
+      "C3_multi_llm",
+      "C4_no_planner",
+      "C5_no_validator",
+      "D7_no_repair",
+      "D7_execution_feedback",
+      "C8_status_oracle"
+    ],
+    "config": {
+      "allow_llm_fallback": false,
+      "condition_id": "",
+      "conditions": [
+        "C1_schema",
+        "C1R_randomized",
+        "C3_multi_llm",
+        "C4_no_planner",
+        "C5_no_validator",
+        "D7_no_repair",
+        "D7_execution_feedback",
+        "C8_status_oracle"
+      ],
+      "fault_ids": [],
+      "llm_model": "qwen2.5:1.5b",
+      "llm_provider": "ollama",
+      "llm_timeout_seconds": 180,
+      "max_cases_per_operation": 1,
+      "max_cases_total": 7,
+      "max_cost_usd": 0.0,
+      "max_llm_calls": 60,
+      "max_repairs": 2,
+      "mock_server": "deskops",
+      "name": "day8-second-dataset",
+      "notes": "Day 8 independent second-dataset replication on the DeskOps Facilities Repair API (7 operations, L01-L06 fault catalogue). Same 7-case shared ceiling and seeds 1-10 as Day 7. C1_schema and C1R_randomized are deterministic references; C3_multi_llm is the unchanged baseline; C4_no_planner, C5_no_validator, C8_status_oracle, D7_no_repair and D7_execution_feedback repeat the Day 7 single-variable ablations. C6_no_execution_feedback and C7_no_repair remain excluded as invalid/confounded. Local Ollama qwen2.5:1.5b only, fallback disabled.",
+      "output_dir": "artifacts/day8-second-dataset",
+      "pytest_timeout_seconds": 180,
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "spec_path": "datasets/deskops_openapi3.json"
+    },
+    "created_at": "2026-11-21T12:50:27.662836+00:00",
+    "dataset": {
+      "openapi_version": "3.0.3",
+      "operations": 7,
+      "path": "<repo-root>/datasets/deskops_openapi3.json",
+      "sha256": "7a8b3147f77a55962a84d6a2143a32d20909d15c06d65a40c3843705fface5b6",
+      "title": "DeskOps Facilities Repair API"
+    },
+    "environment": {
+      "cpu_count": 4,
+      "cpu_model": "Intel(R) Core(TM) i3-10110U CPU @ 2.10GHz",
+      "machine": "x86_64",
+      "memory_gb": 7.51,
+      "packages": {
+        "jsonschema": "4.26.0",
+        "requests": "2.32.5"
+      },
+      "platform": "Linux-6.19.10-300.fc44.x86_64-x86_64-with-glibc2.43",
+      "python": "3.14.3"
+    },
+    "llm": {
+      "base_url": "http://localhost:11434",
+      "model": "qwen2.5:1.5b",
+      "num_ctx": 8192,
+      "num_predict": 5120,
+      "ollama": {
+        "available_models": [
+          "qwen2.5:1.5b"
+        ],
+        "version": "0.40.16"
+      },
+      "provider": "ollama",
+      "temperature": 0.0
+    },
+    "prompt_schema": {
+      "prompts_sha256": "dd1bfca05ffd7eaa85deb174a7b607809b69a294f3aa0717b464ff17d81d10c8",
+      "schemas_sha256": "7571c179693d523fdf6ba1565302a2e912b7bf4c74db5ebc5bd8054a7b4f4e6b"
+    },
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "mock_server": "deskops",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "spec": "datasets/deskops_openapi3.json",
+  "spec_title": "DeskOps Facilities Repair API",
+  "spec_version": "3.0.3"
+}

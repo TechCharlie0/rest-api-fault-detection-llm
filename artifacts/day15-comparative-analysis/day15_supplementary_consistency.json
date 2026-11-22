@@ -1,0 +1,114 @@
+{
+  "comparisons": [
+    {
+      "all_fields_match": true,
+      "condition": "C1R_randomized",
+      "domain": "shop_v2",
+      "matching_fields": {
+        "comparable_faults": true,
+        "f1": true,
+        "fault_detection_rate_with_opportunity": true,
+        "final_executable_cases": true,
+        "operation_coverage": true,
+        "oracle_gap_rate": true,
+        "precision": true,
+        "recall": true,
+        "unresolved_fault_count": true,
+        "valid_test_rate": true
+      },
+      "seed": 1
+    },
+    {
+      "all_fields_match": true,
+      "condition": "C1R_randomized",
+      "domain": "shop_v2",
+      "matching_fields": {
+        "comparable_faults": true,
+        "f1": true,
+        "fault_detection_rate_with_opportunity": true,
+        "final_executable_cases": true,
+        "operation_coverage": true,
+        "oracle_gap_rate": true,
+        "precision": true,
+        "recall": true,
+        "unresolved_fault_count": true,
+        "valid_test_rate": true
+      },
+      "seed": 2
+    },
+    {
+      "all_fields_match": true,
+      "condition": "C1R_randomized",
+      "domain": "shop_v2",
+      "matching_fields": {
+        "comparable_faults": true,
+        "f1": true,
+        "fault_detection_rate_with_opportunity": true,
+        "final_executable_cases": true,
+        "operation_coverage": true,
+        "oracle_gap_rate": true,
+        "precision": true,
+        "recall": true,
+        "unresolved_fault_count": true,
+        "valid_test_rate": true
+      },
+      "seed": 3
+    },
+    {
+      "all_fields_match": true,
+      "condition": "C1_schema",
+      "domain": "shop_v2",
+      "matching_fields": {
+        "comparable_faults": true,
+        "f1": true,
+        "fault_detection_rate_with_opportunity": true,
+        "final_executable_cases": true,
+        "operation_coverage": true,
+        "oracle_gap_rate": true,
+        "precision": true,
+        "recall": true,
+        "unresolved_fault_count": true,
+        "valid_test_rate": true
+      },
+      "seed": 1
+    },
+    {
+      "all_fields_match": true,
+      "condition": "C1_schema",
+      "domain": "shop_v2",
+      "matching_fields": {
+        "comparable_faults": true,
+        "f1": true,
+        "fault_detection_rate_with_opportunity": true,
+        "final_executable_cases": true,
+        "operation_coverage": true,
+        "oracle_gap_rate": true,
+        "precision": true,
+        "recall": true,
+        "unresolved_fault_count": true,
+        "valid_test_rate": true
+      },
+      "seed": 2
+    },
+    {
+      "all_fields_match": true,
+      "condition": "C1_schema",
+      "domain": "shop_v2",
+      "matching_fields": {
+        "comparable_faults": true,
+        "f1": true,
+        "fault_detection_rate_with_opportunity": true,
+        "final_executable_cases": true,
+        "operation_coverage": true,
+        "oracle_gap_rate": true,
+        "precision": true,
+        "recall": true,
+        "unresolved_fault_count": true,
+        "valid_test_rate": true
+      },
+      "seed": 3
+    }
+  ],
+  "rule": "Supplementary completed rows from partial LLM config compared with primary deterministic rows by domain, condition, and seed; not pooled.",
+  "status": "PASS"
+}

@@ -1,0 +1,4449 @@
+{
+  "canonical_dataset_sha256": "4a1d500a6203521748be0972bd78505bcd4483fb252c475f0c583e386941f74b",
+  "conditions": {
+    "C0_legacy": {
+      "case_budget": {
+        "audit_group": "core",
+        "max_cases_per_operation": 1,
+        "max_cases_total": 7,
+        "oracle_variant": "canonical"
+      },
+      "completed": 10,
+      "cost_usd_values": [
+        null
+      ],
+      "errors": [],
+      "fault_sets_observed": [
+        []
+      ],
+      "opportunity_sets_observed": [
+        [
+          "create_order",
+          "create_product",
+          "create_user",
+          "health",
+          "list_orders",
+          "list_products",
+          "list_users"
+        ]
+      ],
+      "oracle_mode": [
+        "legacy"
+      ],
+      "per_seed": [
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C0_legacy",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 0,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "legacy",
+          "precision": 0.0,
+          "prompt_tokens": 0,
+          "recall": 0.0,
+          "runtime_seconds": 0.2201,
+          "seed": 1,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C0_legacy",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 0,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "legacy",
+          "precision": 0.0,
+          "prompt_tokens": 0,
+          "recall": 0.0,
+          "runtime_seconds": 0.2176,
+          "seed": 2,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C0_legacy",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 0,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "legacy",
+          "precision": 0.0,
+          "prompt_tokens": 0,
+          "recall": 0.0,
+          "runtime_seconds": 0.2157,
+          "seed": 3,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C0_legacy",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 0,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "legacy",
+          "precision": 0.0,
+          "prompt_tokens": 0,
+          "recall": 0.0,
+          "runtime_seconds": 0.2228,
+          "seed": 4,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C0_legacy",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 0,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "legacy",
+          "precision": 0.0,
+          "prompt_tokens": 0,
+          "recall": 0.0,
+          "runtime_seconds": 0.2171,
+          "seed": 5,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C0_legacy",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 0,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "legacy",
+          "precision": 0.0,
+          "prompt_tokens": 0,
+          "recall": 0.0,
+          "runtime_seconds": 0.2221,
+          "seed": 6,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C0_legacy",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 0,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "legacy",
+          "precision": 0.0,
+          "prompt_tokens": 0,
+          "recall": 0.0,
+          "runtime_seconds": 0.2196,
+          "seed": 7,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C0_legacy",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 0,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "legacy",
+          "precision": 0.0,
+          "prompt_tokens": 0,
+          "recall": 0.0,
+          "runtime_seconds": 0.2195,
+          "seed": 8,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C0_legacy",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 0,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "legacy",
+          "precision": 0.0,
+          "prompt_tokens": 0,
+          "recall": 0.0,
+          "runtime_seconds": 0.2187,
+          "seed": 9,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C0_legacy",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 0,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "legacy",
+          "precision": 0.0,
+          "prompt_tokens": 0,
+          "recall": 0.0,
+          "runtime_seconds": 0.2195,
+          "seed": 10,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        }
+      ],
+      "runs": 10,
+      "statuses": [
+        "COMPLETED"
+      ],
+      "summary": {
+        "applicable_faults": {
+          "distinct_values": [
+            6.0
+          ],
+          "max": 6.0,
+          "mean": 6.0,
+          "median": 6.0,
+          "min": 6.0,
+          "stdev_sample": 0.0
+        },
+        "clean_error": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "clean_fail": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "clean_false_alarm_rate": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "clean_pass": {
+          "distinct_values": [
+            7.0
+          ],
+          "max": 7.0,
+          "mean": 7.0,
+          "median": 7.0,
+          "min": 7.0,
+          "stdev_sample": 0.0
+        },
+        "clean_pass_rate": {
+          "distinct_values": [
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "stdev_sample": 0.0
+        },
+        "completion_tokens": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "detection_rate": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "detection_rate_with_opportunity": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "executed": {
+          "distinct_values": [
+            7.0
+          ],
+          "max": 7.0,
+          "mean": 7.0,
+          "median": 7.0,
+          "min": 7.0,
+          "stdev_sample": 0.0
+        },
+        "f1": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "fault_opportunity_rate": {
+          "distinct_values": [
+            0.1667
+          ],
+          "max": 0.1667,
+          "mean": 0.1667,
+          "median": 0.1667,
+          "min": 0.1667,
+          "stdev_sample": 0.0
+        },
+        "faults_detected": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "faults_no_opportunity": {
+          "distinct_values": [
+            5.0
+          ],
+          "max": 5.0,
+          "mean": 5.0,
+          "median": 5.0,
+          "min": 5.0,
+          "stdev_sample": 0.0
+        },
+        "generated": {
+          "distinct_values": [
+            7.0
+          ],
+          "max": 7.0,
+          "mean": 7.0,
+          "median": 7.0,
+          "min": 7.0,
+          "stdev_sample": 0.0
+        },
+        "llm_calls": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "precision": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "prompt_tokens": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "recall": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "runtime_seconds": {
+          "distinct_values": [
+            0.2157,
+            0.2171,
+            0.2176,
+            0.2187,
+            0.2195,
+            0.2196,
+            0.2201,
+            0.2221,
+            0.2228
+          ],
+          "max": 0.2228,
+          "mean": 0.2193,
+          "median": 0.2195,
+          "min": 0.2157,
+          "stdev_sample": 0.0022
+        },
+        "unique_operations": {
+          "distinct_values": [
+            7.0
+          ],
+          "max": 7.0,
+          "mean": 7.0,
+          "median": 7.0,
+          "min": 7.0,
+          "stdev_sample": 0.0
+        },
+        "valid": {
+          "distinct_values": [
+            7.0
+          ],
+          "max": 7.0,
+          "mean": 7.0,
+          "median": 7.0,
+          "min": 7.0,
+          "stdev_sample": 0.0
+        }
+      }
+    },
+    "C1R_randomized": {
+      "case_budget": {
+        "audit_group": "core",
+        "max_cases_per_operation": 1,
+        "max_cases_total": 7,
+        "oracle_variant": "canonical"
+      },
+      "completed": 10,
+      "cost_usd_values": [
+        null
+      ],
+      "errors": [],
+      "fault_sets_observed": [
+        [
+          "F12"
+        ]
+      ],
+      "opportunity_sets_observed": [
+        [
+          "create_order",
+          "create_product",
+          "create_user",
+          "health",
+          "list_orders",
+          "list_products",
+          "list_users"
+        ]
+      ],
+      "oracle_mode": [
+        "full"
+      ],
+      "per_seed": [
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 1,
+          "clean_false_alarm_rate": 0.1429,
+          "clean_pass": 6,
+          "clean_pass_rate": 0.8571,
+          "completion_tokens": 0,
+          "condition": "C1R_randomized",
+          "cost_usd": null,
+          "detected_faults": [
+            "F12"
+          ],
+          "detection_rate": 0.1667,
+          "detection_rate_with_opportunity": 1.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 1.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 1,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "runtime_seconds": 0.2082,
+          "seed": 1,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C1R_randomized",
+          "cost_usd": null,
+          "detected_faults": [
+            "F12"
+          ],
+          "detection_rate": 0.1667,
+          "detection_rate_with_opportunity": 1.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 1.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 1,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "runtime_seconds": 0.2048,
+          "seed": 2,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 1,
+          "clean_false_alarm_rate": 0.1429,
+          "clean_pass": 6,
+          "clean_pass_rate": 0.8571,
+          "completion_tokens": 0,
+          "condition": "C1R_randomized",
+          "cost_usd": null,
+          "detected_faults": [
+            "F12"
+          ],
+          "detection_rate": 0.1667,
+          "detection_rate_with_opportunity": 1.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 1.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 1,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "runtime_seconds": 0.2163,
+          "seed": 3,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 1,
+          "clean_false_alarm_rate": 0.1429,
+          "clean_pass": 6,
+          "clean_pass_rate": 0.8571,
+          "completion_tokens": 0,
+          "condition": "C1R_randomized",
+          "cost_usd": null,
+          "detected_faults": [
+            "F12"
+          ],
+          "detection_rate": 0.1667,
+          "detection_rate_with_opportunity": 1.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 1.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 1,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "runtime_seconds": 0.2071,
+          "seed": 4,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 1,
+          "clean_false_alarm_rate": 0.1429,
+          "clean_pass": 6,
+          "clean_pass_rate": 0.8571,
+          "completion_tokens": 0,
+          "condition": "C1R_randomized",
+          "cost_usd": null,
+          "detected_faults": [
+            "F12"
+          ],
+          "detection_rate": 0.1667,
+          "detection_rate_with_opportunity": 1.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 1.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 1,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "runtime_seconds": 0.2091,
+          "seed": 5,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C1R_randomized",
+          "cost_usd": null,
+          "detected_faults": [
+            "F12"
+          ],
+          "detection_rate": 0.1667,
+          "detection_rate_with_opportunity": 1.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 1.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 1,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "runtime_seconds": 0.2104,
+          "seed": 6,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C1R_randomized",
+          "cost_usd": null,
+          "detected_faults": [
+            "F12"
+          ],
+          "detection_rate": 0.1667,
+          "detection_rate_with_opportunity": 1.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 1.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 1,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "runtime_seconds": 0.2105,
+          "seed": 7,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 1,
+          "clean_false_alarm_rate": 0.1429,
+          "clean_pass": 6,
+          "clean_pass_rate": 0.8571,
+          "completion_tokens": 0,
+          "condition": "C1R_randomized",
+          "cost_usd": null,
+          "detected_faults": [
+            "F12"
+          ],
+          "detection_rate": 0.1667,
+          "detection_rate_with_opportunity": 1.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 1.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 1,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "runtime_seconds": 0.2065,
+          "seed": 8,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 1,
+          "clean_false_alarm_rate": 0.1429,
+          "clean_pass": 6,
+          "clean_pass_rate": 0.8571,
+          "completion_tokens": 0,
+          "condition": "C1R_randomized",
+          "cost_usd": null,
+          "detected_faults": [
+            "F12"
+          ],
+          "detection_rate": 0.1667,
+          "detection_rate_with_opportunity": 1.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 1.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 1,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "runtime_seconds": 0.2191,
+          "seed": 9,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C1R_randomized",
+          "cost_usd": null,
+          "detected_faults": [
+            "F12"
+          ],
+          "detection_rate": 0.1667,
+          "detection_rate_with_opportunity": 1.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 1.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 1,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "runtime_seconds": 0.2041,
+          "seed": 10,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        }
+      ],
+      "runs": 10,
+      "statuses": [
+        "COMPLETED"
+      ],
+      "summary": {
+        "applicable_faults": {
+          "distinct_values": [
+            6.0
+          ],
+          "max": 6.0,
+          "mean": 6.0,
+          "median": 6.0,
+          "min": 6.0,
+          "stdev_sample": 0.0
+        },
+        "clean_error": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "clean_fail": {
+          "distinct_values": [
+            0.0,
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 0.6,
+          "median": 1.0,
+          "min": 0.0,
+          "stdev_sample": 0.5164
+        },
+        "clean_false_alarm_rate": {
+          "distinct_values": [
+            0.0,
+            0.1429
+          ],
+          "max": 0.1429,
+          "mean": 0.0857,
+          "median": 0.1429,
+          "min": 0.0,
+          "stdev_sample": 0.0738
+        },
+        "clean_pass": {
+          "distinct_values": [
+            6.0,
+            7.0
+          ],
+          "max": 7.0,
+          "mean": 6.4,
+          "median": 6.0,
+          "min": 6.0,
+          "stdev_sample": 0.5164
+        },
+        "clean_pass_rate": {
+          "distinct_values": [
+            0.8571,
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 0.9143,
+          "median": 0.8571,
+          "min": 0.8571,
+          "stdev_sample": 0.0738
+        },
+        "completion_tokens": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "detection_rate": {
+          "distinct_values": [
+            0.1667
+          ],
+          "max": 0.1667,
+          "mean": 0.1667,
+          "median": 0.1667,
+          "min": 0.1667,
+          "stdev_sample": 0.0
+        },
+        "detection_rate_with_opportunity": {
+          "distinct_values": [
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "stdev_sample": 0.0
+        },
+        "executed": {
+          "distinct_values": [
+            7.0
+          ],
+          "max": 7.0,
+          "mean": 7.0,
+          "median": 7.0,
+          "min": 7.0,
+          "stdev_sample": 0.0
+        },
+        "f1": {
+          "distinct_values": [
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "stdev_sample": 0.0
+        },
+        "fault_opportunity_rate": {
+          "distinct_values": [
+            0.1667
+          ],
+          "max": 0.1667,
+          "mean": 0.1667,
+          "median": 0.1667,
+          "min": 0.1667,
+          "stdev_sample": 0.0
+        },
+        "faults_detected": {
+          "distinct_values": [
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "stdev_sample": 0.0
+        },
+        "faults_no_opportunity": {
+          "distinct_values": [
+            5.0
+          ],
+          "max": 5.0,
+          "mean": 5.0,
+          "median": 5.0,
+          "min": 5.0,
+          "stdev_sample": 0.0
+        },
+        "generated": {
+          "distinct_values": [
+            7.0
+          ],
+          "max": 7.0,
+          "mean": 7.0,
+          "median": 7.0,
+          "min": 7.0,
+          "stdev_sample": 0.0
+        },
+        "llm_calls": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "precision": {
+          "distinct_values": [
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "stdev_sample": 0.0
+        },
+        "prompt_tokens": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "recall": {
+          "distinct_values": [
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "stdev_sample": 0.0
+        },
+        "runtime_seconds": {
+          "distinct_values": [
+            0.2041,
+            0.2048,
+            0.2065,
+            0.2071,
+            0.2082,
+            0.2091,
+            0.2104,
+            0.2105,
+            0.2163,
+            0.2191
+          ],
+          "max": 0.2191,
+          "mean": 0.2096,
+          "median": 0.2087,
+          "min": 0.2041,
+          "stdev_sample": 0.0048
+        },
+        "unique_operations": {
+          "distinct_values": [
+            7.0
+          ],
+          "max": 7.0,
+          "mean": 7.0,
+          "median": 7.0,
+          "min": 7.0,
+          "stdev_sample": 0.0
+        },
+        "valid": {
+          "distinct_values": [
+            7.0
+          ],
+          "max": 7.0,
+          "mean": 7.0,
+          "median": 7.0,
+          "min": 7.0,
+          "stdev_sample": 0.0
+        }
+      }
+    },
+    "C1_schema": {
+      "case_budget": {
+        "audit_group": "core",
+        "max_cases_per_operation": 1,
+        "max_cases_total": 7,
+        "oracle_variant": "canonical"
+      },
+      "completed": 10,
+      "cost_usd_values": [
+        null
+      ],
+      "errors": [],
+      "fault_sets_observed": [
+        [
+          "F12"
+        ]
+      ],
+      "opportunity_sets_observed": [
+        [
+          "create_order",
+          "create_product",
+          "create_user",
+          "health",
+          "list_orders",
+          "list_products",
+          "list_users"
+        ]
+      ],
+      "oracle_mode": [
+        "full"
+      ],
+      "per_seed": [
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C1_schema",
+          "cost_usd": null,
+          "detected_faults": [
+            "F12"
+          ],
+          "detection_rate": 0.1667,
+          "detection_rate_with_opportunity": 1.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 1.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 1,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "runtime_seconds": 0.2938,
+          "seed": 1,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C1_schema",
+          "cost_usd": null,
+          "detected_faults": [
+            "F12"
+          ],
+          "detection_rate": 0.1667,
+          "detection_rate_with_opportunity": 1.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 1.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 1,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "runtime_seconds": 0.236,
+          "seed": 2,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C1_schema",
+          "cost_usd": null,
+          "detected_faults": [
+            "F12"
+          ],
+          "detection_rate": 0.1667,
+          "detection_rate_with_opportunity": 1.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 1.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 1,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "runtime_seconds": 0.319,
+          "seed": 3,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C1_schema",
+          "cost_usd": null,
+          "detected_faults": [
+            "F12"
+          ],
+          "detection_rate": 0.1667,
+          "detection_rate_with_opportunity": 1.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 1.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 1,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "runtime_seconds": 0.2682,
+          "seed": 4,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C1_schema",
+          "cost_usd": null,
+          "detected_faults": [
+            "F12"
+          ],
+          "detection_rate": 0.1667,
+          "detection_rate_with_opportunity": 1.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 1.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 1,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "runtime_seconds": 0.2748,
+          "seed": 5,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C1_schema",
+          "cost_usd": null,
+          "detected_faults": [
+            "F12"
+          ],
+          "detection_rate": 0.1667,
+          "detection_rate_with_opportunity": 1.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 1.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 1,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "runtime_seconds": 0.3628,
+          "seed": 6,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C1_schema",
+          "cost_usd": null,
+          "detected_faults": [
+            "F12"
+          ],
+          "detection_rate": 0.1667,
+          "detection_rate_with_opportunity": 1.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 1.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 1,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "runtime_seconds": 0.2776,
+          "seed": 7,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C1_schema",
+          "cost_usd": null,
+          "detected_faults": [
+            "F12"
+          ],
+          "detection_rate": 0.1667,
+          "detection_rate_with_opportunity": 1.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 1.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 1,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "runtime_seconds": 0.255,
+          "seed": 8,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C1_schema",
+          "cost_usd": null,
+          "detected_faults": [
+            "F12"
+          ],
+          "detection_rate": 0.1667,
+          "detection_rate_with_opportunity": 1.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 1.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 1,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "runtime_seconds": 0.2207,
+          "seed": 9,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 7,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 0,
+          "condition": "C1_schema",
+          "cost_usd": null,
+          "detected_faults": [
+            "F12"
+          ],
+          "detection_rate": 0.1667,
+          "detection_rate_with_opportunity": 1.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 1.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 1,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 0,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "runtime_seconds": 0.2171,
+          "seed": 10,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        }
+      ],
+      "runs": 10,
+      "statuses": [
+        "COMPLETED"
+      ],
+      "summary": {
+        "applicable_faults": {
+          "distinct_values": [
+            6.0
+          ],
+          "max": 6.0,
+          "mean": 6.0,
+          "median": 6.0,
+          "min": 6.0,
+          "stdev_sample": 0.0
+        },
+        "clean_error": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "clean_fail": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "clean_false_alarm_rate": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "clean_pass": {
+          "distinct_values": [
+            7.0
+          ],
+          "max": 7.0,
+          "mean": 7.0,
+          "median": 7.0,
+          "min": 7.0,
+          "stdev_sample": 0.0
+        },
+        "clean_pass_rate": {
+          "distinct_values": [
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "stdev_sample": 0.0
+        },
+        "completion_tokens": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "detection_rate": {
+          "distinct_values": [
+            0.1667
+          ],
+          "max": 0.1667,
+          "mean": 0.1667,
+          "median": 0.1667,
+          "min": 0.1667,
+          "stdev_sample": 0.0
+        },
+        "detection_rate_with_opportunity": {
+          "distinct_values": [
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "stdev_sample": 0.0
+        },
+        "executed": {
+          "distinct_values": [
+            7.0
+          ],
+          "max": 7.0,
+          "mean": 7.0,
+          "median": 7.0,
+          "min": 7.0,
+          "stdev_sample": 0.0
+        },
+        "f1": {
+          "distinct_values": [
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "stdev_sample": 0.0
+        },
+        "fault_opportunity_rate": {
+          "distinct_values": [
+            0.1667
+          ],
+          "max": 0.1667,
+          "mean": 0.1667,
+          "median": 0.1667,
+          "min": 0.1667,
+          "stdev_sample": 0.0
+        },
+        "faults_detected": {
+          "distinct_values": [
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "stdev_sample": 0.0
+        },
+        "faults_no_opportunity": {
+          "distinct_values": [
+            5.0
+          ],
+          "max": 5.0,
+          "mean": 5.0,
+          "median": 5.0,
+          "min": 5.0,
+          "stdev_sample": 0.0
+        },
+        "generated": {
+          "distinct_values": [
+            7.0
+          ],
+          "max": 7.0,
+          "mean": 7.0,
+          "median": 7.0,
+          "min": 7.0,
+          "stdev_sample": 0.0
+        },
+        "llm_calls": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "precision": {
+          "distinct_values": [
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "stdev_sample": 0.0
+        },
+        "prompt_tokens": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "recall": {
+          "distinct_values": [
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "stdev_sample": 0.0
+        },
+        "runtime_seconds": {
+          "distinct_values": [
+            0.2171,
+            0.2207,
+            0.236,
+            0.255,
+            0.2682,
+            0.2748,
+            0.2776,
+            0.2938,
+            0.319,
+            0.3628
+          ],
+          "max": 0.3628,
+          "mean": 0.2725,
+          "median": 0.2715,
+          "min": 0.2171,
+          "stdev_sample": 0.045
+        },
+        "unique_operations": {
+          "distinct_values": [
+            7.0
+          ],
+          "max": 7.0,
+          "mean": 7.0,
+          "median": 7.0,
+          "min": 7.0,
+          "stdev_sample": 0.0
+        },
+        "valid": {
+          "distinct_values": [
+            7.0
+          ],
+          "max": 7.0,
+          "mean": 7.0,
+          "median": 7.0,
+          "min": 7.0,
+          "stdev_sample": 0.0
+        }
+      }
+    },
+    "C2_single_llm": {
+      "case_budget": {
+        "audit_group": "core",
+        "max_cases_per_operation": 1,
+        "max_cases_total": 7,
+        "oracle_variant": "canonical"
+      },
+      "completed": 10,
+      "cost_usd_values": [
+        null
+      ],
+      "errors": [],
+      "fault_sets_observed": [
+        [],
+        [
+          "F12"
+        ]
+      ],
+      "opportunity_sets_observed": [
+        [
+          "create_order",
+          "create_product",
+          "create_user",
+          "health",
+          "list_orders",
+          "list_products",
+          "list_users"
+        ]
+      ],
+      "oracle_mode": [
+        "full"
+      ],
+      "per_seed": [
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 2,
+          "clean_false_alarm_rate": 0.2857,
+          "clean_pass": 5,
+          "clean_pass_rate": 0.7143,
+          "completion_tokens": 704,
+          "condition": "C2_single_llm",
+          "cost_usd": null,
+          "detected_faults": [
+            "F12"
+          ],
+          "detection_rate": 0.1667,
+          "detection_rate_with_opportunity": 1.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 1.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 1,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 1,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 1.0,
+          "prompt_tokens": 1554,
+          "recall": 1.0,
+          "runtime_seconds": 135.7233,
+          "seed": 1,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 3,
+          "clean_false_alarm_rate": 0.4286,
+          "clean_pass": 4,
+          "clean_pass_rate": 0.5714,
+          "completion_tokens": 695,
+          "condition": "C2_single_llm",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 0,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 1,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F12"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 0.0,
+          "prompt_tokens": 1554,
+          "recall": 0.0,
+          "runtime_seconds": 82.4892,
+          "seed": 2,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 3,
+          "clean_false_alarm_rate": 0.4286,
+          "clean_pass": 4,
+          "clean_pass_rate": 0.5714,
+          "completion_tokens": 695,
+          "condition": "C2_single_llm",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 0,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 1,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F12"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 0.0,
+          "prompt_tokens": 1554,
+          "recall": 0.0,
+          "runtime_seconds": 82.1304,
+          "seed": 3,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 3,
+          "clean_false_alarm_rate": 0.4286,
+          "clean_pass": 4,
+          "clean_pass_rate": 0.5714,
+          "completion_tokens": 695,
+          "condition": "C2_single_llm",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 0,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 1,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F12"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 0.0,
+          "prompt_tokens": 1554,
+          "recall": 0.0,
+          "runtime_seconds": 95.0275,
+          "seed": 4,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 3,
+          "clean_false_alarm_rate": 0.4286,
+          "clean_pass": 4,
+          "clean_pass_rate": 0.5714,
+          "completion_tokens": 695,
+          "condition": "C2_single_llm",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 0,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 1,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F12"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 0.0,
+          "prompt_tokens": 1554,
+          "recall": 0.0,
+          "runtime_seconds": 96.1811,
+          "seed": 5,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 3,
+          "clean_false_alarm_rate": 0.4286,
+          "clean_pass": 4,
+          "clean_pass_rate": 0.5714,
+          "completion_tokens": 695,
+          "condition": "C2_single_llm",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 0,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 1,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F12"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 0.0,
+          "prompt_tokens": 1554,
+          "recall": 0.0,
+          "runtime_seconds": 95.4497,
+          "seed": 6,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 3,
+          "clean_false_alarm_rate": 0.4286,
+          "clean_pass": 4,
+          "clean_pass_rate": 0.5714,
+          "completion_tokens": 695,
+          "condition": "C2_single_llm",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 0,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 1,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F12"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 0.0,
+          "prompt_tokens": 1554,
+          "recall": 0.0,
+          "runtime_seconds": 95.7414,
+          "seed": 7,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 3,
+          "clean_false_alarm_rate": 0.4286,
+          "clean_pass": 4,
+          "clean_pass_rate": 0.5714,
+          "completion_tokens": 695,
+          "condition": "C2_single_llm",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 0,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 1,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F12"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 0.0,
+          "prompt_tokens": 1554,
+          "recall": 0.0,
+          "runtime_seconds": 81.6304,
+          "seed": 8,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 3,
+          "clean_false_alarm_rate": 0.4286,
+          "clean_pass": 4,
+          "clean_pass_rate": 0.5714,
+          "completion_tokens": 695,
+          "condition": "C2_single_llm",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 0,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 1,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F12"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 0.0,
+          "prompt_tokens": 1554,
+          "recall": 0.0,
+          "runtime_seconds": 81.4628,
+          "seed": 9,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 3,
+          "clean_false_alarm_rate": 0.4286,
+          "clean_pass": 4,
+          "clean_pass_rate": 0.5714,
+          "completion_tokens": 695,
+          "condition": "C2_single_llm",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 7,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.1667,
+          "faults_detected": 0,
+          "faults_no_opportunity": 5,
+          "generated": 7,
+          "llm_calls": 1,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F12"
+          ],
+          "operations": [
+            "create_order",
+            "create_product",
+            "create_user",
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 0.0,
+          "prompt_tokens": 1554,
+          "recall": 0.0,
+          "runtime_seconds": 82.5301,
+          "seed": 10,
+          "status": "COMPLETED",
+          "unique_operations": 7,
+          "valid": 7
+        }
+      ],
+      "runs": 10,
+      "statuses": [
+        "COMPLETED"
+      ],
+      "summary": {
+        "applicable_faults": {
+          "distinct_values": [
+            6.0
+          ],
+          "max": 6.0,
+          "mean": 6.0,
+          "median": 6.0,
+          "min": 6.0,
+          "stdev_sample": 0.0
+        },
+        "clean_error": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "clean_fail": {
+          "distinct_values": [
+            2.0,
+            3.0
+          ],
+          "max": 3.0,
+          "mean": 2.9,
+          "median": 3.0,
+          "min": 2.0,
+          "stdev_sample": 0.3162
+        },
+        "clean_false_alarm_rate": {
+          "distinct_values": [
+            0.2857,
+            0.4286
+          ],
+          "max": 0.4286,
+          "mean": 0.4143,
+          "median": 0.4286,
+          "min": 0.2857,
+          "stdev_sample": 0.0452
+        },
+        "clean_pass": {
+          "distinct_values": [
+            4.0,
+            5.0
+          ],
+          "max": 5.0,
+          "mean": 4.1,
+          "median": 4.0,
+          "min": 4.0,
+          "stdev_sample": 0.3162
+        },
+        "clean_pass_rate": {
+          "distinct_values": [
+            0.5714,
+            0.7143
+          ],
+          "max": 0.7143,
+          "mean": 0.5857,
+          "median": 0.5714,
+          "min": 0.5714,
+          "stdev_sample": 0.0452
+        },
+        "completion_tokens": {
+          "distinct_values": [
+            695.0,
+            704.0
+          ],
+          "max": 704.0,
+          "mean": 695.9,
+          "median": 695.0,
+          "min": 695.0,
+          "stdev_sample": 2.846
+        },
+        "detection_rate": {
+          "distinct_values": [
+            0.0,
+            0.1667
+          ],
+          "max": 0.1667,
+          "mean": 0.0167,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0527
+        },
+        "detection_rate_with_opportunity": {
+          "distinct_values": [
+            0.0,
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 0.1,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.3162
+        },
+        "executed": {
+          "distinct_values": [
+            7.0
+          ],
+          "max": 7.0,
+          "mean": 7.0,
+          "median": 7.0,
+          "min": 7.0,
+          "stdev_sample": 0.0
+        },
+        "f1": {
+          "distinct_values": [
+            0.0,
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 0.1,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.3162
+        },
+        "fault_opportunity_rate": {
+          "distinct_values": [
+            0.1667
+          ],
+          "max": 0.1667,
+          "mean": 0.1667,
+          "median": 0.1667,
+          "min": 0.1667,
+          "stdev_sample": 0.0
+        },
+        "faults_detected": {
+          "distinct_values": [
+            0.0,
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 0.1,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.3162
+        },
+        "faults_no_opportunity": {
+          "distinct_values": [
+            5.0
+          ],
+          "max": 5.0,
+          "mean": 5.0,
+          "median": 5.0,
+          "min": 5.0,
+          "stdev_sample": 0.0
+        },
+        "generated": {
+          "distinct_values": [
+            7.0
+          ],
+          "max": 7.0,
+          "mean": 7.0,
+          "median": 7.0,
+          "min": 7.0,
+          "stdev_sample": 0.0
+        },
+        "llm_calls": {
+          "distinct_values": [
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "stdev_sample": 0.0
+        },
+        "precision": {
+          "distinct_values": [
+            0.0,
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 0.1,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.3162
+        },
+        "prompt_tokens": {
+          "distinct_values": [
+            1554.0
+          ],
+          "max": 1554.0,
+          "mean": 1554.0,
+          "median": 1554.0,
+          "min": 1554.0,
+          "stdev_sample": 0.0
+        },
+        "recall": {
+          "distinct_values": [
+            0.0,
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 0.1,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.3162
+        },
+        "runtime_seconds": {
+          "distinct_values": [
+            81.4628,
+            81.6304,
+            82.1304,
+            82.4892,
+            82.5301,
+            95.0275,
+            95.4497,
+            95.7414,
+            96.1811,
+            135.7233
+          ],
+          "max": 135.7233,
+          "mean": 92.8366,
+          "median": 88.7788,
+          "min": 81.4628,
+          "stdev_sample": 16.5105
+        },
+        "unique_operations": {
+          "distinct_values": [
+            7.0
+          ],
+          "max": 7.0,
+          "mean": 7.0,
+          "median": 7.0,
+          "min": 7.0,
+          "stdev_sample": 0.0
+        },
+        "valid": {
+          "distinct_values": [
+            7.0
+          ],
+          "max": 7.0,
+          "mean": 7.0,
+          "median": 7.0,
+          "min": 7.0,
+          "stdev_sample": 0.0
+        }
+      }
+    },
+    "C3_multi_llm": {
+      "case_budget": {
+        "audit_group": "core",
+        "max_cases_per_operation": 1,
+        "max_cases_total": 7,
+        "oracle_variant": "canonical"
+      },
+      "completed": 10,
+      "cost_usd_values": [
+        null
+      ],
+      "errors": [],
+      "fault_sets_observed": [
+        []
+      ],
+      "opportunity_sets_observed": [
+        [
+          "health",
+          "list_orders",
+          "list_products",
+          "list_users"
+        ]
+      ],
+      "oracle_mode": [
+        "full"
+      ],
+      "per_seed": [
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 4,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 2317,
+          "condition": "C3_multi_llm",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 4,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.0,
+          "faults_detected": 0,
+          "faults_no_opportunity": 6,
+          "generated": 7,
+          "llm_calls": 4,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "operations": [
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 0.0,
+          "prompt_tokens": 4633,
+          "recall": 0.0,
+          "runtime_seconds": 255.8235,
+          "seed": 1,
+          "status": "COMPLETED",
+          "unique_operations": 4,
+          "valid": 4
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 4,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 2317,
+          "condition": "C3_multi_llm",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 4,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.0,
+          "faults_detected": 0,
+          "faults_no_opportunity": 6,
+          "generated": 7,
+          "llm_calls": 4,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "operations": [
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 0.0,
+          "prompt_tokens": 4633,
+          "recall": 0.0,
+          "runtime_seconds": 263.0428,
+          "seed": 2,
+          "status": "COMPLETED",
+          "unique_operations": 4,
+          "valid": 4
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 4,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 2317,
+          "condition": "C3_multi_llm",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 4,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.0,
+          "faults_detected": 0,
+          "faults_no_opportunity": 6,
+          "generated": 7,
+          "llm_calls": 4,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "operations": [
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 0.0,
+          "prompt_tokens": 4633,
+          "recall": 0.0,
+          "runtime_seconds": 219.2001,
+          "seed": 3,
+          "status": "COMPLETED",
+          "unique_operations": 4,
+          "valid": 4
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 4,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 2317,
+          "condition": "C3_multi_llm",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 4,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.0,
+          "faults_detected": 0,
+          "faults_no_opportunity": 6,
+          "generated": 7,
+          "llm_calls": 4,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "operations": [
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 0.0,
+          "prompt_tokens": 4633,
+          "recall": 0.0,
+          "runtime_seconds": 218.1159,
+          "seed": 4,
+          "status": "COMPLETED",
+          "unique_operations": 4,
+          "valid": 4
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 4,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 2317,
+          "condition": "C3_multi_llm",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 4,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.0,
+          "faults_detected": 0,
+          "faults_no_opportunity": 6,
+          "generated": 7,
+          "llm_calls": 4,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "operations": [
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 0.0,
+          "prompt_tokens": 4633,
+          "recall": 0.0,
+          "runtime_seconds": 242.0778,
+          "seed": 5,
+          "status": "COMPLETED",
+          "unique_operations": 4,
+          "valid": 4
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 4,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 2317,
+          "condition": "C3_multi_llm",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 4,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.0,
+          "faults_detected": 0,
+          "faults_no_opportunity": 6,
+          "generated": 7,
+          "llm_calls": 4,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "operations": [
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 0.0,
+          "prompt_tokens": 4633,
+          "recall": 0.0,
+          "runtime_seconds": 260.2823,
+          "seed": 6,
+          "status": "COMPLETED",
+          "unique_operations": 4,
+          "valid": 4
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 4,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 2317,
+          "condition": "C3_multi_llm",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 4,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.0,
+          "faults_detected": 0,
+          "faults_no_opportunity": 6,
+          "generated": 7,
+          "llm_calls": 4,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "operations": [
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 0.0,
+          "prompt_tokens": 4633,
+          "recall": 0.0,
+          "runtime_seconds": 257.5493,
+          "seed": 7,
+          "status": "COMPLETED",
+          "unique_operations": 4,
+          "valid": 4
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 4,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 2317,
+          "condition": "C3_multi_llm",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 4,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.0,
+          "faults_detected": 0,
+          "faults_no_opportunity": 6,
+          "generated": 7,
+          "llm_calls": 4,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "operations": [
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 0.0,
+          "prompt_tokens": 4633,
+          "recall": 0.0,
+          "runtime_seconds": 257.9882,
+          "seed": 8,
+          "status": "COMPLETED",
+          "unique_operations": 4,
+          "valid": 4
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 4,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 2317,
+          "condition": "C3_multi_llm",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 4,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.0,
+          "faults_detected": 0,
+          "faults_no_opportunity": 6,
+          "generated": 7,
+          "llm_calls": 4,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "operations": [
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 0.0,
+          "prompt_tokens": 4633,
+          "recall": 0.0,
+          "runtime_seconds": 258.1168,
+          "seed": 9,
+          "status": "COMPLETED",
+          "unique_operations": 4,
+          "valid": 4
+        },
+        {
+          "applicable_faults": 6,
+          "case_budget": {
+            "audit_group": "core",
+            "max_cases_per_operation": 1,
+            "max_cases_total": 7,
+            "oracle_variant": "canonical"
+          },
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 4,
+          "clean_pass_rate": 1.0,
+          "completion_tokens": 2317,
+          "condition": "C3_multi_llm",
+          "cost_usd": null,
+          "detected_faults": [],
+          "detection_rate": 0.0,
+          "detection_rate_with_opportunity": 0.0,
+          "errors": [],
+          "executed": 4,
+          "f1": 0.0,
+          "fault_opportunity_rate": 0.0,
+          "faults_detected": 0,
+          "faults_no_opportunity": 6,
+          "generated": 7,
+          "llm_calls": 4,
+          "missed_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "no_opportunity_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F09",
+            "F11",
+            "F12"
+          ],
+          "operations": [
+            "health",
+            "list_orders",
+            "list_products",
+            "list_users"
+          ],
+          "oracle_mode": "full",
+          "precision": 0.0,
+          "prompt_tokens": 4633,
+          "recall": 0.0,
+          "runtime_seconds": 257.5902,
+          "seed": 10,
+          "status": "COMPLETED",
+          "unique_operations": 4,
+          "valid": 4
+        }
+      ],
+      "runs": 10,
+      "statuses": [
+        "COMPLETED"
+      ],
+      "summary": {
+        "applicable_faults": {
+          "distinct_values": [
+            6.0
+          ],
+          "max": 6.0,
+          "mean": 6.0,
+          "median": 6.0,
+          "min": 6.0,
+          "stdev_sample": 0.0
+        },
+        "clean_error": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "clean_fail": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "clean_false_alarm_rate": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "clean_pass": {
+          "distinct_values": [
+            4.0
+          ],
+          "max": 4.0,
+          "mean": 4.0,
+          "median": 4.0,
+          "min": 4.0,
+          "stdev_sample": 0.0
+        },
+        "clean_pass_rate": {
+          "distinct_values": [
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "stdev_sample": 0.0
+        },
+        "completion_tokens": {
+          "distinct_values": [
+            2317.0
+          ],
+          "max": 2317.0,
+          "mean": 2317.0,
+          "median": 2317.0,
+          "min": 2317.0,
+          "stdev_sample": 0.0
+        },
+        "detection_rate": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "detection_rate_with_opportunity": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "executed": {
+          "distinct_values": [
+            4.0
+          ],
+          "max": 4.0,
+          "mean": 4.0,
+          "median": 4.0,
+          "min": 4.0,
+          "stdev_sample": 0.0
+        },
+        "f1": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "fault_opportunity_rate": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "faults_detected": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "faults_no_opportunity": {
+          "distinct_values": [
+            6.0
+          ],
+          "max": 6.0,
+          "mean": 6.0,
+          "median": 6.0,
+          "min": 6.0,
+          "stdev_sample": 0.0
+        },
+        "generated": {
+          "distinct_values": [
+            7.0
+          ],
+          "max": 7.0,
+          "mean": 7.0,
+          "median": 7.0,
+          "min": 7.0,
+          "stdev_sample": 0.0
+        },
+        "llm_calls": {
+          "distinct_values": [
+            4.0
+          ],
+          "max": 4.0,
+          "mean": 4.0,
+          "median": 4.0,
+          "min": 4.0,
+          "stdev_sample": 0.0
+        },
+        "precision": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "prompt_tokens": {
+          "distinct_values": [
+            4633.0
+          ],
+          "max": 4633.0,
+          "mean": 4633.0,
+          "median": 4633.0,
+          "min": 4633.0,
+          "stdev_sample": 0.0
+        },
+        "recall": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "runtime_seconds": {
+          "distinct_values": [
+            218.1159,
+            219.2001,
+            242.0778,
+            255.8235,
+            257.5493,
+            257.5902,
+            257.9882,
+            258.1168,
+            260.2823,
+            263.0428
+          ],
+          "max": 263.0428,
+          "mean": 248.9787,
+          "median": 257.5697,
+          "min": 218.1159,
+          "stdev_sample": 16.9037
+        },
+        "unique_operations": {
+          "distinct_values": [
+            4.0
+          ],
+          "max": 4.0,
+          "mean": 4.0,
+          "median": 4.0,
+          "min": 4.0,
+          "stdev_sample": 0.0
+        },
+        "valid": {
+          "distinct_values": [
+            4.0
+          ],
+          "max": 4.0,
+          "mean": 4.0,
+          "median": 4.0,
+          "min": 4.0,
+          "stdev_sample": 0.0
+        }
+      }
+    }
+  },
+  "config": {
+    "allow_llm_fallback": false,
+    "conditions": [
+      "C0_legacy",
+      "C1_schema",
+      "C1R_randomized",
+      "C2_single_llm",
+      "C3_multi_llm"
+    ],
+    "llm_model": "qwen2.5:1.5b",
+    "llm_provider": "ollama",
+    "llm_timeout_seconds": 180,
+    "max_cases_per_operation": 1,
+    "max_cases_total": 7,
+    "max_cost_usd": 0.0,
+    "max_llm_calls": 60,
+    "max_repairs": 2,
+    "name": "day6-equal-budget",
+    "notes": "Day 6 equal-budget comparison on the aligned v2 fixture: a common 7-case ceiling (one case per operation, all 7 operations) shared by C0_legacy, C1_schema, C1R_randomized, C2_single_llm and C3_multi_llm. Seeds 1-10 for every condition. LLM conditions use only the local Ollama qwen2.5:1.5b model (no paid APIs, fallback disabled). C1R_randomized is the unchanged Day 5 condition; its known fixture-constraint seed sensitivity is reported separately, not fixed.",
+    "output_dir": "artifacts/day6-equal-budget",
+    "pytest_timeout_seconds": 180,
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "spec_path": "datasets/shop_openapi3_v2.json"
+  },
+  "config_path": "configs/day6_equal_budget.json",
+  "dataset_sha256": "cb105d2b393f062153910b6b97e003e9fa45f47ec205ecab31a9b79917fc3f9b",
+  "experiment": "day6-equal-budget",
+  "run_dir": "artifacts/day6-equal-budget/runs/20261121T060506Z-day6-equal-budget",
+  "statistical_note": "Descriptive statistics only (mean, sample stdev, median, min, max). No inferential significance test: the ten seeds are deterministic repeated runs of one specification, not independent datasets, and several metrics have zero variance. scipy is not installed."
+}

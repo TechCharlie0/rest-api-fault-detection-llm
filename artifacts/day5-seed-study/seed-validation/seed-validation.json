@@ -1,0 +1,82 @@
+{
+  "C1R_randomized_seed1_repeat": {
+    "artifact_hashes_identical": false,
+    "case_count": 17,
+    "generated_cases_identical": true,
+    "hashes": {
+      "cases_executable.json": "1fa4a94a1c6c843514844a567c5d74837f59cda808b02d254a267daf37b95675",
+      "cases_raw.json": "1fa4a94a1c6c843514844a567c5d74837f59cda808b02d254a267daf37b95675",
+      "clean_results.json": "7b7acf2996aebb2e198fffc04358fd01c1875734994f6cb44c7725fd27832e95",
+      "condition_result.json": "bb5da641d4ee901373b3111998be9cd42a5801fcff6d281eae75aed75d1624cf",
+      "plan.json": "d720a838e1a83974cbd84cb3c71839b08621a746aaa37451c2559515da793e9e"
+    }
+  },
+  "C1R_randomized_seed1_vs_seed2": {
+    "cases_identical": false,
+    "changed_bodies": {
+      "create_order__functional": [
+        {
+          "product_id": 5,
+          "quantity": 1
+        },
+        {
+          "product_id": 1,
+          "quantity": 1
+        }
+      ],
+      "create_product__functional": [
+        {
+          "category": "electronics",
+          "description": "sample-1-822",
+          "name": "sample-1-138",
+          "price": 29.46,
+          "stock": 9
+        },
+        {
+          "category": "electronics",
+          "description": "sample-2-870",
+          "name": "sample-2-979",
+          "price": 44.16,
+          "stock": 9
+        }
+      ],
+      "create_user__functional": [
+        {
+          "email": "user1@example.com",
+          "name": "sample-1-138"
+        },
+        {
+          "email": "user2@example.com",
+          "name": "sample-2-979"
+        }
+      ]
+    },
+    "seed1_validation_errors": [
+      "create_order__negative: [\"$['product_id']: 'p1' is not of type 'integer'\", \"$['quantity']: 'not-an-integer' is not of type 'integer'\"]",
+      "create_order__boundary: [\"$['product_id']: 'p1' is not of type 'integer'\"]",
+      "create_order__auth: [\"$['product_id']: 'p1' is not of type 'integer'\"]",
+      "create_product__negative: [\"$['name']: 12345 is not of type 'string'\"]"
+    ],
+    "seed2_validation_errors": [
+      "create_order__negative: [\"$['product_id']: 'p1' is not of type 'integer'\", \"$['quantity']: 'not-an-integer' is not of type 'integer'\"]",
+      "create_order__boundary: [\"$['product_id']: 'p1' is not of type 'integer'\"]",
+      "create_order__auth: [\"$['product_id']: 'p1' is not of type 'integer'\"]",
+      "create_product__negative: [\"$['name']: 12345 is not of type 'string'\"]"
+    ]
+  },
+  "C1_schema_seed1_repeat": {
+    "artifact_hashes_identical": false,
+    "case_count": 17,
+    "generated_cases_identical": true,
+    "hashes": {
+      "cases_executable.json": "815415fbd73ab7456770cbb1207940b1e7e9c2521512208f318d8adeda475fde",
+      "cases_raw.json": "815415fbd73ab7456770cbb1207940b1e7e9c2521512208f318d8adeda475fde",
+      "clean_results.json": "00e3332153e0c643b4e0091d29735bdb3ba4a0121178036d172eaaa3b17203cc",
+      "condition_result.json": "87d1750225f615c554f4935ff988a3ba5be445bb3a93844708ae5ff8b3a37976",
+      "plan.json": "d720a838e1a83974cbd84cb3c71839b08621a746aaa37451c2559515da793e9e"
+    }
+  },
+  "C1_schema_seed1_vs_seed2": {
+    "generated_cases_identical": true
+  }
+}

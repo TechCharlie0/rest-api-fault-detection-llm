@@ -117,6 +117,11 @@
       "post": {
         "summary": "Create product",
         "operationId": "create_product",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
         "requestBody": {
           "required": true,
           "content": {
@@ -211,7 +216,7 @@
         "type": "object",
         "properties": {
           "id": {
-            "type": "integer"
+            "type": "string"
           },
           "name": {
             "type": "string"
@@ -246,10 +251,10 @@
         "type": "object",
         "properties": {
           "id": {
-            "type": "integer"
+            "type": "string"
           },
           "product_id": {
-            "type": "integer"
+            "type": "string"
           },
           "quantity": {
             "type": "integer"
@@ -263,10 +268,10 @@
           "quantity"
         ],
         "properties": {
-          "product_id": {
+          "quantity": {
             "type": "integer"
           },
-          "quantity": {
+          "product_id": {
             "type": "integer"
           }
         }
@@ -275,10 +280,5 @@
   },
   "schemes": [
     "http"
-  ],
-  "security": [
-    {
-      "bearerAuth": []
-    }
   ]
 }

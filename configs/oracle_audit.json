@@ -1,0 +1,22 @@
+{
+  "name": "agenticapi-oracle-audit",
+  "spec_path": "datasets/shop_openapi3.json",
+  "conditions": [
+    "C0_full_oracle",
+    "C1_equal_budget",
+    "C1_full_budget",
+    "C9_oracle_status_only",
+    "C10_oracle_too_strong",
+    "C11_oracle_auth_blind",
+    "C12_oracle_state_blind",
+    "C13_oracle_false_positive_bias"
+  ],
+  "seeds": [1],
+  "output_dir": "artifacts/runs",
+  "max_cases_per_operation": 8,
+  "max_repairs": 2,
+  "max_llm_calls": 60,
+  "max_cost_usd": 1.0,
+  "allow_llm_fallback": false,
+  "notes": "Oracle reliability audit: deterministic full-budget pipeline judged under canonical and five injected oracle defects, with oracle-matched and budget-matched controls."
+}

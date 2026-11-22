@@ -1,0 +1,24 @@
+{
+  "name": "day6-equal-budget",
+  "spec_path": "datasets/shop_openapi3_v2.json",
+  "conditions": [
+    "C0_legacy",
+    "C1_schema",
+    "C1R_randomized",
+    "C2_single_llm",
+    "C3_multi_llm"
+  ],
+  "seeds": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "output_dir": "artifacts/day6-equal-budget",
+  "max_cases_per_operation": 1,
+  "max_cases_total": 7,
+  "max_repairs": 2,
+  "pytest_timeout_seconds": 180,
+  "llm_timeout_seconds": 180,
+  "max_llm_calls": 60,
+  "max_cost_usd": 0.0,
+  "allow_llm_fallback": false,
+  "llm_provider": "ollama",
+  "llm_model": "qwen2.5:1.5b",
+  "notes": "Day 6 equal-budget comparison on the aligned v2 fixture: a common 7-case ceiling (one case per operation, all 7 operations) shared by C0_legacy, C1_schema, C1R_randomized, C2_single_llm and C3_multi_llm. Seeds 1-10 for every condition. LLM conditions use only the local Ollama qwen2.5:1.5b model (no paid APIs, fallback disabled). C1R_randomized is the unchanged Day 5 condition; its known fixture-constraint seed sensitivity is reported separately, not fixed."
+}

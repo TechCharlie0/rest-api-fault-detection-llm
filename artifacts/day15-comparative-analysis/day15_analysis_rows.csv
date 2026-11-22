@@ -1,0 +1,13 @@
+domain,condition,seed,status,final_executable_cases,operation_coverage,technique_coverage,valid_test_rate,error_rate,comparable_faults,unresolved_fault_count,unresolved_case_pairs,fault_detection_rate_with_opportunity,precision,recall,f1,oracle_gap_rate,spurious_detection_rate,clean_false_alarm_rate
+shop_v2,C1R_randomized,1,COMPLETED,7,1.0,0.125,0.8571428571428571,0.0,1,5,41,1.0,1.0,1.0,1.0,0.0,0.0,0.14285714285714285
+shop_v2,C1R_randomized,2,COMPLETED,7,1.0,0.125,1.0,0.0,1,5,41,1.0,1.0,1.0,1.0,0.0,0.0,0.0
+shop_v2,C1R_randomized,3,COMPLETED,7,1.0,0.125,0.8571428571428571,0.0,1,5,41,1.0,1.0,1.0,1.0,0.0,0.0,0.14285714285714285
+shop_v2,C1_schema,1,COMPLETED,7,1.0,0.125,1.0,0.0,1,5,41,1.0,1.0,1.0,1.0,0.0,0.0,0.0
+shop_v2,C1_schema,2,COMPLETED,7,1.0,0.125,1.0,0.0,1,5,41,1.0,1.0,1.0,1.0,0.0,0.0,0.0
+shop_v2,C1_schema,3,COMPLETED,7,1.0,0.125,1.0,0.0,1,5,41,1.0,1.0,1.0,1.0,0.0,0.0,0.0
+deskops,C1R_randomized,1,COMPLETED,7,1.0,0.125,1.0,0.0,2,4,40,0.6666666666666666,1.0,0.6666666666666666,0.8,0.0,0.0,0.0
+deskops,C1R_randomized,2,COMPLETED,7,1.0,0.125,1.0,0.0,2,4,40,0.6666666666666666,1.0,0.6666666666666666,0.8,0.0,0.0,0.0
+deskops,C1R_randomized,3,COMPLETED,7,1.0,0.125,1.0,0.0,2,4,40,0.6666666666666666,1.0,0.6666666666666666,0.8,0.0,0.0,0.0
+deskops,C1_schema,1,COMPLETED,7,1.0,0.125,1.0,0.0,2,4,40,0.6666666666666666,1.0,0.6666666666666666,0.8,0.0,0.0,0.0
+deskops,C1_schema,2,COMPLETED,7,1.0,0.125,1.0,0.0,2,4,40,0.6666666666666666,1.0,0.6666666666666666,0.8,0.0,0.0,0.0
+deskops,C1_schema,3,COMPLETED,7,1.0,0.125,1.0,0.0,2,4,40,0.6666666666666666,1.0,0.6666666666666666,0.8,0.0,0.0,0.0

@@ -1,0 +1,8 @@
+{
+  "mypy": "Success: no issues found in 56 source files",
+  "ruff": "All checks passed!",
+  "secrets": "no credential-like strings found in scanned files",
+  "tests_focused": "6 passed",
+  "tests_full": "142 passed",
+  "unexpected_important_changes": []
+}

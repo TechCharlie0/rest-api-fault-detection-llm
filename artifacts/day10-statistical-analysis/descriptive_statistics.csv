@@ -1,0 +1,821 @@
+experiment_id,dataset,comparability_scope,condition,metric,n,mean,median,stdev,min,max,missing_count,notes
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C0_legacy,cases_generated,5,15,15,0,15,15,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C0_legacy,cases_valid,5,15,15,0,15,15,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C0_legacy,cases_executed,5,15,15,0,15,15,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C0_legacy,generation_coverage,5,1.250000,1.250000,0,1.250000,1.250000,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C0_legacy,execution_coverage,5,1,1,0,1,1,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C0_legacy,clean_api_pass_rate,5,1,1,0,1,1,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C0_legacy,clean_false_alarm_rate,5,0,0,0,0,0,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C0_legacy,applicable_fault_opportunities,5,5,5,0,5,5,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C0_legacy,faults_detected,5,1,1,0,1,1,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C0_legacy,fault_detection_rate,5,0.083333,0.083333,0,0.083333,0.083333,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C0_legacy,fault_detection_rate_with_opportunity,5,0.200000,0.200000,0,0.200000,0.200000,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C0_legacy,false_positives,5,0,0,0,0,0,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C0_legacy,precision,5,1,1,0,1,1,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C0_legacy,recall,5,0.200000,0.200000,0,0.200000,0.200000,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C0_legacy,f1,5,0.333333,0.333333,0,0.333333,0.333333,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C0_legacy,duration_seconds,5,0.822612,0.814683,0.057133,0.759645,0.894255,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C0_legacy,llm_calls,5,0,0,0,0,0,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C0_legacy,prompt_tokens,5,0,0,0,0,0,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C0_legacy,completion_tokens,5,0,0,0,0,0,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C0_legacy,cost_usd,0,,,,,,5,single observation; dispersion undefined
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C1_schema,cases_generated,5,51,51,0,51,51,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C1_schema,cases_valid,5,51,51,0,51,51,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C1_schema,cases_executed,5,51,51,0,51,51,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C1_schema,generation_coverage,5,4.250000,4.250000,0,4.250000,4.250000,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C1_schema,execution_coverage,5,1,1,0,1,1,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C1_schema,clean_api_pass_rate,5,1,1,0,1,1,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C1_schema,clean_false_alarm_rate,5,0,0,0,0,0,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C1_schema,applicable_fault_opportunities,5,10,10,0,10,10,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C1_schema,faults_detected,5,10,10,0,10,10,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C1_schema,fault_detection_rate,5,0.833333,0.833333,0,0.833333,0.833333,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C1_schema,fault_detection_rate_with_opportunity,5,1,1,0,1,1,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C1_schema,false_positives,5,0,0,0,0,0,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C1_schema,precision,5,1,1,0,1,1,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C1_schema,recall,5,1,1,0,1,1,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C1_schema,f1,5,1,1,0,1,1,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C1_schema,duration_seconds,5,2.878228,2.877622,0.201900,2.684113,3.168293,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C1_schema,llm_calls,5,0,0,0,0,0,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C1_schema,prompt_tokens,5,0,0,0,0,0,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C1_schema,completion_tokens,5,0,0,0,0,0,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C1_schema,cost_usd,0,,,,,,5,single observation; dispersion undefined
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C2_single_llm,cases_generated,5,12,12,0,12,12,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C2_single_llm,cases_valid,5,12,12,0,12,12,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C2_single_llm,cases_executed,5,12,12,0,12,12,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C2_single_llm,generation_coverage,5,1,1,0,1,1,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C2_single_llm,execution_coverage,5,1,1,0,1,1,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C2_single_llm,clean_api_pass_rate,5,0.750000,0.750000,0,0.750000,0.750000,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C2_single_llm,clean_false_alarm_rate,5,0.250000,0.250000,0,0.250000,0.250000,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C2_single_llm,applicable_fault_opportunities,5,6,6,0,6,6,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C2_single_llm,faults_detected,5,5,5,0,5,5,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C2_single_llm,fault_detection_rate,5,0.416667,0.416667,0,0.416667,0.416667,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C2_single_llm,fault_detection_rate_with_opportunity,5,0.833333,0.833333,0,0.833333,0.833333,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C2_single_llm,false_positives,5,1,1,0,1,1,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C2_single_llm,precision,5,0.833333,0.833333,0,0.833333,0.833333,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C2_single_llm,recall,5,0.833333,0.833333,0,0.833333,0.833333,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C2_single_llm,f1,5,0.833333,0.833333,0,0.833333,0.833333,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C2_single_llm,duration_seconds,5,238.110012,208.363959,69.129977,203.978483,361.728168,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C2_single_llm,llm_calls,5,1,1,0,1,1,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C2_single_llm,prompt_tokens,5,4262,4262,0,4262,4262,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C2_single_llm,completion_tokens,5,1132,1132,0,1132,1132,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C2_single_llm,cost_usd,0,,,,,,5,single observation; dispersion undefined
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C3_multi_llm,cases_generated,5,12,12,0,12,12,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C3_multi_llm,cases_valid,5,11,11,0,11,11,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C3_multi_llm,cases_executed,5,11,11,0,11,11,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C3_multi_llm,generation_coverage,5,1,1,0,1,1,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C3_multi_llm,execution_coverage,5,0.916667,0.916667,0,0.916667,0.916667,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C3_multi_llm,clean_api_pass_rate,5,0.454545,0.454545,0,0.454545,0.454545,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C3_multi_llm,clean_false_alarm_rate,5,0.545455,0.545455,0,0.545455,0.545455,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C3_multi_llm,applicable_fault_opportunities,5,7,7,0,7,7,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C3_multi_llm,faults_detected,5,4,4,0,4,4,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C3_multi_llm,fault_detection_rate,5,0.333333,0.333333,0,0.333333,0.333333,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C3_multi_llm,fault_detection_rate_with_opportunity,5,0.571429,0.571429,0,0.571429,0.571429,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C3_multi_llm,false_positives,5,6,6,0,6,6,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C3_multi_llm,precision,5,0.400000,0.400000,0,0.400000,0.400000,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C3_multi_llm,recall,5,0.571429,0.571429,0,0.571429,0.571429,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C3_multi_llm,f1,5,0.470588,0.470588,0,0.470588,0.470588,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C3_multi_llm,duration_seconds,5,510.090805,499.293149,16.504711,497.051374,531.131745,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C3_multi_llm,llm_calls,5,4,4,0,4,4,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C3_multi_llm,prompt_tokens,5,7676,7676,0,7676,7676,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C3_multi_llm,completion_tokens,5,3592.600000,3617,54.560059,3495,3617,0,sample standard deviation; no inferential test
+phase4_final,Shop API v1,within-dataset; full-budget v1 primary comparison,C3_multi_llm,cost_usd,0,,,,,,5,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C0_legacy,cases_generated,1,15,15,,15,15,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C0_legacy,cases_valid,1,15,15,,15,15,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C0_legacy,cases_executed,1,15,15,,15,15,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C0_legacy,generation_coverage,1,0.187500,0.187500,,0.187500,0.187500,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C0_legacy,execution_coverage,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C0_legacy,clean_api_pass_rate,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C0_legacy,clean_false_alarm_rate,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C0_legacy,applicable_fault_opportunities,1,5,5,,5,5,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C0_legacy,faults_detected,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C0_legacy,fault_detection_rate,1,0.083333,0.083333,,0.083333,0.083333,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C0_legacy,fault_detection_rate_with_opportunity,1,0.200000,0.200000,,0.200000,0.200000,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C0_legacy,false_positives,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C0_legacy,precision,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C0_legacy,recall,1,0.200000,0.200000,,0.200000,0.200000,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C0_legacy,f1,1,0.333333,0.333333,,0.333333,0.333333,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C0_legacy,duration_seconds,1,0.734900,0.734900,,0.734900,0.734900,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C0_legacy,llm_calls,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C0_legacy,prompt_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C0_legacy,completion_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C0_legacy,cost_usd,0,,,,,,1,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1R_randomized,cases_generated,1,51,51,,51,51,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1R_randomized,cases_valid,1,51,51,,51,51,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1R_randomized,cases_executed,1,51,51,,51,51,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1R_randomized,generation_coverage,1,0.637500,0.637500,,0.637500,0.637500,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1R_randomized,execution_coverage,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1R_randomized,clean_api_pass_rate,1,0.980392,0.980392,,0.980392,0.980392,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1R_randomized,clean_false_alarm_rate,1,0.019608,0.019608,,0.019608,0.019608,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1R_randomized,applicable_fault_opportunities,1,10,10,,10,10,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1R_randomized,faults_detected,1,10,10,,10,10,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1R_randomized,fault_detection_rate,1,0.833333,0.833333,,0.833333,0.833333,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1R_randomized,fault_detection_rate_with_opportunity,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1R_randomized,false_positives,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1R_randomized,precision,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1R_randomized,recall,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1R_randomized,f1,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1R_randomized,duration_seconds,1,2.625493,2.625493,,2.625493,2.625493,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1R_randomized,llm_calls,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1R_randomized,prompt_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1R_randomized,completion_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1R_randomized,cost_usd,0,,,,,,1,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_equal_budget,cases_generated,1,15,15,,15,15,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_equal_budget,cases_valid,1,15,15,,15,15,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_equal_budget,cases_executed,1,15,15,,15,15,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_equal_budget,generation_coverage,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_equal_budget,execution_coverage,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_equal_budget,clean_api_pass_rate,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_equal_budget,clean_false_alarm_rate,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_equal_budget,applicable_fault_opportunities,1,5,5,,5,5,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_equal_budget,faults_detected,1,5,5,,5,5,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_equal_budget,fault_detection_rate,1,0.416667,0.416667,,0.416667,0.416667,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_equal_budget,fault_detection_rate_with_opportunity,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_equal_budget,false_positives,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_equal_budget,precision,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_equal_budget,recall,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_equal_budget,f1,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_equal_budget,duration_seconds,1,0.739078,0.739078,,0.739078,0.739078,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_equal_budget,llm_calls,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_equal_budget,prompt_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_equal_budget,completion_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_equal_budget,cost_usd,0,,,,,,1,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_full_budget,cases_generated,1,51,51,,51,51,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_full_budget,cases_valid,1,51,51,,51,51,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_full_budget,cases_executed,1,51,51,,51,51,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_full_budget,generation_coverage,1,0.637500,0.637500,,0.637500,0.637500,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_full_budget,execution_coverage,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_full_budget,clean_api_pass_rate,1,0.980392,0.980392,,0.980392,0.980392,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_full_budget,clean_false_alarm_rate,1,0.019608,0.019608,,0.019608,0.019608,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_full_budget,applicable_fault_opportunities,1,10,10,,10,10,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_full_budget,faults_detected,1,10,10,,10,10,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_full_budget,fault_detection_rate,1,0.833333,0.833333,,0.833333,0.833333,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_full_budget,fault_detection_rate_with_opportunity,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_full_budget,false_positives,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_full_budget,precision,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_full_budget,recall,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_full_budget,f1,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_full_budget,duration_seconds,1,2.556175,2.556175,,2.556175,2.556175,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_full_budget,llm_calls,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_full_budget,prompt_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_full_budget,completion_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_full_budget,cost_usd,0,,,,,,1,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_schema,cases_generated,1,51,51,,51,51,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_schema,cases_valid,1,51,51,,51,51,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_schema,cases_executed,1,51,51,,51,51,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_schema,generation_coverage,1,0.637500,0.637500,,0.637500,0.637500,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_schema,execution_coverage,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_schema,clean_api_pass_rate,1,0.980392,0.980392,,0.980392,0.980392,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_schema,clean_false_alarm_rate,1,0.019608,0.019608,,0.019608,0.019608,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_schema,applicable_fault_opportunities,1,10,10,,10,10,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_schema,faults_detected,1,10,10,,10,10,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_schema,fault_detection_rate,1,0.833333,0.833333,,0.833333,0.833333,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_schema,fault_detection_rate_with_opportunity,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_schema,false_positives,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_schema,precision,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_schema,recall,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_schema,f1,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_schema,duration_seconds,1,2.628408,2.628408,,2.628408,2.628408,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_schema,llm_calls,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_schema,prompt_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_schema,completion_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C1_schema,cost_usd,0,,,,,,1,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C6_no_execution_feedback,cases_generated,1,51,51,,51,51,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C6_no_execution_feedback,cases_valid,1,51,51,,51,51,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C6_no_execution_feedback,cases_executed,1,51,51,,51,51,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C6_no_execution_feedback,generation_coverage,1,0.637500,0.637500,,0.637500,0.637500,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C6_no_execution_feedback,execution_coverage,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C6_no_execution_feedback,clean_api_pass_rate,1,0.980392,0.980392,,0.980392,0.980392,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C6_no_execution_feedback,clean_false_alarm_rate,1,0.019608,0.019608,,0.019608,0.019608,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C6_no_execution_feedback,applicable_fault_opportunities,1,10,10,,10,10,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C6_no_execution_feedback,faults_detected,1,10,10,,10,10,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C6_no_execution_feedback,fault_detection_rate,1,0.833333,0.833333,,0.833333,0.833333,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C6_no_execution_feedback,fault_detection_rate_with_opportunity,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C6_no_execution_feedback,false_positives,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C6_no_execution_feedback,precision,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C6_no_execution_feedback,recall,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C6_no_execution_feedback,f1,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C6_no_execution_feedback,duration_seconds,1,2.647589,2.647589,,2.647589,2.647589,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C6_no_execution_feedback,llm_calls,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C6_no_execution_feedback,prompt_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C6_no_execution_feedback,completion_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C6_no_execution_feedback,cost_usd,0,,,,,,1,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C7_no_repair,cases_generated,1,52,52,,52,52,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C7_no_repair,cases_valid,1,52,52,,52,52,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C7_no_repair,cases_executed,1,52,52,,52,52,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C7_no_repair,generation_coverage,1,0.650000,0.650000,,0.650000,0.650000,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C7_no_repair,execution_coverage,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C7_no_repair,clean_api_pass_rate,1,0.961538,0.961538,,0.961538,0.961538,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C7_no_repair,clean_false_alarm_rate,1,0.038462,0.038462,,0.038462,0.038462,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C7_no_repair,applicable_fault_opportunities,1,10,10,,10,10,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C7_no_repair,faults_detected,1,10,10,,10,10,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C7_no_repair,fault_detection_rate,1,0.833333,0.833333,,0.833333,0.833333,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C7_no_repair,fault_detection_rate_with_opportunity,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C7_no_repair,false_positives,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C7_no_repair,precision,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C7_no_repair,recall,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C7_no_repair,f1,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C7_no_repair,duration_seconds,1,2.608107,2.608107,,2.608107,2.608107,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C7_no_repair,llm_calls,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C7_no_repair,prompt_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C7_no_repair,completion_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_ablation,Shop API v1,within-dataset; historical single-seed v1 ablation,C7_no_repair,cost_usd,0,,,,,,1,single observation; dispersion undefined
+day4_2_v2_aligned,Shop API v2,within-dataset; aligned v2 full-budget reference,C1_schema,cases_generated,1,17,17,,17,17,0,single observation; dispersion undefined
+day4_2_v2_aligned,Shop API v2,within-dataset; aligned v2 full-budget reference,C1_schema,cases_valid,1,17,17,,17,17,0,single observation; dispersion undefined
+day4_2_v2_aligned,Shop API v2,within-dataset; aligned v2 full-budget reference,C1_schema,cases_executed,1,17,17,,17,17,0,single observation; dispersion undefined
+day4_2_v2_aligned,Shop API v2,within-dataset; aligned v2 full-budget reference,C1_schema,generation_coverage,1,0.212500,0.212500,,0.212500,0.212500,0,single observation; dispersion undefined
+day4_2_v2_aligned,Shop API v2,within-dataset; aligned v2 full-budget reference,C1_schema,execution_coverage,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_2_v2_aligned,Shop API v2,within-dataset; aligned v2 full-budget reference,C1_schema,clean_api_pass_rate,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_2_v2_aligned,Shop API v2,within-dataset; aligned v2 full-budget reference,C1_schema,clean_false_alarm_rate,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_2_v2_aligned,Shop API v2,within-dataset; aligned v2 full-budget reference,C1_schema,applicable_fault_opportunities,1,4,4,,4,4,0,single observation; dispersion undefined
+day4_2_v2_aligned,Shop API v2,within-dataset; aligned v2 full-budget reference,C1_schema,faults_detected,1,4,4,,4,4,0,single observation; dispersion undefined
+day4_2_v2_aligned,Shop API v2,within-dataset; aligned v2 full-budget reference,C1_schema,fault_detection_rate,1,0.666667,0.666667,,0.666667,0.666667,0,single observation; dispersion undefined
+day4_2_v2_aligned,Shop API v2,within-dataset; aligned v2 full-budget reference,C1_schema,fault_detection_rate_with_opportunity,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_2_v2_aligned,Shop API v2,within-dataset; aligned v2 full-budget reference,C1_schema,false_positives,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_2_v2_aligned,Shop API v2,within-dataset; aligned v2 full-budget reference,C1_schema,precision,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_2_v2_aligned,Shop API v2,within-dataset; aligned v2 full-budget reference,C1_schema,recall,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_2_v2_aligned,Shop API v2,within-dataset; aligned v2 full-budget reference,C1_schema,f1,1,1,1,,1,1,0,single observation; dispersion undefined
+day4_2_v2_aligned,Shop API v2,within-dataset; aligned v2 full-budget reference,C1_schema,duration_seconds,1,0.484663,0.484663,,0.484663,0.484663,0,single observation; dispersion undefined
+day4_2_v2_aligned,Shop API v2,within-dataset; aligned v2 full-budget reference,C1_schema,llm_calls,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_2_v2_aligned,Shop API v2,within-dataset; aligned v2 full-budget reference,C1_schema,prompt_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_2_v2_aligned,Shop API v2,within-dataset; aligned v2 full-budget reference,C1_schema,completion_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+day4_2_v2_aligned,Shop API v2,within-dataset; aligned v2 full-budget reference,C1_schema,cost_usd,0,,,,,,1,single observation; dispersion undefined
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1R_randomized,cases_generated,10,17,17,0,17,17,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1R_randomized,cases_valid,10,17,17,0,17,17,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1R_randomized,cases_executed,10,17,17,0,17,17,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1R_randomized,generation_coverage,10,0.212500,0.212500,0,0.212500,0.212500,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1R_randomized,execution_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1R_randomized,clean_api_pass_rate,10,0.964706,0.941176,0.030376,0.941176,1,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1R_randomized,clean_false_alarm_rate,10,0.035294,0.058824,0.030376,0,0.058824,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1R_randomized,applicable_fault_opportunities,10,4,4,0,4,4,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1R_randomized,faults_detected,10,4,4,0,4,4,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1R_randomized,fault_detection_rate,10,0.666667,0.666667,0,0.666667,0.666667,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1R_randomized,fault_detection_rate_with_opportunity,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1R_randomized,false_positives,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1R_randomized,precision,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1R_randomized,recall,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1R_randomized,f1,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1R_randomized,duration_seconds,10,0.462665,0.453890,0.019755,0.448979,0.514902,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1R_randomized,llm_calls,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1R_randomized,prompt_tokens,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1R_randomized,completion_tokens,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1R_randomized,cost_usd,0,,,,,,10,single observation; dispersion undefined
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1_schema,cases_generated,10,17,17,0,17,17,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1_schema,cases_valid,10,17,17,0,17,17,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1_schema,cases_executed,10,17,17,0,17,17,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1_schema,generation_coverage,10,0.212500,0.212500,0,0.212500,0.212500,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1_schema,execution_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1_schema,clean_api_pass_rate,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1_schema,clean_false_alarm_rate,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1_schema,applicable_fault_opportunities,10,4,4,0,4,4,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1_schema,faults_detected,10,4,4,0,4,4,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1_schema,fault_detection_rate,10,0.666667,0.666667,0,0.666667,0.666667,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1_schema,fault_detection_rate_with_opportunity,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1_schema,false_positives,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1_schema,precision,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1_schema,recall,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1_schema,f1,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1_schema,duration_seconds,10,0.462803,0.457507,0.018481,0.451285,0.513313,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1_schema,llm_calls,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1_schema,prompt_tokens,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1_schema,completion_tokens,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day5_seed_study,Shop API v2,within-dataset; full-budget v2 seed study,C1_schema,cost_usd,0,,,,,,10,single observation; dispersion undefined
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C0_legacy,cases_generated,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C0_legacy,cases_valid,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C0_legacy,cases_executed,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C0_legacy,generation_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C0_legacy,execution_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C0_legacy,clean_api_pass_rate,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C0_legacy,clean_false_alarm_rate,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C0_legacy,applicable_fault_opportunities,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C0_legacy,faults_detected,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C0_legacy,fault_detection_rate,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C0_legacy,fault_detection_rate_with_opportunity,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C0_legacy,false_positives,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C0_legacy,precision,0,,,,,,10,single observation; dispersion undefined
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C0_legacy,recall,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C0_legacy,f1,0,,,,,,10,single observation; dispersion undefined
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C0_legacy,duration_seconds,10,0.219271,0.219534,0.002150,0.215709,0.222773,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C0_legacy,llm_calls,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C0_legacy,prompt_tokens,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C0_legacy,completion_tokens,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C0_legacy,cost_usd,0,,,,,,10,single observation; dispersion undefined
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1R_randomized,cases_generated,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1R_randomized,cases_valid,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1R_randomized,cases_executed,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1R_randomized,generation_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1R_randomized,execution_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1R_randomized,clean_api_pass_rate,10,0.914286,0.857143,0.073771,0.857143,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1R_randomized,clean_false_alarm_rate,10,0.085714,0.142857,0.073771,0,0.142857,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1R_randomized,applicable_fault_opportunities,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1R_randomized,faults_detected,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1R_randomized,fault_detection_rate,10,0.166667,0.166667,0,0.166667,0.166667,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1R_randomized,fault_detection_rate_with_opportunity,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1R_randomized,false_positives,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1R_randomized,precision,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1R_randomized,recall,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1R_randomized,f1,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1R_randomized,duration_seconds,10,0.209601,0.208643,0.004810,0.204090,0.219099,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1R_randomized,llm_calls,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1R_randomized,prompt_tokens,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1R_randomized,completion_tokens,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1R_randomized,cost_usd,0,,,,,,10,single observation; dispersion undefined
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1_schema,cases_generated,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1_schema,cases_valid,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1_schema,cases_executed,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1_schema,generation_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1_schema,execution_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1_schema,clean_api_pass_rate,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1_schema,clean_false_alarm_rate,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1_schema,applicable_fault_opportunities,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1_schema,faults_detected,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1_schema,fault_detection_rate,10,0.166667,0.166667,0,0.166667,0.166667,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1_schema,fault_detection_rate_with_opportunity,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1_schema,false_positives,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1_schema,precision,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1_schema,recall,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1_schema,f1,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1_schema,duration_seconds,10,0.272500,0.271513,0.044990,0.217083,0.362849,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1_schema,llm_calls,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1_schema,prompt_tokens,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1_schema,completion_tokens,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C1_schema,cost_usd,0,,,,,,10,single observation; dispersion undefined
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C2_single_llm,cases_generated,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C2_single_llm,cases_valid,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C2_single_llm,cases_executed,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C2_single_llm,generation_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C2_single_llm,execution_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C2_single_llm,clean_api_pass_rate,10,0.585714,0.571429,0.045175,0.571429,0.714286,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C2_single_llm,clean_false_alarm_rate,10,0.414286,0.428571,0.045175,0.285714,0.428571,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C2_single_llm,applicable_fault_opportunities,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C2_single_llm,faults_detected,10,0.100000,0,0.316228,0,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C2_single_llm,fault_detection_rate,10,0.016667,0,0.052705,0,0.166667,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C2_single_llm,fault_detection_rate_with_opportunity,10,0.100000,0,0.316228,0,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C2_single_llm,false_positives,10,0.900000,1,0.316228,0,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C2_single_llm,precision,10,0.100000,0,0.316228,0,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C2_single_llm,recall,10,0.100000,0,0.316228,0,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C2_single_llm,f1,10,0.100000,0,0.316228,0,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C2_single_llm,duration_seconds,10,92.836590,88.778804,16.510521,81.462756,135.723263,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C2_single_llm,llm_calls,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C2_single_llm,prompt_tokens,10,1554,1554,0,1554,1554,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C2_single_llm,completion_tokens,10,695.900000,695,2.846050,695,704,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C2_single_llm,cost_usd,0,,,,,,10,single observation; dispersion undefined
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C3_multi_llm,cases_generated,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C3_multi_llm,cases_valid,10,4,4,0,4,4,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C3_multi_llm,cases_executed,10,4,4,0,4,4,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C3_multi_llm,generation_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C3_multi_llm,execution_coverage,10,0.571429,0.571429,0,0.571429,0.571429,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C3_multi_llm,clean_api_pass_rate,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C3_multi_llm,clean_false_alarm_rate,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C3_multi_llm,applicable_fault_opportunities,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C3_multi_llm,faults_detected,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C3_multi_llm,fault_detection_rate,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C3_multi_llm,fault_detection_rate_with_opportunity,0,,,,,,10,single observation; dispersion undefined
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C3_multi_llm,false_positives,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C3_multi_llm,precision,0,,,,,,10,single observation; dispersion undefined
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C3_multi_llm,recall,0,,,,,,10,single observation; dispersion undefined
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C3_multi_llm,f1,0,,,,,,10,single observation; dispersion undefined
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C3_multi_llm,duration_seconds,10,248.978683,257.569754,16.903692,218.115911,263.042798,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C3_multi_llm,llm_calls,10,4,4,0,4,4,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C3_multi_llm,prompt_tokens,10,4633,4633,0,4633,4633,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C3_multi_llm,completion_tokens,10,2317,2317,0,2317,2317,0,sample standard deviation; no inferential test
+day6_equal_budget,Shop API v2,within-dataset; v2 equal-budget final combined run,C3_multi_llm,cost_usd,0,,,,,,10,single observation; dispersion undefined
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C3_multi_llm,cases_generated,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C3_multi_llm,cases_valid,10,4,4,0,4,4,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C3_multi_llm,cases_executed,10,4,4,0,4,4,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C3_multi_llm,generation_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C3_multi_llm,execution_coverage,10,0.571429,0.571429,0,0.571429,0.571429,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C3_multi_llm,clean_api_pass_rate,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C3_multi_llm,clean_false_alarm_rate,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C3_multi_llm,applicable_fault_opportunities,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C3_multi_llm,faults_detected,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C3_multi_llm,fault_detection_rate,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C3_multi_llm,fault_detection_rate_with_opportunity,0,,,,,,10,single observation; dispersion undefined
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C3_multi_llm,false_positives,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C3_multi_llm,precision,0,,,,,,10,single observation; dispersion undefined
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C3_multi_llm,recall,0,,,,,,10,single observation; dispersion undefined
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C3_multi_llm,f1,0,,,,,,10,single observation; dispersion undefined
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C3_multi_llm,duration_seconds,10,334.764046,336.268357,26.395353,284.773638,373.388929,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C3_multi_llm,llm_calls,10,4,4,0,4,4,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C3_multi_llm,prompt_tokens,10,4633,4633,0,4633,4633,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C3_multi_llm,completion_tokens,10,2317,2317,0,2317,2317,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C3_multi_llm,cost_usd,0,,,,,,10,single observation; dispersion undefined
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C4_no_planner,cases_generated,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C4_no_planner,cases_valid,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C4_no_planner,cases_executed,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C4_no_planner,generation_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C4_no_planner,execution_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C4_no_planner,clean_api_pass_rate,10,0.700000,0.714286,0.045175,0.571429,0.714286,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C4_no_planner,clean_false_alarm_rate,10,0.300000,0.285714,0.045175,0.285714,0.428571,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C4_no_planner,applicable_fault_opportunities,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C4_no_planner,faults_detected,10,0.900000,1,0.316228,0,1,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C4_no_planner,fault_detection_rate,10,0.150000,0.166667,0.052705,0,0.166667,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C4_no_planner,fault_detection_rate_with_opportunity,10,0.900000,1,0.316228,0,1,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C4_no_planner,false_positives,10,0.100000,0,0.316228,0,1,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C4_no_planner,precision,10,0.900000,1,0.316228,0,1,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C4_no_planner,recall,10,0.900000,1,0.316228,0,1,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C4_no_planner,f1,10,0.900000,1,0.316228,0,1,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C4_no_planner,duration_seconds,10,137.094344,117.773740,39.336887,113.894749,236.370982,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C4_no_planner,llm_calls,10,2,2,0,2,2,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C4_no_planner,prompt_tokens,10,2007,2007,0,2007,2007,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C4_no_planner,completion_tokens,10,1044,1040,12.649111,1040,1080,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C4_no_planner,cost_usd,0,,,,,,10,single observation; dispersion undefined
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C5_no_validator,cases_generated,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C5_no_validator,cases_valid,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C5_no_validator,cases_executed,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C5_no_validator,generation_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C5_no_validator,execution_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C5_no_validator,clean_api_pass_rate,10,0.571429,0.571429,0,0.571429,0.571429,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C5_no_validator,clean_false_alarm_rate,10,0.428571,0.428571,0,0.428571,0.428571,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C5_no_validator,applicable_fault_opportunities,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C5_no_validator,faults_detected,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C5_no_validator,fault_detection_rate,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C5_no_validator,fault_detection_rate_with_opportunity,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C5_no_validator,false_positives,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C5_no_validator,precision,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C5_no_validator,recall,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C5_no_validator,f1,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C5_no_validator,duration_seconds,10,296.583886,298.193562,32.309392,261.998303,369.031012,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C5_no_validator,llm_calls,10,4,4,0,4,4,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C5_no_validator,prompt_tokens,10,4633,4633,0,4633,4633,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C5_no_validator,completion_tokens,10,2317,2317,0,2317,2317,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C5_no_validator,cost_usd,0,,,,,,10,single observation; dispersion undefined
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C8_status_oracle,cases_generated,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C8_status_oracle,cases_valid,10,4,4,0,4,4,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C8_status_oracle,cases_executed,10,4,4,0,4,4,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C8_status_oracle,generation_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C8_status_oracle,execution_coverage,10,0.571429,0.571429,0,0.571429,0.571429,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C8_status_oracle,clean_api_pass_rate,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C8_status_oracle,clean_false_alarm_rate,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C8_status_oracle,applicable_fault_opportunities,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C8_status_oracle,faults_detected,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C8_status_oracle,fault_detection_rate,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C8_status_oracle,fault_detection_rate_with_opportunity,0,,,,,,10,single observation; dispersion undefined
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C8_status_oracle,false_positives,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C8_status_oracle,precision,0,,,,,,10,single observation; dispersion undefined
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C8_status_oracle,recall,0,,,,,,10,single observation; dispersion undefined
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C8_status_oracle,f1,0,,,,,,10,single observation; dispersion undefined
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C8_status_oracle,duration_seconds,10,301.148679,309.953682,31.855235,236.411032,337.717761,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C8_status_oracle,llm_calls,10,4,4,0,4,4,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C8_status_oracle,prompt_tokens,10,4633,4633,0,4633,4633,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C8_status_oracle,completion_tokens,10,2317,2317,0,2317,2317,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,C8_status_oracle,cost_usd,0,,,,,,10,single observation; dispersion undefined
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_execution_feedback,cases_generated,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_execution_feedback,cases_valid,10,4,4,0,4,4,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_execution_feedback,cases_executed,10,4,4,0,4,4,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_execution_feedback,generation_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_execution_feedback,execution_coverage,10,0.571429,0.571429,0,0.571429,0.571429,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_execution_feedback,clean_api_pass_rate,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_execution_feedback,clean_false_alarm_rate,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_execution_feedback,applicable_fault_opportunities,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_execution_feedback,faults_detected,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_execution_feedback,fault_detection_rate,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_execution_feedback,fault_detection_rate_with_opportunity,0,,,,,,10,single observation; dispersion undefined
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_execution_feedback,false_positives,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_execution_feedback,precision,0,,,,,,10,single observation; dispersion undefined
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_execution_feedback,recall,0,,,,,,10,single observation; dispersion undefined
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_execution_feedback,f1,0,,,,,,10,single observation; dispersion undefined
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_execution_feedback,duration_seconds,10,271.772807,268.475547,15.815555,255.600954,292.698564,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_execution_feedback,llm_calls,10,4,4,0,4,4,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_execution_feedback,prompt_tokens,10,4633,4633,0,4633,4633,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_execution_feedback,completion_tokens,10,2317,2317,0,2317,2317,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_execution_feedback,cost_usd,0,,,,,,10,single observation; dispersion undefined
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_no_repair,cases_generated,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_no_repair,cases_valid,10,4,4,0,4,4,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_no_repair,cases_executed,10,4,4,0,4,4,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_no_repair,generation_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_no_repair,execution_coverage,10,0.571429,0.571429,0,0.571429,0.571429,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_no_repair,clean_api_pass_rate,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_no_repair,clean_false_alarm_rate,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_no_repair,applicable_fault_opportunities,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_no_repair,faults_detected,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_no_repair,fault_detection_rate,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_no_repair,fault_detection_rate_with_opportunity,0,,,,,,10,single observation; dispersion undefined
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_no_repair,false_positives,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_no_repair,precision,0,,,,,,10,single observation; dispersion undefined
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_no_repair,recall,0,,,,,,10,single observation; dispersion undefined
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_no_repair,f1,0,,,,,,10,single observation; dispersion undefined
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_no_repair,duration_seconds,10,207.753495,204.805852,21.517868,179.985812,237.718934,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_no_repair,llm_calls,10,3,3,0,3,3,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_no_repair,prompt_tokens,10,2447,2447,0,2447,2447,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_no_repair,completion_tokens,10,1769,1769,0,1769,1769,0,sample standard deviation; no inferential test
+day7_ablation,Shop API v2,within-dataset; v2 equal-budget single-variable ablations,D7_no_repair,cost_usd,0,,,,,,10,single observation; dispersion undefined
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1R_randomized,cases_generated,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1R_randomized,cases_valid,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1R_randomized,cases_executed,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1R_randomized,generation_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1R_randomized,execution_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1R_randomized,clean_api_pass_rate,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1R_randomized,clean_false_alarm_rate,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1R_randomized,applicable_fault_opportunities,10,3,3,0,3,3,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1R_randomized,faults_detected,10,2,2,0,2,2,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1R_randomized,fault_detection_rate,10,0.333333,0.333333,0,0.333333,0.333333,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1R_randomized,fault_detection_rate_with_opportunity,10,0.666667,0.666667,0,0.666667,0.666667,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1R_randomized,false_positives,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1R_randomized,precision,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1R_randomized,recall,10,0.666667,0.666667,0,0.666667,0.666667,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1R_randomized,f1,10,0.800000,0.800000,0,0.800000,0.800000,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1R_randomized,duration_seconds,10,0.191566,0.187866,0.009960,0.183285,0.211165,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1R_randomized,llm_calls,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1R_randomized,prompt_tokens,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1R_randomized,completion_tokens,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1R_randomized,cost_usd,0,,,,,,10,single observation; dispersion undefined
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1_schema,cases_generated,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1_schema,cases_valid,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1_schema,cases_executed,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1_schema,generation_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1_schema,execution_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1_schema,clean_api_pass_rate,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1_schema,clean_false_alarm_rate,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1_schema,applicable_fault_opportunities,10,3,3,0,3,3,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1_schema,faults_detected,10,2,2,0,2,2,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1_schema,fault_detection_rate,10,0.333333,0.333333,0,0.333333,0.333333,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1_schema,fault_detection_rate_with_opportunity,10,0.666667,0.666667,0,0.666667,0.666667,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1_schema,false_positives,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1_schema,precision,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1_schema,recall,10,0.666667,0.666667,0,0.666667,0.666667,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1_schema,f1,10,0.800000,0.800000,0,0.800000,0.800000,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1_schema,duration_seconds,10,0.291092,0.232396,0.134704,0.184446,0.576358,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1_schema,llm_calls,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1_schema,prompt_tokens,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1_schema,completion_tokens,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C1_schema,cost_usd,0,,,,,,10,single observation; dispersion undefined
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C3_multi_llm,cases_generated,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C3_multi_llm,cases_valid,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C3_multi_llm,cases_executed,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C3_multi_llm,generation_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C3_multi_llm,execution_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C3_multi_llm,clean_api_pass_rate,10,0.857143,0.857143,0,0.857143,0.857143,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C3_multi_llm,clean_false_alarm_rate,10,0.142857,0.142857,0,0.142857,0.142857,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C3_multi_llm,applicable_fault_opportunities,10,3,3,0,3,3,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C3_multi_llm,faults_detected,10,2,2,0,2,2,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C3_multi_llm,fault_detection_rate,10,0.333333,0.333333,0,0.333333,0.333333,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C3_multi_llm,fault_detection_rate_with_opportunity,10,0.666667,0.666667,0,0.666667,0.666667,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C3_multi_llm,false_positives,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C3_multi_llm,precision,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C3_multi_llm,recall,10,0.666667,0.666667,0,0.666667,0.666667,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C3_multi_llm,f1,10,0.800000,0.800000,0,0.800000,0.800000,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C3_multi_llm,duration_seconds,10,265.634709,258.594491,21.661762,254.395967,326.802503,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C3_multi_llm,llm_calls,10,3,3,0,3,3,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C3_multi_llm,prompt_tokens,10,3844,3844,0,3844,3844,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C3_multi_llm,completion_tokens,10,2349,2349,0,2349,2349,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C3_multi_llm,cost_usd,0,,,,,,10,single observation; dispersion undefined
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C4_no_planner,cases_generated,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C4_no_planner,cases_valid,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C4_no_planner,cases_executed,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C4_no_planner,generation_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C4_no_planner,execution_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C4_no_planner,clean_api_pass_rate,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C4_no_planner,clean_false_alarm_rate,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C4_no_planner,applicable_fault_opportunities,10,3,3,0,3,3,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C4_no_planner,faults_detected,10,2,2,0,2,2,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C4_no_planner,fault_detection_rate,10,0.333333,0.333333,0,0.333333,0.333333,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C4_no_planner,fault_detection_rate_with_opportunity,10,0.666667,0.666667,0,0.666667,0.666667,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C4_no_planner,false_positives,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C4_no_planner,precision,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C4_no_planner,recall,10,0.666667,0.666667,0,0.666667,0.666667,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C4_no_planner,f1,10,0.800000,0.800000,0,0.800000,0.800000,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C4_no_planner,duration_seconds,10,153.683491,142.612264,33.167836,141.343879,247.887780,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C4_no_planner,llm_calls,10,2,2,0,2,2,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C4_no_planner,prompt_tokens,10,3036,3036,0,3036,3036,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C4_no_planner,completion_tokens,10,1385.500000,1364,67.988970,1364,1579,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C4_no_planner,cost_usd,0,,,,,,10,single observation; dispersion undefined
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C5_no_validator,cases_generated,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C5_no_validator,cases_valid,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C5_no_validator,cases_executed,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C5_no_validator,generation_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C5_no_validator,execution_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C5_no_validator,clean_api_pass_rate,10,0.857143,0.857143,0,0.857143,0.857143,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C5_no_validator,clean_false_alarm_rate,10,0.142857,0.142857,0,0.142857,0.142857,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C5_no_validator,applicable_fault_opportunities,10,3,3,0,3,3,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C5_no_validator,faults_detected,10,2,2,0,2,2,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C5_no_validator,fault_detection_rate,10,0.333333,0.333333,0,0.333333,0.333333,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C5_no_validator,fault_detection_rate_with_opportunity,10,0.666667,0.666667,0,0.666667,0.666667,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C5_no_validator,false_positives,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C5_no_validator,precision,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C5_no_validator,recall,10,0.666667,0.666667,0,0.666667,0.666667,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C5_no_validator,f1,10,0.800000,0.800000,0,0.800000,0.800000,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C5_no_validator,duration_seconds,10,346.439681,327.772711,68.237655,246.331084,468.109540,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C5_no_validator,llm_calls,10,3,3,0,3,3,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C5_no_validator,prompt_tokens,10,3844,3844,0,3844,3844,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C5_no_validator,completion_tokens,10,2349,2349,0,2349,2349,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C5_no_validator,cost_usd,0,,,,,,10,single observation; dispersion undefined
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C8_status_oracle,cases_generated,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C8_status_oracle,cases_valid,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C8_status_oracle,cases_executed,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C8_status_oracle,generation_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C8_status_oracle,execution_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C8_status_oracle,clean_api_pass_rate,10,0.857143,0.857143,0,0.857143,0.857143,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C8_status_oracle,clean_false_alarm_rate,10,0.142857,0.142857,0,0.142857,0.142857,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C8_status_oracle,applicable_fault_opportunities,10,3,3,0,3,3,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C8_status_oracle,faults_detected,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C8_status_oracle,fault_detection_rate,10,0.166667,0.166667,0,0.166667,0.166667,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C8_status_oracle,fault_detection_rate_with_opportunity,10,0.333333,0.333333,0,0.333333,0.333333,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C8_status_oracle,false_positives,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C8_status_oracle,precision,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C8_status_oracle,recall,10,0.333333,0.333333,0,0.333333,0.333333,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C8_status_oracle,f1,10,0.500000,0.500000,0,0.500000,0.500000,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C8_status_oracle,duration_seconds,10,1276.932140,1318.431246,732.787018,360.349848,2327.148442,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C8_status_oracle,llm_calls,10,3,3,0,3,3,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C8_status_oracle,prompt_tokens,10,3845,3844,3.162278,3844,3854,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C8_status_oracle,completion_tokens,10,2334.200000,2349,46.801709,2201,2349,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,C8_status_oracle,cost_usd,0,,,,,,10,single observation; dispersion undefined
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_execution_feedback,cases_generated,10,8,8,0,8,8,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_execution_feedback,cases_valid,10,8,8,0,8,8,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_execution_feedback,cases_executed,10,8,8,0,8,8,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_execution_feedback,generation_coverage,10,1.142857,1.142857,0,1.142857,1.142857,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_execution_feedback,execution_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_execution_feedback,clean_api_pass_rate,10,0.875000,0.875000,0,0.875000,0.875000,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_execution_feedback,clean_false_alarm_rate,10,0.125000,0.125000,0,0.125000,0.125000,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_execution_feedback,applicable_fault_opportunities,10,3,3,0,3,3,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_execution_feedback,faults_detected,10,2,2,0,2,2,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_execution_feedback,fault_detection_rate,10,0.333333,0.333333,0,0.333333,0.333333,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_execution_feedback,fault_detection_rate_with_opportunity,10,0.666667,0.666667,0,0.666667,0.666667,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_execution_feedback,false_positives,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_execution_feedback,precision,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_execution_feedback,recall,10,0.666667,0.666667,0,0.666667,0.666667,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_execution_feedback,f1,10,0.800000,0.800000,0,0.800000,0.800000,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_execution_feedback,duration_seconds,10,651.581911,613.711255,126.572797,507.873098,883.122592,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_execution_feedback,llm_calls,10,5,5,0,5,5,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_execution_feedback,prompt_tokens,10,7311,7311,0,7311,7311,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_execution_feedback,completion_tokens,10,4303.800000,4303,2.529822,4303,4311,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_execution_feedback,cost_usd,0,,,,,,10,single observation; dispersion undefined
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_no_repair,cases_generated,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_no_repair,cases_valid,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_no_repair,cases_executed,10,7,7,0,7,7,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_no_repair,generation_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_no_repair,execution_coverage,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_no_repair,clean_api_pass_rate,10,0.857143,0.857143,0,0.857143,0.857143,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_no_repair,clean_false_alarm_rate,10,0.142857,0.142857,0,0.142857,0.142857,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_no_repair,applicable_fault_opportunities,10,3,3,0,3,3,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_no_repair,faults_detected,10,2,2,0,2,2,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_no_repair,fault_detection_rate,10,0.333333,0.333333,0,0.333333,0.333333,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_no_repair,fault_detection_rate_with_opportunity,10,0.666667,0.666667,0,0.666667,0.666667,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_no_repair,false_positives,10,0,0,0,0,0,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_no_repair,precision,10,1,1,0,1,1,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_no_repair,recall,10,0.666667,0.666667,0,0.666667,0.666667,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_no_repair,f1,10,0.800000,0.800000,0,0.800000,0.800000,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_no_repair,duration_seconds,10,402.170725,375.049589,55.131216,343.211043,493.003153,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_no_repair,llm_calls,10,3,3,0,3,3,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_no_repair,prompt_tokens,10,3844,3844,0,3844,3844,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_no_repair,completion_tokens,10,2349,2349,0,2349,2349,0,sample standard deviation; no inferential test
+day8_second_dataset,DeskOps Facilities Repair API,cross-dataset; independent DeskOps equal-budget replication,D7_no_repair,cost_usd,0,,,,,,10,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C0_full_oracle,cases_generated,1,15,15,,15,15,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C0_full_oracle,cases_valid,1,15,15,,15,15,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C0_full_oracle,cases_executed,1,15,15,,15,15,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C0_full_oracle,generation_coverage,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C0_full_oracle,execution_coverage,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C0_full_oracle,clean_api_pass_rate,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C0_full_oracle,clean_false_alarm_rate,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C0_full_oracle,applicable_fault_opportunities,1,5,5,,5,5,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C0_full_oracle,faults_detected,1,5,5,,5,5,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C0_full_oracle,fault_detection_rate,1,0.416667,0.416667,,0.416667,0.416667,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C0_full_oracle,fault_detection_rate_with_opportunity,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C0_full_oracle,false_positives,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C0_full_oracle,precision,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C0_full_oracle,recall,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C0_full_oracle,f1,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C0_full_oracle,duration_seconds,1,0.755129,0.755129,,0.755129,0.755129,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C0_full_oracle,llm_calls,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C0_full_oracle,prompt_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C0_full_oracle,completion_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C0_full_oracle,cost_usd,0,,,,,,1,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C10_oracle_too_strong,cases_generated,1,51,51,,51,51,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C10_oracle_too_strong,cases_valid,1,51,51,,51,51,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C10_oracle_too_strong,cases_executed,1,51,51,,51,51,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C10_oracle_too_strong,generation_coverage,1,0.637500,0.637500,,0.637500,0.637500,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C10_oracle_too_strong,execution_coverage,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C10_oracle_too_strong,clean_api_pass_rate,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C10_oracle_too_strong,clean_false_alarm_rate,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C10_oracle_too_strong,applicable_fault_opportunities,1,10,10,,10,10,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C10_oracle_too_strong,faults_detected,1,10,10,,10,10,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C10_oracle_too_strong,fault_detection_rate,1,0.833333,0.833333,,0.833333,0.833333,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C10_oracle_too_strong,fault_detection_rate_with_opportunity,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C10_oracle_too_strong,false_positives,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C10_oracle_too_strong,precision,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C10_oracle_too_strong,recall,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C10_oracle_too_strong,f1,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C10_oracle_too_strong,duration_seconds,1,2.638456,2.638456,,2.638456,2.638456,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C10_oracle_too_strong,llm_calls,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C10_oracle_too_strong,prompt_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C10_oracle_too_strong,completion_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C10_oracle_too_strong,cost_usd,0,,,,,,1,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C11_oracle_auth_blind,cases_generated,1,51,51,,51,51,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C11_oracle_auth_blind,cases_valid,1,51,51,,51,51,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C11_oracle_auth_blind,cases_executed,1,51,51,,51,51,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C11_oracle_auth_blind,generation_coverage,1,0.637500,0.637500,,0.637500,0.637500,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C11_oracle_auth_blind,execution_coverage,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C11_oracle_auth_blind,clean_api_pass_rate,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C11_oracle_auth_blind,clean_false_alarm_rate,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C11_oracle_auth_blind,applicable_fault_opportunities,1,10,10,,10,10,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C11_oracle_auth_blind,faults_detected,1,8,8,,8,8,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C11_oracle_auth_blind,fault_detection_rate,1,0.666667,0.666667,,0.666667,0.666667,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C11_oracle_auth_blind,fault_detection_rate_with_opportunity,1,0.800000,0.800000,,0.800000,0.800000,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C11_oracle_auth_blind,false_positives,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C11_oracle_auth_blind,precision,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C11_oracle_auth_blind,recall,1,0.800000,0.800000,,0.800000,0.800000,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C11_oracle_auth_blind,f1,1,0.888889,0.888889,,0.888889,0.888889,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C11_oracle_auth_blind,duration_seconds,1,2.536010,2.536010,,2.536010,2.536010,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C11_oracle_auth_blind,llm_calls,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C11_oracle_auth_blind,prompt_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C11_oracle_auth_blind,completion_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C11_oracle_auth_blind,cost_usd,0,,,,,,1,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C12_oracle_state_blind,cases_generated,1,51,51,,51,51,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C12_oracle_state_blind,cases_valid,1,51,51,,51,51,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C12_oracle_state_blind,cases_executed,1,51,51,,51,51,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C12_oracle_state_blind,generation_coverage,1,0.637500,0.637500,,0.637500,0.637500,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C12_oracle_state_blind,execution_coverage,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C12_oracle_state_blind,clean_api_pass_rate,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C12_oracle_state_blind,clean_false_alarm_rate,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C12_oracle_state_blind,applicable_fault_opportunities,1,10,10,,10,10,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C12_oracle_state_blind,faults_detected,1,8,8,,8,8,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C12_oracle_state_blind,fault_detection_rate,1,0.666667,0.666667,,0.666667,0.666667,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C12_oracle_state_blind,fault_detection_rate_with_opportunity,1,0.800000,0.800000,,0.800000,0.800000,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C12_oracle_state_blind,false_positives,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C12_oracle_state_blind,precision,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C12_oracle_state_blind,recall,1,0.800000,0.800000,,0.800000,0.800000,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C12_oracle_state_blind,f1,1,0.888889,0.888889,,0.888889,0.888889,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C12_oracle_state_blind,duration_seconds,1,2.691423,2.691423,,2.691423,2.691423,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C12_oracle_state_blind,llm_calls,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C12_oracle_state_blind,prompt_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C12_oracle_state_blind,completion_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C12_oracle_state_blind,cost_usd,0,,,,,,1,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C13_oracle_false_positive_bias,cases_generated,1,51,51,,51,51,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C13_oracle_false_positive_bias,cases_valid,1,51,51,,51,51,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C13_oracle_false_positive_bias,cases_executed,1,51,51,,51,51,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C13_oracle_false_positive_bias,generation_coverage,1,0.637500,0.637500,,0.637500,0.637500,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C13_oracle_false_positive_bias,execution_coverage,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C13_oracle_false_positive_bias,clean_api_pass_rate,1,0.372549,0.372549,,0.372549,0.372549,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C13_oracle_false_positive_bias,clean_false_alarm_rate,1,0.627451,0.627451,,0.627451,0.627451,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C13_oracle_false_positive_bias,applicable_fault_opportunities,1,10,10,,10,10,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C13_oracle_false_positive_bias,faults_detected,1,6,6,,6,6,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C13_oracle_false_positive_bias,fault_detection_rate,1,0.500000,0.500000,,0.500000,0.500000,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C13_oracle_false_positive_bias,fault_detection_rate_with_opportunity,1,0.600000,0.600000,,0.600000,0.600000,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C13_oracle_false_positive_bias,false_positives,1,5,5,,5,5,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C13_oracle_false_positive_bias,precision,1,0.545455,0.545455,,0.545455,0.545455,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C13_oracle_false_positive_bias,recall,1,0.600000,0.600000,,0.600000,0.600000,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C13_oracle_false_positive_bias,f1,1,0.571429,0.571429,,0.571429,0.571429,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C13_oracle_false_positive_bias,duration_seconds,1,2.619017,2.619017,,2.619017,2.619017,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C13_oracle_false_positive_bias,llm_calls,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C13_oracle_false_positive_bias,prompt_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C13_oracle_false_positive_bias,completion_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C13_oracle_false_positive_bias,cost_usd,0,,,,,,1,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_equal_budget,cases_generated,1,15,15,,15,15,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_equal_budget,cases_valid,1,15,15,,15,15,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_equal_budget,cases_executed,1,15,15,,15,15,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_equal_budget,generation_coverage,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_equal_budget,execution_coverage,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_equal_budget,clean_api_pass_rate,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_equal_budget,clean_false_alarm_rate,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_equal_budget,applicable_fault_opportunities,1,5,5,,5,5,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_equal_budget,faults_detected,1,5,5,,5,5,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_equal_budget,fault_detection_rate,1,0.416667,0.416667,,0.416667,0.416667,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_equal_budget,fault_detection_rate_with_opportunity,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_equal_budget,false_positives,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_equal_budget,precision,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_equal_budget,recall,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_equal_budget,f1,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_equal_budget,duration_seconds,1,0.753231,0.753231,,0.753231,0.753231,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_equal_budget,llm_calls,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_equal_budget,prompt_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_equal_budget,completion_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_equal_budget,cost_usd,0,,,,,,1,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_full_budget,cases_generated,1,51,51,,51,51,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_full_budget,cases_valid,1,51,51,,51,51,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_full_budget,cases_executed,1,51,51,,51,51,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_full_budget,generation_coverage,1,0.637500,0.637500,,0.637500,0.637500,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_full_budget,execution_coverage,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_full_budget,clean_api_pass_rate,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_full_budget,clean_false_alarm_rate,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_full_budget,applicable_fault_opportunities,1,10,10,,10,10,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_full_budget,faults_detected,1,10,10,,10,10,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_full_budget,fault_detection_rate,1,0.833333,0.833333,,0.833333,0.833333,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_full_budget,fault_detection_rate_with_opportunity,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_full_budget,false_positives,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_full_budget,precision,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_full_budget,recall,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_full_budget,f1,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_full_budget,duration_seconds,1,2.643877,2.643877,,2.643877,2.643877,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_full_budget,llm_calls,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_full_budget,prompt_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_full_budget,completion_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C1_full_budget,cost_usd,0,,,,,,1,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C9_oracle_status_only,cases_generated,1,51,51,,51,51,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C9_oracle_status_only,cases_valid,1,51,51,,51,51,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C9_oracle_status_only,cases_executed,1,51,51,,51,51,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C9_oracle_status_only,generation_coverage,1,0.637500,0.637500,,0.637500,0.637500,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C9_oracle_status_only,execution_coverage,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C9_oracle_status_only,clean_api_pass_rate,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C9_oracle_status_only,clean_false_alarm_rate,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C9_oracle_status_only,applicable_fault_opportunities,1,10,10,,10,10,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C9_oracle_status_only,faults_detected,1,6,6,,6,6,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C9_oracle_status_only,fault_detection_rate,1,0.500000,0.500000,,0.500000,0.500000,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C9_oracle_status_only,fault_detection_rate_with_opportunity,1,0.600000,0.600000,,0.600000,0.600000,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C9_oracle_status_only,false_positives,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C9_oracle_status_only,precision,1,1,1,,1,1,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C9_oracle_status_only,recall,1,0.600000,0.600000,,0.600000,0.600000,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C9_oracle_status_only,f1,1,0.750000,0.750000,,0.750000,0.750000,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C9_oracle_status_only,duration_seconds,1,2.514452,2.514452,,2.514452,2.514452,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C9_oracle_status_only,llm_calls,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C9_oracle_status_only,prompt_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C9_oracle_status_only,completion_tokens,1,0,0,,0,0,0,single observation; dispersion undefined
+oracle_day3,Shop API v1,within-dataset oracle defect audit; one seed and mixed budgets,C9_oracle_status_only,cost_usd,0,,,,,,1,single observation; dispersion undefined

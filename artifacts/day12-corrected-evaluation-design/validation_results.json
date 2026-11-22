@@ -1,0 +1,86 @@
+{
+  "config_count": 3,
+  "design_id": "day12-corrected-evaluation-v1",
+  "matrix_rows": 54,
+  "results": [
+    {
+      "conditions": [
+        "C1_schema",
+        "C1R_randomized",
+        "C3_multi_llm",
+        "C4_no_planner",
+        "C5_no_validator",
+        "D7_no_repair",
+        "D7_execution_feedback",
+        "C8_status_oracle"
+      ],
+      "config": "day12_corrected_deskops.json",
+      "dataset": "datasets/deskops_openapi3.json",
+      "errors": [],
+      "llm_model": "qwen2.5:1.5b",
+      "llm_provider": "ollama",
+      "max_cases_per_operation": 1,
+      "max_cases_total": 7,
+      "mock_server": "deskops",
+      "name": "day12-corrected-deskops",
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "sha256": "43a364c951d8f1a9f9f9dbd48d50db123b5767cfdb112dbb55e4a1b304f2acf3",
+      "status": "pass"
+    },
+    {
+      "conditions": [
+        "C1_schema",
+        "C1R_randomized"
+      ],
+      "config": "day12_corrected_deterministic_shop_v2.json",
+      "dataset": "datasets/shop_openapi3_v2.json",
+      "errors": [],
+      "llm_model": "qwen2.5:1.5b",
+      "llm_provider": "ollama",
+      "max_cases_per_operation": 1,
+      "max_cases_total": 7,
+      "mock_server": "shop",
+      "name": "day12-corrected-deterministic-shop-v2",
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "sha256": "2ae0910d961fd86e0d6a4a16a518171ed8d63e3db95538a680c7def11013846a",
+      "status": "pass"
+    },
+    {
+      "conditions": [
+        "C1_schema",
+        "C1R_randomized",
+        "C3_multi_llm",
+        "C4_no_planner",
+        "C5_no_validator",
+        "D7_no_repair",
+        "D7_execution_feedback",
+        "C8_status_oracle"
+      ],
+      "config": "day12_corrected_shop_v2.json",
+      "dataset": "datasets/shop_openapi3_v2.json",
+      "errors": [],
+      "llm_model": "qwen2.5:1.5b",
+      "llm_provider": "ollama",
+      "max_cases_per_operation": 1,
+      "max_cases_total": 7,
+      "mock_server": "shop",
+      "name": "day12-corrected-shop-v2",
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "sha256": "8b498dc315bdc5bf83203389c25a7b77f8561b4d81c0e3930c1271305d150484",
+      "status": "pass"
+    }
+  ],
+  "status": "pass"
+}

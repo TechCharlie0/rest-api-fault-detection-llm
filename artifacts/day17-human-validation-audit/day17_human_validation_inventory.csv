@@ -1,0 +1,7 @@
+relative_path,classification,genuine_human_data,note
+reviewer1_template.csv,UNVERIFIED_FILLED_ANNOTATIONS,False,R1 provenance unverified by Day9 audit
+reviewer2_workspace/reviewer2_template.csv,ASSISTED_FILLED_ANNOTATIONS,False,"R2 classified as assisted, not independent human review"
+adjudication_template.csv,EMPTY_TEMPLATE,False,no adjudication rows
+reviewer1_template_before_human_review.csv,AI_PRELIMINARY_SNAPSHOT,False,"AI preliminary recommendations, not human labels"
+AI_PRELIMINARY_REVIEW.md,AI_PRELIMINARY_REVIEW,False,26 rows flagged AI_PRELIMINARY_NOT_HUMAN_VALIDATION
+reviewer-analysis/agreement_summary.csv,COMPUTED_FROM_NONINDEPENDENT_FILES,False,kappa/raw agreement between unverified and assisted annotations

@@ -1,0 +1,21 @@
+{
+  "name": "day4-ablation",
+  "spec_path": "datasets/shop_openapi3.json",
+  "conditions": [
+    "C0_legacy",
+    "C1_schema",
+    "C1R_randomized",
+    "C1_full_budget",
+    "C1_equal_budget",
+    "C6_no_execution_feedback",
+    "C7_no_repair"
+  ],
+  "seeds": [1],
+  "output_dir": "artifacts/day4",
+  "max_cases_per_operation": 8,
+  "max_repairs": 2,
+  "max_llm_calls": 60,
+  "max_cost_usd": 0.0,
+  "allow_llm_fallback": false,
+  "notes": "Day 4 controlled ablation with a deterministic provider and no paid API usage."
+}

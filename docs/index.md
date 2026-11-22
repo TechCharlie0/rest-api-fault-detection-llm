@@ -8,6 +8,7 @@ purpose and content.
 
 | Document | Purpose | Key Contents |
 |---|---|---|
+| [PROJECT_GUIDE.md](./PROJECT_GUIDE.md) | Practical entry point for the whole project | Status snapshot, verified commands, architecture map, results, known gaps, and next steps |
 | [research_design.md](./research_design.md) | Research motivation, gap, objectives, questions, methodology, validity considerations | Hypotheses H1–H4, experimental conditions C0–C8, fault catalogue, metrics, procedure, threats to validity |
 | [architecture.md](./architecture.md) | Software architecture, component relationships, agent responsibilities, execution flow | Module map, agent interface, deterministic vs LLM modes, condition handling, generated test artifacts |
 | [methodology.md](./methodology.md) | Research methodology and experimental conditions | Experimental design, condition table, seed behavior, determinism, procedure |

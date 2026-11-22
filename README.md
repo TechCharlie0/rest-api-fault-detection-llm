@@ -1,31 +1,40 @@
 # Feedback-Driven Multi-Agent LLM Systems for REST API Fault Detection
+
+## Current status (verified through Day 20)
+
+- Implementation and historical-preservation audits: **PASS**.
+- Evidence integrity and deterministic reproducibility: **PASS WITH LIMITATIONS**
+  (12/12 deterministic reruns matched after excluding timing fields).
+- Corrected full Shop LLM matrix: **BLOCKED** after Ollama read timeouts; partial
+  evidence was preserved. Corrected DeskOps LLM coverage is also incomplete.
+- Independent human validation: **BLOCKED**; no genuine reviewer labels or
+  adjudications exist.
+- Statistical inference: **NOT PERFORMED**.
+- Research release: **NOT_READY_FOR_RELEASE**; internal audit continuation:
+  **READY_FOR_INTERNAL_AUDIT_CONTINUATION**.
+
+The repository is therefore an auditable research implementation and evidence
+package, not a publication-ready study.
+
 ## Overview
 
-This repository contains a research implementation evaluating whether
-feedback-driven multi-agent Large Language Model (LLM) systems improve REST API
-fault detection compared with conventional testing, schema-based testing, and
-single-agent LLM testing.
+This repository contains a research implementation evaluating feedback-driven
+multi-agent Large Language Model (LLM) systems for REST API fault detection. The
+work compares conventional testing, schema-based testing, single-agent LLM
+testing, and multi-agent LLM variants under local synthetic mock APIs.
 
-The research investigates REST API testing, OpenAPI specification processing,
-LLM-based test generation, multi-agent collaboration, test validation,
-feedback-driven repair, and fault detection through empirical experimentation.
+The original Phase 1–4 experiments used one Shop OpenAPI 3.0 fixture with 12
+injected faults. Later stages added equal-budget seed runs, local-LLM
+comparisons, a single-variable ablation matrix, a synthetic DeskOps API, and a
+Day12–Day20 corrected-evaluation and audit trail. These stages are reported
+separately; they are not pooled as one experiment.
 
-**Key focus**: Four testing approaches are compared on a single OpenAPI 3.0
-specification with a local mock API and 12 injected faults:
+Shop v2 and DeskOps are synthetic fixtures authored for this repository. They
+are not independent real-world replications, and repeated seeds are not
+independent datasets or independent statistical samples.
 
-1. **Conventional (legacy) testing** – one functional template per operation,
-   with a `status < 500` oracle.
-2. **Schema-based testing** – deterministic schema-aware planning, generation,
-   and validation with a full status/schema/state/rules oracle.
-3. **Single-agent LLM testing** – one LLM generation call with deterministic
-   validation and oracle.
-4. **Feedback-driven multi-agent LLM testing** – mixed LLM/deterministic
-   multi-agent pipeline with planning, generation, validation, and optional
-   repair (LLM conditions blocked without credentials).
-
-The implementation uses a local Qwen2.5 1.5B model through Ollama for LLM
-operations and a loopback mock API for execution. All deterministic conditions
-have been executed and verified.
+LLM conditions use a local Qwen2.5 1.5B model through Ollama when enabled, and
+all experiments execute against local loopback mock APIs.
 
 ---
 
@@ -74,59 +83,46 @@ positives without corresponding recall gains).
 
 ## Research Contributions
 
-The following contributions are actual implemented and experimental findings from
-this research project:
+The following contributions are implemented capabilities or preserved descriptive
+results. They do not establish statistical significance, causal effects, general
+superiority, or publication readiness.
 
 | Category | Contribution |
 |---|---|
-| **Implementation** | Complete Python prototype for four REST API testing approaches
-   (conventional, schema-based, single-agent LLM, multi-agent LLM) with
-   deterministic orchestration, OpenAPI 3 spec processing, fault injection,
-   and metrics computation. |
-| **Experimental infrastructure** | Verified experiment runner with controlled
-   condition/seed execution, fault catalogue (12 injected faults), clean-pass
-   rate and fault detection rate computation, and provenance-validated result
-   artifacts. |
-| **Empirical finding: C1** | Schema-based deterministic pipeline detected 10/12
-   faults (detection rate 0.8333; opportunity-adjusted 1.0) with 51 generated cases
-   per run, using a full status/schema/state/rules oracle. |
-| **Empirical finding: C0** | Conventional legacy pipeline detected 1/12 faults (0.083
-   rate) with 15 generated cases and a `status < 500` oracle. |
-| **Empirical finding: C1 vs C0** | The C1-vs-C0 comparison is confounded by case count
-   (51 vs 15) and oracle strength (full status/schema/state/rules vs `status < 500`). |
-| **Empirical finding: C2/C3 Phase 4 execution** | C2_single_llm and C3_multi_llm
-   were executed in Phase 4 using local Ollama qwen2.5:1.5b with five seeds each.
-   C2 detected 5/12 faults on average (F1=0.8333) and C3 detected 4/12 faults on
-   average (F1=0.4706). Conditions C4–C8 were not included in Phase 4. In the
-   default configuration without LLM credentials, these conditions are blocked. |
-| **Honest observation** | Increasing the number of agents and adding feedback
-   loops does not necessarily improve fault detection performance. When LLM
-   credentials are available, the multi-agent pipeline may produce more false
-   positives (higher FP) without proportional recall gains, a finding that
-   requires further investigation. |
-| **Methodology** | The default configuration uses three seeds (1, 2, 3) per condition,
-   with identical per-condition results across seeds. The Phase 4 experiment used five
-   seeds (1–5). No inferential statistical tests are warranted given the limited seed
-   range and deterministic stability. |
+| **Implementation** | Python prototype for conventional, schema-based, single-agent LLM, and multi-agent LLM testing with deterministic orchestration, OpenAPI processing, synthetic fault injection, and metrics computation. |
+| **Experimental infrastructure** | Controlled condition/seed runner, provenance artifacts, clean-pass and fault-detection metrics, and preservation checks across later audit stages. |
+| **Historical finding: C1** | In the preserved Phase 1–4 Shop run, deterministic schema-based testing detected 10/12 faults (0.8333; opportunity-adjusted 1.0) with 51 generated cases per run. |
+| **Historical finding: C0** | In the same preserved run, conventional legacy testing detected 1/12 faults (0.0833) with 15 generated cases and a `status < 500` oracle. |
+| **Historical confound** | The original C1-vs-C0 comparison is confounded by case count (51 vs 15) and oracle strength; it does not isolate schema-aware generation. |
+| **Historical confound controls** | In the preserved oracle/budget controls, `C0_full_oracle` and `C1_equal_budget` each detected 5/12 faults, while `C1_full_budget` detected 10/12. |
+| **Historical Phase 4 LLM run** | C2 and C3 were executed with local Ollama on five seeds each; C4–C8 were not part of that historical run. Later Day7 and Day8 stages executed additional conditions. |
+| **Later equal-budget evidence** | Day5–Day8 added deterministic and local-LLM runs with explicit case ceilings, single-variable ablation conditions, and a second synthetic API. Results remain descriptive. |
+| **Audit evidence** | Day12–Day20 documented corrected evaluation design, deterministic reproducibility, blocked LLM coverage, unresolved tri-state ground truth, absent human validation, and focused ground-truth completeness fixes. |
+| **Methodology** | Repeated seeds are repeated runs of the same synthetic specification, not independent datasets. No inferential statistical tests are reported. |
 
 ---
 
 ## Research Approach
 
-### Four testing approaches compared
+### Testing approaches compared
 
 | Condition | Planner | Generator | Validator | Repair | Oracle | Status |
 |---|---|---|---|---|---|---|
 | **C0_legacy** | none | legacy template | no | no | `status < 500` | Implemented & executed |
+| **C0_full_oracle** | none | legacy template | no | no | status/schema/state/rules | Implemented; oracle-matched control |
 | **C1_schema** | deterministic | deterministic | yes | no | status/schema/state/rules | Implemented & executed |
+| **C1_equal_budget** | deterministic | deterministic, 15-case cap | yes | no | status/schema/state/rules | Implemented; budget-matched control |
+| **C1_full_budget** | deterministic | deterministic, explicit 80-case cap | yes | no | status/schema/state/rules | Implemented; budget control |
 | **C1R_randomized** | deterministic | deterministic + seeded functional values | yes | no | same as C1 | Implemented & executed |
-| **C2_single_llm** | default plan | LLM | yes (deterministic) | no | same as C1 | Blocked: no LLM key |
-| **C3_multi_llm** | LLM | LLM | yes (deterministic) | LLM optional | same as C1 | Blocked: no LLM key |
-| **C4_no_planner** | default plan | LLM | yes (deterministic) | LLM optional | same as C1 | Blocked: no LLM key |
-| **C5_no_validator** | LLM | LLM | no gate; repair may re-filter | LLM optional | same as C1 | Default config: not evaluated in Phase 4 |
-| **C6_no_execution_feedback** | LLM | LLM | yes (deterministic) | no | same as C1 | Default config: not evaluated in Phase 4 |
-| **C7_no_repair** | LLM | LLM | yes (deterministic) | no | same as C1 | Default config: not evaluated in Phase 4 |
-| **C8_status_oracle** | LLM | LLM | yes (deterministic) | LLM optional | status only | Default config: not evaluated in Phase 4 |
+| **C2_single_llm** | default plan | LLM | yes (deterministic) | no | same as C1 | Historical Phase 4; later Day6 equal-budget run completed |
+| **C2_equal_budget** | default plan | LLM, 15-case cap | yes (deterministic) | no | status/schema/state/rules | Implemented equal-budget control |
+| **C3_multi_llm** | LLM | LLM | yes (deterministic) | LLM optional | same as C1 | Historical Phase 4; later Day6–Day8 runs completed |
+| **C3_equal_budget** | LLM | LLM, 15-case cap | yes (deterministic) | LLM optional | status/schema/state/rules | Implemented equal-budget control |
+| **C4_no_planner** | default plan | LLM | yes (deterministic) | LLM optional | same as C1 | Day7 and Day8 completed; corrected Day13 matrix partly blocked |
+| **C5_no_validator** | LLM | LLM | no gate; repair may re-filter | LLM optional | same as C1 | Day7 and Day8 completed; not in Phase 4 |
+| **C6_no_execution_feedback** | LLM | LLM | yes (deterministic) | no | same as C1 | Day4 deterministic evaluation; excluded from Day7 causal ablation as a no-op |
+| **C7_no_repair** | LLM | LLM | yes (deterministic) | no | same as C1 | Day4 deterministic evaluation; Day7 uses `D7_no_repair` for the single-variable ablation |
+| **C8_status_oracle** | LLM | LLM | yes (deterministic) | LLM optional | status only | Day7 and Day8 completed; separate retries are supplementary |
 
 ### Agent roles (when LLM conditions are enabled)
 
@@ -140,18 +136,20 @@ this research project:
   injected fault conditions.
 - **Orchestrator**: condition/seed execution, artifact generation, and metrics computation.
 
-### When LLM credentials are provided
+### When LLM conditions are enabled
 
-Conditions C2–C8 become active. The LLM layer implements an OpenAI-compatible
-chat-completions client that validates structured JSON, repairs malformed output,
-accounts for tokens/cost when prices are configured, and redacts credentials.
+LLM conditions can use a local Ollama-compatible provider or an OpenAI-compatible
+endpoint. The LLM layer validates structured JSON, repairs malformed output,
+records token usage, and records cost only when prices are configured. A null
+cost field means no cost measurement was available; it does not mean a measured
+cost of zero.
 
 ### Determinism and seed behavior
 
-All seeds per condition produce identical per-condition results. The outer seed
-does not create independent replicates: it is passed to the LLM provider as the
-model seed, and the mock API state is reset between conditions. No inferential
-statistical tests are applied or warranted given identical per-condition outcomes.
+Deterministic conditions are stable across repeated runs. Local-LLM conditions
+may vary across seeds, but those seeds are repeated runs of the same synthetic
+specification, not independent datasets or independent statistical samples. No
+inferential statistical tests are reported.
 
 ---
 
@@ -160,9 +158,9 @@ statistical tests are applied or warranted given identical per-condition outcome
 ```mermaid
 flowchart TD
     %% Data sources
-    OpenAPI_Spec["OpenAPI Specification (petstore.json / shop_openapi3.json)"]
-    Fault_Catalogue["Fault Catalogue (12 injected faults)"]
-    Mock_API["Local Mock API (loopback, Qwen2.5:1.5B)"]
+    OpenAPI_Spec["Synthetic OpenAPI Specs (Shop v1/v2, DeskOps)"]
+    Fault_Catalogue["Synthetic Fault Catalogues (Shop 12 / DeskOps 6)"]
+    Mock_API["Local Synthetic Mock APIs (loopback)"]
 
     %% Processing pipeline
     Spec_Parser["Specification Parser & Graph Builder"]
@@ -203,9 +201,10 @@ flowchart TD
 
 ### Architecture overview
 
-1. **OpenAPI Specification**: Two spec files are used: `petstore.json` (Swagger 2.0)
-   and `shop_openapi3.json` (OpenAPI 3.0). The specification defines 15 operations
-   across product, order, user, health, and inventory domains.
+1. **OpenAPI Specifications**: The original study used `petstore.json` (Swagger
+   2.0) and `shop_openapi3.json` (OpenAPI 3.0). Later stages added
+   `shop_openapi3_v2.json` and the synthetic `deskops_openapi3.json` fixture. These
+   are repository-authored test fixtures, not real-world replications.
 
 2. **Specification Parser & Graph Builder**: Parses the OpenAPI spec, builds an
    operation graph, and enables risk scoring and technique selection.
@@ -272,7 +271,7 @@ flowchart TD
     style I fill:#d4e6f1
 ```
 
-### Multi-agent LLM condition workflow (C2–C8, when credentials available)
+### Multi-agent LLM condition workflow (C2–C8, when an LLM provider is enabled)
 
 ```mermaid
 flowchart TD
@@ -314,12 +313,17 @@ Each iteration is tracked by the orchestrator for artifact and metric reporting.
 
 | Property | Value |
 |---|---|
-| **Primary dataset** | `shop_openapi3.json` (OpenAPI 3.0) |
-| **SHA-256** | `4a1d500a6203521748be0972bd78505bcd4483fb252c475f0c583e386941f74b` |
-| **Verification** | Computed SHA-256 matches expected value: PASS |
-| **Secondary dataset** | `petstore.json` (Swagger 2.0) |
-| **Operations** | 15 (product, order, user, health, inventory domains) |
-| **Fault catalogue** | 12 independently injectable faults in local mock API |
+| **Original primary dataset** | `shop_openapi3.json` (OpenAPI 3.0, synthetic) |
+| **Original SHA-256** | `4a1d500a6203521748be0972bd78505bcd4483fb252c475f0c583e386941f74b` |
+| **Original secondary dataset** | `petstore.json` (Swagger 2.0, synthetic) |
+| **Original Shop operations** | 15 (product, order, user, health, inventory domains) |
+| **Original fault catalogue** | 12 independently injectable Shop faults |
+| **Later Shop v2 dataset** | `shop_openapi3_v2.json` (synthetic, 7 operations) |
+| **Later second dataset** | `deskops_openapi3.json` (synthetic DeskOps Facilities Repair API, 7 operations) |
+| **Second-dataset fault catalogue** | 6 independently injectable DeskOps faults |
+
+All datasets, mock APIs, fault catalogues, and oracle expectations are authored
+within this repository. They are not independent real-world benchmarks.
 
 ### Model and provider
 
@@ -332,30 +336,31 @@ Each iteration is tracked by the orchestrator for artifact and metric reporting.
 
 ### Experimental conditions
 
-| Condition | Seeds | Status |
+| Condition | Seeds | Status across stages |
 |---|---|---|
-| **C0_legacy** | 1–3 | Executed; deterministic, identical per-condition results |
-| **C1_schema** | 1–3 | Executed; deterministic, identical per-condition results |
-| **C1R_randomized** | 1–3 | Executed; deterministic, identical per-condition results |
-| **C2_single_llm** | 1–5 | Default config: blocked without LLM key; Phase 4 executed with Ollama |
-| **C3_multi_llm** | 1–5 | Default config: blocked without LLM key; Phase 4 executed with Ollama |
-| **C4_no_planner** | 1–3 | Default config: not evaluated in Phase 4 |
-| **C5_no_validator** | 1–3 | Default config: not evaluated in Phase 4 |
-| **C6_no_execution_feedback** | 1–3 | Default config: not evaluated in Phase 4 |
-| **C7_no_repair** | 1–3 | Default config: not evaluated in Phase 4 |
-| **C8_status_oracle** | 1–3 | Default config: not evaluated in Phase 4 |
+| **C0_legacy** | 1–3 original; 1–5 Phase 4 | Executed in preserved historical runs |
+| **C1_schema** | 1–3 original; 1–5 Phase 4; 1–10 later | Executed across historical, equal-budget, ablation, and second-dataset stages |
+| **C1R_randomized** | 1–3 original; 1–10 later | Executed in preserved historical and later runs |
+| **C2_single_llm** | 1–5 Phase 4; 1–10 Day6 | Executed with local Ollama; default no-provider configuration still marks it blocked |
+| **C3_multi_llm** | 1–5 Phase 4; 1–10 Day6–Day8 | Executed with local Ollama; corrected Day13 matrix was only partly completed |
+| **C4_no_planner** | 1–10 Day7–Day8 | Executed in later ablation and second-dataset stages |
+| **C5_no_validator** | 1–10 Day7–Day8 | Executed in later ablation and second-dataset stages |
+| **C6_no_execution_feedback** | seed 1 Day4 | Historical deterministic ablation; excluded from Day7 causal matrix as a no-op |
+| **C7_no_repair** | seed 1 Day4 | Historical deterministic ablation; Day7 uses `D7_no_repair` |
+| **C8_status_oracle** | 1–10 Day7–Day8 | Executed later; completed C8 retries are separate from the primary Day8 matrix |
+| **D7_execution_feedback / D7_no_repair** | 1–10 Day7–Day8 | Single-variable ablation conditions added after Phase 4 |
 
 ### Seeds and determinism
 
-- The default configuration uses three seeds (1, 2, 3) per condition.
-- The Phase 4 experiment used five seeds (1–5) per condition; all produce identical
-  per-condition results for deterministic conditions, as the generation prompt does not
-  incorporate the outer seed.
-- The smoke configuration uses seed 1 only.
-- The outer seed does not create independent replicates; it is passed to the LLM
-  provider as the model seed.
-- No inferential statistical tests are applied or warranted, given deterministic
-  stability across verified seed runs.
+- The default configuration uses three seeds (1, 2, 3) per condition; the smoke
+  configuration uses seed 1.
+- Historical Phase 4 used five seeds (1–5). Deterministic conditions were stable
+  across those seeds.
+- Day5–Day8 used seeds 1–10. For LLM conditions these are repeated stochastic runs
+  of one synthetic specification, not independent datasets.
+- No inferential statistical tests are reported. Small denominators, repeated
+  seeds, unresolved ground truth, and synthetic fixtures do not support
+  significance claims.
 
 ### Configuration
 
@@ -366,7 +371,11 @@ API key is configured.
 
 ---
 
-## Results
+## Historical Phase 1–4 results (preserved)
+
+This section preserves the original experiment results. It does not replace or
+supersede the later Day5–Day20 evidence summarized below. All figures here are
+descriptive.
 
 ### Executive summary
 
@@ -376,18 +385,18 @@ API key is configured.
   10/10 (opportunity-adjusted rate 1.00); F04 and F11 had no opportunity.
 - **C0_legacy** (conventional) detected 1/12 faults (0.0833 rate), with 15 generated
   cases and a 1.00 clean pass rate.
-- The C1-vs-C0 comparison is confounded: C1 uses 51 cases and a full status/schema/state/rules
-  oracle, while C0 uses 15 cases and a `status < 500` oracle. The experiment does
-  not isolate the effect of schema-aware generation from the effect of a stronger
-  oracle or larger case count.
-- **C2–C8** require LLM credentials. In the default configuration they are marked
-  `BLOCKED`; C2 and C3 were executed separately in a five-seed Phase 4 run with a
-  local Ollama model, and C4–C8 were not evaluated.
-- When LLM credentials are available, preliminary observation suggests that
-  multi-agent pipelines may produce more false positives without proportional
-  recall gains, a finding that requires further investigation.
+- The C1-vs-C0 comparison is confounded: C1 uses 51 cases and a full
+  status/schema/state/rules oracle, while C0 uses 15 cases and a `status < 500`
+  oracle. The experiment does not isolate schema-aware generation from case count
+  or oracle strength.
+- In the default no-provider configuration, C2–C8 are marked `BLOCKED`. C2 and C3
+  were executed separately in the historical five-seed Phase 4 run; dashes below
+  mean “not included in that Phase 4 run,” not “never executed in the project.”
+- The historical Phase 4 observation of more false positives without
+  proportional recall gains was preliminary and does not support a causal or
+  general claim.
 
-### Detailed results table
+### Historical Phase 4 detailed results table
 
 | Condition | Seeds | Cases per run | Clean pass rate | Faults detected | Detection rate | Precision | Recall | F1-score | Opportunity-adjusted detection |
 |---|---|---|---|---|---|---|---|---|---|
@@ -402,11 +411,13 @@ API key is configured.
 | **C7_no_repair** | — | — | — | — | — | — | — | — | — |
 | **C8_status_oracle** | — | — | — | — | — | — | — | — | — |
 
-The five-seed rows are from the Phase 4 execution (`C0_legacy`, `C1_schema`,
-`C2_single_llm`, `C3_multi_llm`). The C1R row is from the default three-seed
-configuration; Phase 4 did not include C1R. An earlier preserved run under a
-prior implementation revision reported 12/12 for C1_schema; the committed
-implementation reproduces 10/12, and that value is reported here.
+The five-seed rows are from the preserved Phase 4 execution (`C0_legacy`,
+`C1_schema`, `C2_single_llm`, `C3_multi_llm`). The C1R row is from the default
+three-seed configuration; Phase 4 did not include C1R. An earlier preserved run
+under a prior implementation revision reported 12/12 for C1_schema; the
+implementation at that time reproduced 10/12, and that value is reported here.
+Later stages use different budgets, fixtures, oracle revisions, or provider
+settings and must be compared only with their stated conditions.
 
 ### Per-condition details
 
@@ -437,19 +448,22 @@ implementation reproduces 10/12, and that value is reported here.
   default-configuration runs. Phase 4 did not include C1R_randomized.
 - 51 generated cases per run; 1.00 clean pass rate.
 
-#### C2–C8
+#### C2–C8 (Phase 4 only)
 
-- Conditions C2_single_llm and C3_multi_llm were executed in Phase 4 using a local
-  Ollama qwen2.5:1.5b model with deterministic validation and oracle. C4–C8 were not
-  included in Phase 4. When LLM API credentials are available, these conditions
-  evaluate single-agent and multi-agent pipeline variants. Without credentials, no
-  results are claimed.
+- Conditions C2_single_llm and C3_multi_llm were executed in the historical Phase 4
+  run using local Ollama `qwen2.5:1.5b` with deterministic validation and oracle.
+  C4–C8 were not included in that run.
+- Later Day7 and Day8 stages executed additional C4/C5/C8 and D7 conditions under
+  a separate seven-case ceiling. Those results are reported in the later-stages
+  section and are not merged into this historical table.
+- Without an enabled provider, these conditions remain blocked and no results are
+  claimed.
 
-### Observations
+### Historical observations
 
-1. **Schema-aware generation is effective**: C1_schema detected 10/12 faults
-   (F04 and F11 had no opportunity), while C0_legacy detects only 1. This is the
-   primary empirical finding.
+1. **Schema-aware generation detected more faults in this fixture**: C1_schema
+   detected 10/12 faults (F04 and F11 had no opportunity), while C0_legacy
+   detected 1. This is a descriptive finding under the original configuration.
 
 2. **Case count and oracle strength confounded**: C1 uses 51 cases and a much
    stronger oracle than C0 (15 cases, `status < 500`). The experiment cannot
@@ -461,49 +475,236 @@ implementation reproduces 10/12, and that value is reported here.
    dominate the detection behavior.
 
 4. **C2_single_llm and C3_multi_llm in Phase 4**: Executed with local Ollama
-   qwen2.5:1.5b, C2 detected 5/12 faults on average (F1=0.8333) and C3 detected
-   4/12 faults on average (F1=0.4706). C4–C8 were not evaluated in Phase 4. When
-   LLM credentials are available, the multi-agent pipeline may produce more false
-   positives without proportional recall gains. Without credentials, no results are
-   claimed.
+    qwen2.5:1.5b, C2 detected 5/12 faults on average (F1=0.8333) and C3 detected
+    4/12 faults on average (F1=0.4706). C4–C8 were not evaluated in that historical
+    run; later stages must be consulted for their evidence. These values are
+    descriptive and do not establish an agent-count effect.
 
 ---
 
-## Key Observations
+## Historical key observations (Phase 1–4)
 
-- **C1_schema achieves F1=1.0** with a full schema/state/rules oracle and 51 test
-  cases. This is the strongest observed result in the experiment.
+- **C1_schema reached F1=1.0** with a full status/schema/state/rules oracle and 51
+  test cases in the original Shop fixture.
+- **C0_legacy reached F1=0.333** with a weaker `status < 500` oracle and 15 cases.
+  The comparison is confounded by both oracle strength and case count.
+- **C1R_randomized matched C1_schema** in the preserved default-configuration runs
+  (10/12, F1=1.0), but this does not isolate the effect of randomized values.
+- **Phase 4 C2/C3 results were mixed** (C2 F1=0.8333, C3 F1=0.4706) and are not
+  evidence of an agent-count or feedback-loop causal effect.
+- **Seeds are not independent datasets**. Deterministic conditions were stable,
+  while later LLM seeds are repeated stochastic runs of the same synthetic spec.
+- **The oracle is repository-authored and spec-coupled**, not an independent
+  human-authored ground truth.
 
-- **C0_legacy achieves F1=0.333** with a `status < 500` oracle and 15 test cases.
-  The low detection rate is primarily due to the weak oracle (F12 is not detected
-  because 200 < 500 is not a failure) and the small case count.
+---
 
-- **C1R_randomized**: Matches C1_schema exactly (10/12, F1 = 1.0) in the verified
-  default-configuration runs. The deterministic technique-specific cases, not the
-  randomized functional values, drive detection.
+## Oracle Reliability Audit (Day 3)
 
-- **C2_single_llm and C3_multi_llm in Phase 4**: Executed with local Ollama qwen2.5:1.5b, C2 detected 5/12 faults on average (F1=0.8333) and C3 detected 4/12 faults on average (F1=0.4706). C4–C8 were not evaluated in Phase 4. When LLM credentials are available, the multi-agent pipeline may produce more false positives without proportional recall gains. Without credentials, no results are claimed.
+`configs/oracle_audit.json` runs the same deterministic full-budget pipeline under
+a canonical oracle and five injected oracle defects. The oracle layer exposes
+`oracle_variant` on every evaluation; `canonical` is the default, so all older
+conditions and callers keep their previous behavior. The injected variants are
+deterministic, do not change the fault catalogue, and are documented in
+`agenticapi/evaluation/oracle_ground.py`.
 
-- **Determinism**: Seeds produce identical per-condition results; the outer seed is
-  passed to the LLM provider as the model seed and does not create independent
-  replicates. No inferential statistical tests are warranted given deterministic
-  stability across seeds.
+| Variant | Exact behavior |
+|---|---|
+| `canonical` | Unmodified status, schema, state and business-rule checks. |
+| `status_only` | Status checks only; schema and business rules are skipped; canonical status equivalences remain. |
+| `too_strong` | Requires exact expected status, removes canonical 400/422 and 401/403 equivalences, and forces schema/rule checks. |
+| `auth_blind` | Skips status, schema and rule checks for `AUTH`/`AUTHZ`, while execution errors are still reported. |
+| `state_blind` | Skips status checks for `STATEFUL`/`IDEMPOTENCY` and skips business-rule checks globally; execution errors are still reported. |
+| `false_positive_bias` | Runs canonical checks, then forces `FAIL` with `failure_kind=oracle_bias` for negative/boundary/auth cases and expected 400/401/403/404/422 statuses. |
 
-- **Confounded comparison**: The C1-vs-C0 difference is attributed to a combination
-  of schema-aware generation, larger case count (51 vs 15), and a stronger oracle
-  (status/schema/state/rules vs `status < 500`). The experiment does not isolate
-  any single factor.
+Audit run (seed 1):
 
-- **Negative finding**: Adding more agents and feedback loops (conditions C2–C8)
-  does not automatically improve detection. C2_single_llm and C3_multi_llm in Phase 4
-  showed mixed results (C2 F1=0.8333, C3 F1=0.4706). When LLM-enabled with proper
-  credentials, the multi-agent pipeline may produce more false positives without
-  proportional recall gains. This requires further investigation with proper credentials
-  and statistical evaluation across multiple specs.
+```bash
+python -m agenticapi run --config configs/oracle_audit.json --seeds 1 --label oracle-day3
+python scripts/oracle_audit_report.py /tmp/oracle_audit_summary.json --output-dir artifacts/oracle-audit
+```
 
-- **Threats to validity** (reiterated): Single synthetic spec, spec-derived oracle,
-  author-made fault catalogue, deterministic stability across seeds; LLM conditions
-  C2 and C3 executed in Phase 4 with Ollama, while C4–C8 were not evaluated.
+| Condition | Oracle | Cases | Detected | Detection rate | Clean pass rate |
+|---|---|---:|---:|---:|---:|
+| `C1_full_budget` | canonical | 51 | 10/12 | 0.8333 | 1.00 |
+| `C1_equal_budget` | canonical | 15 | 5/12 | 0.4167 | 1.00 |
+| `C9_oracle_status_only` | status_only | 51 | 6/12 | 0.5000 | 1.00 |
+| `C10_oracle_too_strong` | too_strong | 51 | 10/12 | 0.8333 | 1.00 |
+| `C11_oracle_auth_blind` | auth_blind | 51 | 8/12 | 0.6667 | 1.00 |
+| `C12_oracle_state_blind` | state_blind | 51 | 8/12 | 0.6667 | 1.00 |
+| `C13_oracle_false_positive_bias` | false_positive_bias | 51 | 6/12 | 0.5000 | 0.3725 |
+
+The canonical full-budget result reproduces 10/12. The equal-budget control was
+measured at 5/12 and is not hardcoded. The oracle reliability audit changed the
+rank order in one case: `too_strong` tied the canonical full-budget score and
+ranked above it by condition id; all other injected variants ranked below it.
+The reported canonical gain over the equal-budget control is 0.4166 in raw
+detection rate, so budget and oracle strength must be reported together.
+
+Generated artifacts: `artifacts/oracle-audit/ranking_comparison.csv`,
+`artifacts/oracle-audit/score_inflation.csv` and
+`artifacts/oracle-audit/ranking_reversals.json`.
+
+## Execution Feedback and Second Dataset (Day 4)
+
+`configs/day4_ablation.json` runs a controlled seed-1 ablation with the
+deterministic local provider. `execution_feedback_enabled` is `False` by default
+and only `C7_no_repair` enables it; `C6_no_execution_feedback` retains the
+existing `use_execution_feedback=False` flag. When clean execution fails, C7
+reprioritizes the failed operation, regenerates one feedback case, validates it,
+and executes it. No repair loop is used in C7.
+
+| Condition | Cases | Detected | Detection rate | Precision | Recall | F1 | Clean pass rate | Feedback requested/applied |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| `C0_legacy` | 15 | 1/12 | 0.0833 | 1.0000 | 0.2000 | 0.3333 | 1.0000 | 1 / 0 |
+| `C1_schema` | 51 | 10/12 | 0.8333 | 1.0000 | 1.0000 | 1.0000 | 0.9804 | 1 / 0 |
+| `C1R_randomized` | 51 | 10/12 | 0.8333 | 1.0000 | 1.0000 | 1.0000 | 0.9804 | 1 / 0 |
+| `C1_full_budget` | 51 | 10/12 | 0.8333 | 1.0000 | 1.0000 | 1.0000 | 0.9804 | 1 / 0 |
+| `C1_equal_budget` | 15 | 5/12 | 0.4167 | 1.0000 | 1.0000 | 1.0000 | 1.0000 | 1 / 0 |
+| `C6_no_execution_feedback` | 51 | 10/12 | 0.8333 | 1.0000 | 1.0000 | 1.0000 | 0.9804 | 0 / 0 |
+| `C7_no_repair` | 52 | 10/12 | 0.8333 | 1.0000 | 1.0000 | 1.0000 | 0.9615 | 1 / 1 |
+
+The C6/C7 difference is behavioral: C6 requested no feedback and produced 51
+cases; C7 requested feedback for one clean failure on `create_order`, raised
+that operation's priority from 90 to 1090, added
+`create_order__feedback_negative`, and produced 52 cases. Fault detection stayed
+at 10/12 for both conditions. The extra feedback case failed the clean run, so
+C7's clean pass rate decreased by one case. This result does not support a
+detection gain from execution feedback on this catalogue.
+
+`configs/day4_v2.json` runs `C1_schema` on `datasets/shop_openapi3_v2.json`
+without changing the original dataset. All seven operations executed and
+produced 19 clean cases; no run failed with the previous
+`unknown operation_id: get_order` error.
+
+| Operation | Cases | Observed status codes | Oracle PASS/FAIL |
+|---|---:|---|---:|
+| `health` | 2 | 200, 200 | 1 / 1 |
+| `list_users` | 2 | 200, 401 | 2 / 0 |
+| `create_user` | 3 | 400, 400, 401 | 2 / 1 |
+| `list_products` | 2 | 200, 200 | 0 / 2 |
+| `create_product` | 4 | 201, 400, 400, 401 | 4 / 0 |
+| `list_orders` | 2 | 200, 401 | 1 / 1 |
+| `create_order` | 4 | 201, 404, 400, 401 | 3 / 1 |
+
+The v2 run detected 4/6 applicable faults with precision 1.0000, recall 1.0000
+and F1 1.0000. Clean pass rate was 13/19 (0.6842). The remaining clean failures
+are spec/mock semantic mismatches: global security expects 401 on `health` and
+`list_products` while the mock allows them, generated JSON bodies do not satisfy
+the multipart-only `/users` request body, v2 responses use string IDs where the
+schema declares integers, and one negative `create_order` case receives 404
+instead of 400. These are documented limitations, not execution failures.
+
+Generated Day 4 artifacts: `artifacts/day4/day4-summary.json`,
+`artifacts/day4/day4-analysis.json`, and
+`artifacts/day4/runs/20261120T123821Z-day4-ablation` and
+`artifacts/day4/runs/20261120T123837Z-day4-v2`.
+
+---
+
+## Later research stages (Day5–Day20)
+
+These stages are separate from the original Phase 1–4 experiments. They use
+explicit budgets, later implementation revisions, additional synthetic fixtures,
+or audit-specific protocols. Values below are descriptive; no significance,
+causal effect, or general superiority is claimed. Repeated seeds are repeated
+runs of the same synthetic specification, not independent datasets.
+
+### Day5 — equal-budget seed study
+
+Primary run: `artifacts/day5-seed-study/runs/20261120T181124Z-day5-seed-study`
+
+- Shop OpenAPI v2; seeds 1–10; deterministic provider; zero LLM calls.
+- 80-case configured base budget.
+- C1_schema and C1R_randomized each completed 10/10 runs.
+- Both conditions: detection `0.6667`; opportunity-adjusted detection `1.0`.
+
+### Day6 — equal-budget LLM comparison
+
+Primary runs:
+
+- `artifacts/day6-equal-budget/runs/20261121T051743Z-day6-equal-budget`
+- `artifacts/day6-equal-budget/runs/20261121T060506Z-day6-equal-budget`
+
+Local Ollama `qwen2.5:1.5b`; seeds 1–10; shared seven-case ceiling.
+
+| Condition | Completed | Detection | Opportunity-adjusted | Mean LLM calls |
+|---|---:|---:|---:|---:|
+| C3_multi_llm | 10/10 | 0.0 | 0.0 | 4 |
+| C2_single_llm | 10/10 | 0.0167 | 0.1 | 1 |
+
+The cost field was unavailable/null. It must not be interpreted as a measured
+monetary cost of zero.
+
+### Day7 — single-variable ablation study
+
+Primary run: `artifacts/day7-ablation/runs/20261121T065022Z-day7-ablation`
+
+- Shop OpenAPI v2; local Ollama `qwen2.5:1.5b`; shared seven-case ceiling.
+- Six conditions × 10 seeds = 60/60 completed runs.
+
+| Condition | Detection | Opportunity-adjusted |
+|---|---:|---:|
+| C3_multi_llm | 0.0 | 0.0 |
+| C4_no_planner | 0.15 | 0.9 |
+| C5_no_validator | 0.0 | 0.0 |
+| C8_status_oracle | 0.0 | 0.0 |
+| D7_execution_feedback | 0.0 | 0.0 |
+| D7_no_repair | 0.0 | 0.0 |
+
+C6_no_execution_feedback was a no-op and C7_no_repair was two-variable
+confounded, so neither is used in the single-variable ablation matrix. The table
+reports descriptive outcomes, not causal effects.
+
+### Day8 — second synthetic dataset
+
+Primary result: `artifacts/day8-second-dataset/runs/20261121T125027Z-day8-second-dataset/summary.json`
+
+- DeskOps synthetic Facilities Repair API; eight conditions × 10 seeds = 80/80
+  completed; shared seven-case ceiling.
+- Shop and DeskOps are different synthetic domains, not independent real-world
+  replications.
+
+| Condition | Detection | Opportunity-adjusted | F1 | Mean LLM calls |
+|---|---:|---:|---:|---:|
+| C1_schema | 0.3333 | 0.6667 | 0.8 | 0 |
+| C1R_randomized | 0.3333 | 0.6667 | 0.8 | 0 |
+| C3_multi_llm | 0.3333 | 0.6667 | 0.8 | 3 |
+| C4_no_planner | 0.3333 | 0.6667 | 0.8 | 2 |
+| C5_no_validator | 0.3333 | 0.6667 | 0.8 | 3 |
+| D7_no_repair | 0.3333 | 0.6667 | 0.8 | 3 |
+| D7_execution_feedback | 0.3333 | 0.6667 | 0.8 | 5 |
+| C8_status_oracle | 0.1667 | 0.3333 | 0.5 | 3 |
+
+Separate C8 retries are preserved as supplementary evidence and are not merged
+into the primary 80-run experiment.
+
+### Day12–Day20 corrected evaluation and audits
+
+| Stage | Verified conclusion |
+|---|---|
+| Day12 | Corrected evaluation design: 3 configs, 54 matrix rows; invalid and confounded historical comparisons explicitly excluded; no experiments were run. |
+| Day13 | Deterministic Shop and DeskOps runs each completed 6/6. The full corrected Shop LLM run was aborted after Ollama read timeouts; partial evidence was preserved. |
+| Day14 | Integrity validation passed for completed rows; 12/12 deterministic reruns were semantically reproducible after excluding timing fields. |
+| Day15 | Analysis used 12 completed deterministic primary rows plus 6 partial-run deterministic supplementary rows; results were descriptive only. |
+| Day16 | Ablation inventory: 24 completed, 6 blocked, 48 missing; deterministic generation coverage was complete only. No causal effects were reported. |
+| Day17 | No genuine independent human labels or adjudications existed; a blinded review package was prepared but left blank. |
+| Day18 | Shop and DeskOps ground-truth completeness fixes were implemented. Focused tests: 6 passed; full suite: 142 passed. Earlier experiment outputs were not rerun. |
+| Day19 | Evidence matrix, claim ledger, limitations, paper outline, results draft, reproducibility statement, and data-availability statement were completed. |
+| Day20 | Final audit recorded 142 tests passed, Ruff passed, Mypy passed across 56 files, secret scan passed, and historical preservation checks passed. |
+
+Day20 final classifications:
+
+- Implementation and preservation: `PASS`.
+- Evidence integrity and deterministic reproducibility: `PASS WITH LIMITATIONS`.
+- LLM ablation evidence: `BLOCKED`.
+- Human validation: `BLOCKED`.
+- Statistical inference: `NOT_PERFORMED`.
+- Research release: `NOT_READY_FOR_RELEASE`.
+- Internal audit continuation: `READY_FOR_INTERNAL_AUDIT_CONTINUATION`.
+
+The complete audit is in `artifacts/day20-final-audit/FINAL_PROJECT_AUDIT.md`,
+with release status in `artifacts/day20-final-audit/RELEASE_READINESS.md`.
 
 ---
 
@@ -529,11 +730,18 @@ rest-api-fault-detection-llm/
 │
 ├── agents/                  legacy agent implementation (preserved unchanged)
 ├── services/                legacy service implementations (preserved unchanged)
-├── configs/                 smoke and default experiment configs
-├── datasets/                OpenAPI 3 and Swagger 2 fixtures
+├── configs/                 smoke, default, equal-budget, ablation, and audit configs
+├── datasets/                synthetic OpenAPI 3 and Swagger 2 fixtures
 ├── generated_tests/         generated test files per condition/seed
 ├── artifacts/
-│   └── runs/                per-run evidence (git-ignored)
+│   ├── runs/                original per-run evidence (git-ignored)
+│   ├── README.md            artifact inventory and preservation notes
+│   ├── day5-seed-study/     equal-budget seed study
+│   ├── day6-equal-budget/   equal-budget LLM comparison
+│   ├── day7-ablation/       single-variable ablation study
+│   ├── day8-second-dataset/ synthetic second-dataset study
+│   └── day12-corrected-evaluation-design/ … day20-final-audit/
+│                            corrected evaluation and audit trail
 │
 ├── docs/
 │   ├── index.md             documentation landing page
@@ -549,7 +757,7 @@ rest-api-fault-detection-llm/
 │   └── repository_audit.md  original architecture and audit findings
 │
 ├── scripts/                 automation and utility scripts
-├── tests/                   66 test suite
+├── tests/                   142-test suite (Day20 verification)
 └── .github/
     └── workflows/           CI/CD workflows
 ```
@@ -718,14 +926,20 @@ differential ground truth, as implemented in `agenticapi/evaluation/metrics.py`:
 
 ### Ground truth and fault classification
 
-- Faults are injected through the mock API's admin endpoint.
-- The ground truth is computed differentialy: a fault is "observed" when a test
-  case that exercises the fault passes on the clean run and fails under the injected
-  fault.
+- Faults are injected through the synthetic mock API's admin endpoint.
+- Differential ground truth uses three states: `True` when clean evidence confirms
+  the fault, `False` when clean evidence confirms its absence, and `None` when
+  evidence is missing, incomplete, inconclusive, mixed, or conflicting.
+- `None` cases are excluded from binary denominators; they are not treated as
+  false negatives, false positives, oracle gaps, or detections.
 - `ERROR` and `INVALID_TEST` outcomes are reported separately and are never counted
   as detections.
-- Spurious detections, oracle gaps, and agreements are tracked but not included in
-  the primary TP/FP/FN/TN matrix.
+- Day18 added completeness checks to Shop and DeskOps signature resolution so
+  missing status codes or body fields resolve to `None`. These fixes apply to
+  later evaluations and did not retroactively change earlier experiment outputs.
+- Spurious detections, oracle gaps, and agreements are tracked separately from
+  the primary TP/FP/FN/TN matrix. Oracle gaps are recorded as GT `True` with no
+  oracle detection; the metrics loop does not attribute a mechanism.
 
 ### Per-condition evaluation
 
@@ -736,61 +950,70 @@ before analysis.
 
 ### LLM conditions
 
-When LLM credentials are absent, conditions C2–C8 are marked `BLOCKED` and no
-evaluation metrics are computed. When credentials are present, the same metric
-computation pipeline applies, with the addition of LLM call counts, token usage,
-and estimated cost reporting.
+When no LLM provider is enabled, conditions C2–C8 are marked `BLOCKED` and no
+evaluation metrics are computed. When a local or compatible provider is available,
+the same metric pipeline applies, with LLM call counts, token usage, and cost
+reporting only when pricing information is configured. Not all corrected LLM
+conditions completed; timeouts and blocked rows remain visible in the audit
+artifacts.
 
 ---
 
-## Limitations
+## Limitations and research readiness
 
-The following limitations threaten the validity of the experimental findings:
+The following limitations apply across the preserved evidence:
 
-1. **Single synthetic specification**: The experiment uses one 15-operation OpenAPI
-   spec (petstore/shop). Results may not generalize to other APIs with different
-   structures, scales, or domains.
+1. **Synthetic APIs and fault catalogues**: Shop v1/v2 and DeskOps are synthetic
+   fixtures authored for this repository. The 12 Shop faults and 6 DeskOps faults
+   are repository-authored alongside the mock APIs. They are not real-world
+   replications and may favor the generated test strategies.
 
-2. **Spec-derived oracle**: The oracle uses the same specification as the generator.
-   This means observed detections may reflect spec conformance rather than
-   independent human judgment. The C1-vs-C0 comparison is further confounded by
-   oracle strength differences.
+2. **Oracle co-authorship**: The oracle, fault catalogue, specification, and mock
+   implementation were authored together. Detections can show spec conformance
+   under repository-authored expectations, not agreement with independent human
+   judgment.
 
-3. **Author-made fault catalogue**: The 12 injected faults are authored alongside
-   the mock API. The catalogue may favor schema-aware cases, creating a bias
-   toward C1_schema detection.
+3. **Unresolved ground truth**: Tri-state ground truth leaves many cases `None`.
+   Unresolved cases are excluded from binary denominators and are not coerced into
+   negatives.
 
-4. **One mock API implementation**: The local loopback mock API is a simplified
-   representation of a real REST API. Fault models, timing, concurrency, and
-   production-scale load are not represented.
+4. **No independent human validation**: No genuine independent reviewer labels,
+   reviewer completion dates, or adjudications exist. The Day17 review package is
+   blinded and blank. R1/R2 files are exploratory only and must not be reported as
+   inter-rater agreement.
 
-5. **One LLM deployment**: The deterministic conditions do not use LLMs.
-   C2_single_llm and C3_multi_llm were executed in Phase 4 using a local Ollama
-   qwen2.5:1.5b model with five seeds each; C4–C8 were not evaluated. No claims
-   about multi-agent LLM behavior are supported without proper credentials.
+5. **Incomplete LLM evidence**: Historical paid-model results, Phase 4 and
+   Day5–Day8 local-Ollama results, and the Day13 corrected audit are distinct
+   stages. The corrected full Shop LLM matrix was aborted after Ollama read
+   timeouts; partial evidence was preserved. Day16 recorded 24 completed, 6
+   blocked, and 48 missing ablation rows.
 
-6. **Deterministic stability across seeds**: Seeds produce identical per-condition
-   results because the generation prompt does not incorporate the outer seed.
-   This means the experiment effectively has one outcome per condition, not
-   independent replicates. No inferential statistical tests are appropriate.
+6. **Seeds are not independent datasets**: Deterministic seeds were stable, and
+   LLM seeds were repeated stochastic runs of the same synthetic specification.
+   The project does not claim independent statistical samples.
 
-7. **Confounded C1-vs-C0 comparison**: The difference between C1 and C0 is
-   attributed to schema-aware generation, larger case count (51 vs 15), and a
-   stronger oracle (status/schema/state/rules vs `status < 500`). The experiment
-   does not isolate the effect of any single factor.
+7. **No statistical inference**: No p-values, confidence intervals, bootstraps,
+   effect sizes, or significance claims were produced. Day15–Day20 results are
+   descriptive.
 
-8. **No inferential statistics**: With three deterministic seeds and one API, no
-   inferential statistical test is appropriate. A future study needs multiple
-   specs, repeated stochastic runs, and confidence intervals.
+8. **No causal or general claims**: Ablation differences are descriptive under
+   specific fixtures, budgets, prompts, and local model behavior. The evidence
+   does not establish causal component effects, domain superiority, or general
+   superiority of multi-agent systems.
 
-9. **LLM conditions C2–C8**: C2_single_llm and C3_multi_llm were executed only in
-   the Phase 4 local-Ollama run; C4–C8 were not evaluated. Any claim about
-   single-agent or multi-agent LLM performance remains speculative.
+9. **Comparability constraints**: Original full-budget runs, equal-budget runs,
+   ablation runs, and corrected-audit runs differ in budgets, fixtures, oracle
+   revisions, or provider settings. They are reported separately rather than
+   pooled.
 
-10. **Randomized values only affect functional bodies**: C1R_randomized confirms
-    that technique-specific cases (not randomized functional values or query values)
-    drive the detection behavior. This limits the generalizability of findings to
-    scenarios where functional value diversity matters.
+10. **No retrospective correction**: Day18 ground-truth completeness fixes apply
+    to later evaluations; earlier experiment outputs were deliberately preserved
+    unchanged.
+
+11. **Research readiness**: Implementation and preservation audits pass, but LLM
+    ablation evidence and human validation are blocked. The repository is
+    `NOT_READY_FOR_RELEASE` for research claims and
+    `READY_FOR_INTERNAL_AUDIT_CONTINUATION`.
 
 ---
 
@@ -798,42 +1021,32 @@ The following limitations threaten the validity of the experimental findings:
 
 The following research directions are identified for future investigation:
 
-- **Multiple OpenAPI specifications**: Repeat the experiment across diverse API
-  specs (e-commerce, banking, healthcare, etc.) to assess generalizability of
-  findings.
+- **Complete the corrected LLM matrix**: Re-run blocked and missing Day13–Day16 LLM
+  conditions under a stable provider, preserving all timeout evidence.
 
-- **LLM condition execution with proper credentials**: Configure Ollama or a
-  compatible LLM endpoint and execute conditions C2–C8 to evaluate the impact
-  of single-agent and multi-agent pipelines on fault detection, precision,
-  recall, and F1-score.
+- **Independent human validation**: Obtain genuine reviewer labels, reviewer
+  provenance, completion dates, and adjudications before making oracle-quality
+  claims.
 
-- **Statistical evaluation across specs**: With multiple specs and multiple
-  stochastic runs, apply inferential statistical tests (e.g., McNemar's test,
-  bootstrap confidence intervals) to determine whether observed differences are
-  statistically significant.
+- **Independent APIs**: Add independently authored APIs and fault catalogues;
+  additional seeds of the same synthetic specification do not provide independent
+  datasets.
 
-- **Larger case counts for conventional baseline**: Increase the number of
-  conventional test cases (C0) to match the case count of schema-based
-  approaches, isolating the effect of schema-aware generation from case count.
+- **Predefined statistical analysis**: Only after sufficient independent evidence
+  exists, preregister and apply appropriate tests or confidence intervals.
 
-- **Oracle independence**: Develop a human-authored, spec-independent oracle to
-  reduce the spec-derived oracle threat to validity.
+- **Oracle independence**: Develop human-authored, spec-independent expectations
+  to reduce oracle co-authorship bias.
 
-- **Explore additional ablations**: Investigate additional pipeline configurations
-  beyond C4–C8 (e.g., generator-only with deterministic validator, or planner +
-  validator without generator LLM calls).
+- **Ground-truth completeness**: Reduce unresolved `None` cases with evidence that
+  meets the tri-state policy; never coerce missing evidence into negatives.
 
-- **Concurrent execution and performance**: Measure wall-clock duration, token
-  usage, and estimated cost for LLM-enabled conditions across different hardware
-  and model configurations.
+- **Cost measurement**: Where monetary claims are needed, configure explicit
+  pricing and report measured values; null cost fields are not zero-cost results.
 
-- **False positive analysis**: When LLM conditions are enabled, systematically
-  analyze false positive cases to understand why the multi-agent pipeline may
-  produce more FP without proportional recall gains.
-
-- **Stateful and business-rule fault expansion**: Extend the fault catalogue with
-  additional stateful and business-rule faults to assess whether schema-aware
-  generation generalizes beyond schema and status faults.
+- **Broader fault types**: Expand synthetic catalogues with additional stateful,
+  authorization, and business-rule faults under budgets that give each fault a
+  real execution opportunity.
 
 ---
 
@@ -852,6 +1065,9 @@ The following research directions are identified for future investigation:
 | `docs/reproducibility.md` | Complete instructions for another researcher to reproduce the experiments |
 | `docs/related_work.md` | Verified related research only |
 | `docs/repository_audit.md` | Original architecture, audit findings, and changes made |
+| `artifacts/README.md` | Artifact inventory and preservation guidance |
+| `artifacts/day20-final-audit/FINAL_PROJECT_AUDIT.md` | Final Day20 audit and release classification |
+| `artifacts/day20-final-audit/RELEASE_READINESS.md` | Final release-readiness checklist |
 
 Each document in the `docs/` directory serves a distinct purpose and can be accessed
 via relative links from the README and from each other.
@@ -867,6 +1083,7 @@ Kandel, I. (2026). Beyond Schema-Based Testing: An Empirical Evaluation of Feedb
 https://github.com/TechCharlie0/rest-api-fault-detection-llm
 ```
 
+This is an unpublished research implementation. No journal or conference publication, peer-review acceptance, institutional affiliation, or funding is claimed.
 ---
 
 ## License

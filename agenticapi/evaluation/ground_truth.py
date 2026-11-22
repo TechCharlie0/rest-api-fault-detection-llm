@@ -49,6 +49,10 @@ def _status(step: dict[str, Any]) -> int | None:
     return value if isinstance(value, int) else None
 
 
+def _statuses_complete(responses: list[dict[str, Any]]) -> bool:
+    return all(_status(response) is not None for response in responses)
+
+
 def _is_number(value: Any) -> bool:
     return isinstance(value, (int, float)) and not isinstance(value, bool)
 
@@ -65,6 +69,16 @@ def _pairs(case: Case, record: Record) -> list[tuple[dict[str, Any], dict[str, A
         for case_step, record_step in zip(case_steps, record_steps, strict=False)
         if isinstance(case_step, dict) and isinstance(record_step, dict)
     ]
+
+
+def _resolve_booleans(values: list[bool]) -> bool | None:
+    if not values:
+        return None
+    if all(values):
+        return True
+    if not any(values):
+        return False
+    return None
 
 
 def _idempotency_key(step: dict[str, Any]) -> str:
@@ -186,14 +200,31 @@ def observed_fault_signature(case: Case, record: Record, fault_id: str) -> bool 
         ]
         if not relevant:
             return None
+        if not _statuses_complete(relevant):
+            return None
         if fault_id == "F01":
-            return any(_status(response) == 500 for response in relevant)
+            return _resolve_booleans(
+                [_status(response) == 500 for response in relevant]
+            )
         bodies = [_body(response) for response in relevant]
         if fault_id == "F02":
-            return any(isinstance(body.get("price"), str) for body in bodies)
+            if any("price" not in body for body in bodies):
+                return None
+            return _resolve_booleans(
+                [isinstance(body.get("price"), str) for body in bodies]
+            )
         if fault_id == "F03":
-            return any(not body.get("name") for body in bodies)
-        return any(_is_number(body.get("stock")) and body["stock"] < 0 for body in bodies)
+            if any("name" not in body for body in bodies):
+                return None
+            return _resolve_booleans([not body.get("name") for body in bodies])
+        if any("stock" not in body for body in bodies):
+            return None
+        return _resolve_booleans(
+            [
+                _is_number(body.get("stock")) and body["stock"] < 0
+                for body in bodies
+            ]
+        )
     if fault_id == "F04":
         relevant = [
             response
@@ -203,9 +234,11 @@ def observed_fault_signature(case: Case, record: Record, fault_id: str) -> bool 
             and _is_number(_body(stimulus).get("price"))
             and _body(stimulus)["price"] < 0
         ]
-        if not relevant:
+        if not relevant or not _statuses_complete(relevant):
             return None
-        return any(_status(response) == 201 for response in relevant)
+        return _resolve_booleans(
+            [_status(response) == 201 for response in relevant]
+        )
     if fault_id == "F05":
         relevant = [
             response
@@ -214,9 +247,11 @@ def observed_fault_signature(case: Case, record: Record, fault_id: str) -> bool 
             and _path_matches(str(stimulus.get("path", "")), "/orders")
             and not stimulus.get("auth")
         ]
-        if not relevant:
+        if not relevant or not _statuses_complete(relevant):
             return None
-        return any(_status(response) == 200 for response in relevant)
+        return _resolve_booleans(
+            [_status(response) == 200 for response in relevant]
+        )
     if fault_id == "F06":
         relevant = [
             response
@@ -225,12 +260,14 @@ def observed_fault_signature(case: Case, record: Record, fault_id: str) -> bool 
             and _path_matches(str(stimulus.get("path", "")), "/orders/o1")
             and bool(stimulus.get("auth"))
         ]
-        if not relevant:
+        if not relevant or not _statuses_complete(relevant):
             return None
-        return any(_status(response) == 200 for response in relevant)
+        return _resolve_booleans(
+            [_status(response) == 200 for response in relevant]
+        )
     if fault_id == "F07":
         deleted: set[str] = set()
-        saw_relevant = False
+        relevant_responses: list[dict[str, Any]] = []
         for stimulus, response in pairs:
             path = str(stimulus.get("path", ""))
             if _method(stimulus) == "DELETE" and _path_matches(
@@ -243,10 +280,12 @@ def observed_fault_signature(case: Case, record: Record, fault_id: str) -> bool 
                 and _method(stimulus) == "GET"
                 and _path_matches(path, "/products/{product_id}")
             ):
-                saw_relevant = True
-                if _status(response) == 200:
-                    return True
-        return False if saw_relevant else None
+                relevant_responses.append(response)
+        if not relevant_responses or not _statuses_complete(relevant_responses):
+            return None
+        return _resolve_booleans(
+            [_status(response) == 200 for response in relevant_responses]
+        )
     if fault_id == "F08":
         relevant = [
             response
@@ -256,9 +295,11 @@ def observed_fault_signature(case: Case, record: Record, fault_id: str) -> bool 
             and _is_number(_body(stimulus).get("quantity"))
             and _body(stimulus)["quantity"] > 5
         ]
-        if not relevant:
+        if not relevant or not _statuses_complete(relevant):
             return None
-        return any(_status(response) == 201 for response in relevant)
+        return _resolve_booleans(
+            [_status(response) == 201 for response in relevant]
+        )
     if fault_id == "F09":
         relevant = [
             response
@@ -267,14 +308,25 @@ def observed_fault_signature(case: Case, record: Record, fault_id: str) -> bool 
             and _path_matches(str(stimulus.get("path", "")), "/orders")
             and _idempotency_key(stimulus)
         ]
-        if len(relevant) < 2:
+        if len(relevant) < 2 or not _statuses_complete(relevant):
+            return None
+        if any(
+            _status(response) == 201 and not _body(response).get("id")
+            for response in relevant
+        ):
             return None
         ids = [
             _body(response).get("id")
             for response in relevant
             if _status(response) == 201
         ]
-        return len(ids) >= 2 and len(set(ids)) > 1
+        if not ids and any(_status(response) is None for response in relevant):
+            return None
+        if ids and len(ids) < 2 and any(
+            _status(response) is None for response in relevant
+        ):
+            return None
+        return _resolve_booleans([len(ids) >= 2, len(set(ids)) > 1]) is True
     if fault_id == "F11":
         relevant = [
             response
@@ -283,9 +335,11 @@ def observed_fault_signature(case: Case, record: Record, fault_id: str) -> bool 
             and _path_matches(str(stimulus.get("path", "")), "/products")
             and not _body(stimulus).get("name")
         ]
-        if not relevant:
+        if not relevant or not _statuses_complete(relevant):
             return None
-        return any(_status(response) == 201 for response in relevant)
+        return _resolve_booleans(
+            [_status(response) == 201 for response in relevant]
+        )
     if fault_id == "F12":
         relevant = [
             response
@@ -296,9 +350,11 @@ def observed_fault_signature(case: Case, record: Record, fault_id: str) -> bool 
             and _is_number(_body(stimulus).get("price"))
             and _body(stimulus)["price"] >= 0
         ]
-        if not relevant:
+        if not relevant or not _statuses_complete(relevant):
             return None
-        return any(_status(response) == 200 for response in relevant)
+        return _resolve_booleans(
+            [_status(response) == 200 for response in relevant]
+        )
     return None
 
 
@@ -308,15 +364,21 @@ def differential_ground_truth(
     fault_record: Record,
     fault_id: str,
 ) -> bool | None:
-    """Return True when the fault signature appears only under injection."""
+    """Return a tri-state differential result.
+
+    ``True`` means the fault signature is confirmed under injection and absent
+    from the paired clean execution. ``False`` means both executions confirm
+    absence. ``None`` means either execution is missing, incomplete,
+    inconclusive, or conflicting.
+    """
     fault_signal = observed_fault_signature(case, fault_record, fault_id)
-    if fault_signal is None:
+    if fault_signal is None or clean_record is None:
         return None
-    if not fault_signal:
+    clean_signal = observed_fault_signature(case, clean_record, fault_id)
+    if clean_signal is None:
+        return None
+    if fault_signal is True and clean_signal is False:
+        return True
+    if fault_signal is False and clean_signal is False:
         return False
-    clean_signal = (
-        observed_fault_signature(case, clean_record, fault_id)
-        if clean_record is not None
-        else False
-    )
-    return True if clean_signal is not True else None
+    return None

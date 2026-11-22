@@ -10,6 +10,7 @@ from typing import Any
 
 from agenticapi.agents.base import AgentContext, BaseAgent
 from agenticapi.agents.spec_analyst import SpecAnalysis
+from agenticapi.llm.schemas import SCHEMAS
 from agenticapi.models import (
     Assertion,
     Operation,
@@ -53,24 +54,51 @@ class LLMGenerationError(RuntimeError):
     """Raised when an LLM condition produced no usable cases and fallback is off."""
 
 
+GENERATION_ACCOUNTING_KEY = "generation_accounting"
+
+
+def _empty_generation_accounting(context: AgentContext, source: str) -> dict[str, Any]:
+    return {
+        "source": source,
+        "budget_limit": max(0, int(context.config.max_cases_total)),
+        "raw_generated_attempts": 0,
+        "raw_attempts_within_budget": 0,
+        "llm_raw_attempts": 0,
+        "invalid_generated_cases": 0,
+        "duplicate_generated_cases": 0,
+        "base_cases_before_cap": 0,
+        "base_cases_after_cap": 0,
+        "base_cases_dropped_by_cap": 0,
+        "feedback_cases_generated": 0,
+    }
+
+
 def _media_type(op: Operation) -> str:
     return op.primary_media_type if op.request_body else "application/json"
 
 
-def _path_for(op: Operation, overrides: dict[str, str] | None = None) -> str:
-    path = op.path
+def _path_values(op: Operation, overrides: dict[str, str] | None = None) -> dict[str, str]:
     values = dict(PATH_FIXTURES)
+    for param in op.path_parameters:
+        example = param.example
+        if example is None and isinstance(param.schema, dict):
+            example = param.schema.get("example")
+        if example is not None:
+            values[param.name] = str(example)
     if overrides:
         values.update(overrides)
-    for name, value in values.items():
+    return values
+
+
+def _path_for(op: Operation, overrides: dict[str, str] | None = None) -> str:
+    path = op.path
+    for name, value in _path_values(op, overrides).items():
         path = path.replace("{" + name + "}", str(value))
     return path
 
 
 def _path_params(op: Operation, overrides: dict[str, str] | None = None) -> dict[str, str]:
-    values = dict(PATH_FIXTURES)
-    if overrides:
-        values.update(overrides)
+    values = _path_values(op, overrides)
     return {param.name: values.get(param.name, "sample") for param in op.path_parameters}
 
 
@@ -88,6 +116,13 @@ def _op(op: Operation, method: str, path: str) -> bool:
         _op(op, "GET", "/orders/{order_id}")  matches get_order
     """
     return op.method == method and op.path == path
+
+
+def _find_operation(context: AgentContext, method: str, path: str) -> Operation | None:
+    for op in context.spec.operations:
+        if _op(op, method, path):
+            return op
+    return None
 
 
 def _op_re(op: Operation, method: str, pattern: str) -> bool:
@@ -135,7 +170,8 @@ def _body_for(context: AgentContext, op: Operation, *, overrides: dict[str, Any]
 def _auth_for(op: Operation, *, role: str | None = None, anonymous: bool = False) -> str | None:
     if anonymous or not op.requires_auth:
         return None
-    if role == "admin" or (
+    required_role = str(op.extensions.get("x-agenticapi-required-role", "")).lower()
+    if role == "admin" or required_role in {"admin", "dispatcher"} or (
         (op.method == "POST" and op.path == "/products")
         or (op.method == "PUT" and op.path == "/products/{product_id}")
         or (op.method == "DELETE" and op.path == "/products/{product_id}")
@@ -190,6 +226,8 @@ def _request(
                     "content": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/p9sAAAAASUVORK5CYII=",
                     "content_type": "image/png",
                 }
+            elif isinstance(body, dict) and name in body and name not in step.form:
+                step.form[name] = body[name]
     if op.form_parameters and body is not _MISSING and body is not None:
         step.form = copy.deepcopy(body) if isinstance(body, dict) else {}
     return step
@@ -508,22 +546,26 @@ def _stateful(context: AgentContext, op: Operation, suite: str) -> TestCase | No
             expected_status=201,
         )
         first.capture = {"order_id": "body.id"}
-        get_order = context.spec.operation("get_order")
+        get_order = _find_operation(context, "GET", "/orders/{order_id}")
+        if get_order is None:
+            return None
         second = _request(
             context,
             get_order,
             path_overrides={"order_id": "${order_id}"},
             auth="user",
-            expected_status=200,
+            expected_status=int(get_order.success_status),
         )
-        update_order = context.spec.operation("update_order")
+        update_order = _find_operation(context, "PATCH", "/orders/{order_id}")
+        if update_order is None:
+            return None
         third = _request(
             context,
             update_order,
             path_overrides={"order_id": "${order_id}"},
             body={"status": "paid"},
             auth="user",
-            expected_status=200,
+            expected_status=int(update_order.success_status),
         )
         case = TestCase(
             case_id="create_order__stateful",
@@ -545,19 +587,23 @@ def _stateful(context: AgentContext, op: Operation, suite: str) -> TestCase | No
             expected_status=201,
         )
         first.capture = {"product_id": "body.id"}
-        get_product = context.spec.operation("get_product")
+        get_product = _find_operation(context, "GET", "/products/{product_id}")
+        if get_product is None:
+            return None
         second = _request(
             context,
             get_product,
             path_overrides={"product_id": "${product_id}"},
-            expected_status=200,
+            expected_status=int(get_product.success_status),
         )
-        delete_product = context.spec.operation("delete_product")
+        delete_product = _find_operation(context, "DELETE", "/products/{product_id}")
+        if delete_product is None:
+            return None
         third = _request(
             context,
             delete_product,
             path_overrides={"product_id": "${product_id}"},
-            expected_status=204,
+            expected_status=int(delete_product.success_status),
         )
         fourth = _request(
             context,
@@ -581,37 +627,74 @@ def _stateful(context: AgentContext, op: Operation, suite: str) -> TestCase | No
 
 
 def _idempotency(context: AgentContext, op: Operation, suite: str) -> TestCase | None:
-    if not (op.method == "POST" and op.path == "/orders"):
+    if op.method != "POST":
+        return None
+    if op.path == "/orders":
+        body = _body_for(context, op)
+        first = _request(
+            context,
+            op,
+            body=body,
+            headers={"Idempotency-Key": "idem-fixed-key"},
+            expected_status=201,
+        )
+        first.capture = {"first_order_id": "body.id"}
+        second = _request(
+            context,
+            op,
+            body=body,
+            headers={"Idempotency-Key": "idem-fixed-key"},
+            expected_status=201,
+        )
+        second.capture = {"second_order_id": "body.id"}
+        case = TestCase(
+            case_id="create_order__idempotency",
+            operation_id=op.operation_id,
+            technique=Technique.IDEMPOTENCY,
+            description="Repeating a create with the same Idempotency-Key returns the same order",
+            steps=[first, second],
+            expected_status=201,
+            oracle_rules=["idempotent_create"],
+            generated_by="deterministic",
+            metadata={"suite": suite, "same_fields": ["first_order_id", "second_order_id"]},
+        )
+        _assert_status(case, 201)
+        return case
+    rule = next(
+        (
+            item
+            for item in context.spec.extensions.get("x-agenticapi-business-rules", [])
+            if isinstance(item, dict)
+            and item.get("operation_id") == op.operation_id
+            and item.get("oracle") == "idempotent_create"
+        ),
+        None,
+    )
+    if rule is None:
         return None
     body = _body_for(context, op)
-    first = _request(
-        context,
-        op,
-        body=body,
-        headers={"Idempotency-Key": "idem-fixed-key"},
-        expected_status=201,
-    )
-    first.capture = {"first_order_id": "body.id"}
-    second = _request(
-        context,
-        op,
-        body=body,
-        headers={"Idempotency-Key": "idem-fixed-key"},
-        expected_status=201,
-    )
-    second.capture = {"second_order_id": "body.id"}
+    headers = {"Idempotency-Key": "idem-fixed-key"}
+    status = int(op.success_status)
+    first = _request(context, op, body=body, headers=headers, expected_status=status)
+    first.capture = {"first_id": "body.id"}
+    second = _request(context, op, body=body, headers=headers, expected_status=status)
+    second.capture = {"second_id": "body.id"}
     case = TestCase(
-        case_id="create_order__idempotency",
+        case_id=f"{op.operation_id}__idempotency",
         operation_id=op.operation_id,
         technique=Technique.IDEMPOTENCY,
-        description="Repeating a create with the same Idempotency-Key returns the same order",
+        description="Repeating a create with the same Idempotency-Key returns the same resource",
         steps=[first, second],
-        expected_status=201,
+        expected_status=status,
         oracle_rules=["idempotent_create"],
         generated_by="deterministic",
-        metadata={"suite": suite, "same_fields": ["first_order_id", "second_order_id"]},
+        metadata={
+            "suite": suite,
+            "rule": str(rule.get("id", "")),
+            "same_fields": ["first_id", "second_id"],
+        },
     )
-    _assert_status(case, 201)
+    _assert_status(case, status)
     return case
 
 
@@ -681,7 +764,9 @@ def _business_rule(context: AgentContext, op: Operation, suite: str) -> TestCase
     return None
 
 
-def _dedupe(cases: list[TestCase]) -> list[TestCase]:
+def _dedupe(
+    cases: list[TestCase], accounting: dict[str, Any] | None = None
+) -> list[TestCase]:
     seen: set[tuple[str, str]] = set()
     result: list[TestCase] = []
     for case in cases:
@@ -690,7 +775,61 @@ def _dedupe(cases: list[TestCase]) -> list[TestCase]:
             continue
         seen.add(key)
         result.append(case)
+    if accounting is not None:
+        accounting["duplicate_generated_cases"] += len(cases) - len(result)
     return result
+
+
+def _cap_base_cases(
+    cases: list[TestCase], accounting: dict[str, Any]
+) -> list[TestCase]:
+    budget = int(accounting["budget_limit"])
+    base = cases[:budget]
+    accounting["base_cases_before_cap"] = len(cases)
+    accounting["base_cases_after_cap"] = len(base)
+    accounting["base_cases_dropped_by_cap"] = len(cases) - len(base)
+    return base
+
+
+def _feedback_cases(context: AgentContext, plan: TestPlan, suite: str) -> list[TestCase]:
+    feedback = context.extra.get("execution_feedback") or {}
+    operation_ids = [
+        str(item)
+        for item in (feedback.get("operation_ids") or [])
+        if isinstance(item, str)
+    ]
+    known_operations = context.spec.operation_map()
+    cases: list[TestCase] = []
+    seen: set[str] = set()
+    for operation_id in operation_ids:
+        if operation_id not in known_operations or operation_id in seen:
+            continue
+        seen.add(operation_id)
+        op = context.spec.operation(operation_id)
+        source = _negative(context, op, suite) or _boundary(context, op, suite)
+        if source is None:
+            continue
+        case = copy.deepcopy(source)
+        case.case_id = f"{op.operation_id}__feedback_{source.technique.value}"
+        case.generated_by = "execution_feedback"
+        case.metadata = {**source.metadata, "adaptation": "execution_feedback"}
+        cases.append(case)
+    return cases
+
+
+def _generation_schema(max_cases_total: int) -> dict[str, Any]:
+    """Copy the generation schema with ``cases.maxItems`` bound to the run budget.
+
+    The static schema allows 12 cases so that other configurations can ask for
+    more; a run that declares a smaller ``max_cases_total`` must have the same
+    bound enforced by the grammar, otherwise the model may generate up to 12
+    cases, overshoot ``num_predict``, and return truncated JSON.
+    """
+    schema = copy.deepcopy(SCHEMAS["generation"])
+    cases = schema.get("properties", {}).get("cases")
+    if isinstance(cases, dict) and max_cases_total > 0:
+        cases["maxItems"] = int(max_cases_total)
+    return schema
 
 
 class GeneratorAgent(BaseAgent):
@@ -701,10 +840,27 @@ class GeneratorAgent(BaseAgent):
         analysis: SpecAnalysis | None = None,
     ) -> list[TestCase]:
         started = time.perf_counter()
-        deterministic = self._deterministic(context, plan, analysis)
+        accounting = _empty_generation_accounting(context, "deterministic")
+        context.extra[GENERATION_ACCOUNTING_KEY] = accounting
+        deterministic = self._deterministic(context, plan, analysis, accounting)
+
+        def finish(base: list[TestCase], source: str) -> list[TestCase]:
+            accounting["source"] = source
+            capped = _cap_base_cases(_dedupe(base, accounting), accounting)
+            feedback = _feedback_cases(context, plan, context.config.condition_id)
+            accounting["feedback_cases_generated"] = len(feedback)
+            cases = capped + feedback
+            context.trace(
+                self.name,
+                "generation_budget",
+                f"{len(capped)} base + {len(feedback)} feedback cases",
+            )
+            return cases
+
         if not context.llm_allowed("generation"):
-            context.trace(self.name, "deterministic_generation", f"{len(deterministic)} cases")
-            return deterministic
+            cases = finish(deterministic, "deterministic")
+            context.trace(self.name, "deterministic_generation", f"{len(cases)} cases")
+            return cases
         response = context.gateway.complete(
             "generation",
             {
@@ -712,8 +868,10 @@ class GeneratorAgent(BaseAgent):
                 "allowed_techniques": [technique.value for technique in Technique],
                 "business_rules": context.spec.extensions.get("x-agenticapi-business-rules", []),
                 "max_cases": context.config.max_cases_total,
+                "execution_feedback": context.extra.get("execution_feedback"),
                 "timeout_note": "Use only documented methods and paths. Return JSON only.",
             },
+            response_schema=_generation_schema(context.config.max_cases_total),
         )
         if response.error or not isinstance(response.parsed, dict):
             context.trace(
@@ -725,9 +883,11 @@ class GeneratorAgent(BaseAgent):
                 error=response.error,
             )
             if context.allow_fallback:
-                return deterministic
+                return finish(deterministic, "deterministic_fallback")
             raise LLMGenerationError(f"LLM generation failed: {response.error or 'malformed response'}")
-        llm_cases = self._parse_cases(context, response.parsed.get("cases", []))
+        llm_cases = self._parse_cases(
+            context, response.parsed.get("cases", []), accounting
+        )
         if not llm_cases:
             context.trace(
                 self.name,
@@ -737,7 +897,7 @@ class GeneratorAgent(BaseAgent):
                 provider=response.provider,
             )
             if context.allow_fallback:
-                return deterministic
+                return finish(deterministic, "deterministic_fallback")
             raise LLMGenerationError("LLM generation returned no usable cases")
         if context.allow_fallback:
             covered = {(case.operation_id, case.technique) for case in llm_cases}
@@ -746,7 +906,7 @@ class GeneratorAgent(BaseAgent):
                 for case in deterministic
                 if (case.operation_id, case.technique) not in covered
             )
-        cases = _dedupe(llm_cases)
+        cases = finish(llm_cases, "llm")
         context.trace(
             self.name,
             "llm_generation",
@@ -761,6 +921,7 @@ class GeneratorAgent(BaseAgent):
         context: AgentContext,
         plan: TestPlan,
         analysis: SpecAnalysis | None,
+        accounting: dict[str, Any],
     ) -> list[TestCase]:
         suite = context.config.condition_id
         cases: list[TestCase] = []
@@ -768,6 +929,7 @@ class GeneratorAgent(BaseAgent):
             op = context.spec.operation(item.operation_id)
             per_operation: list[TestCase] = []
             for technique in item.techniques:
+                accounting["raw_generated_attempts"] += 1
                 case: TestCase | None = None
                 if technique is Technique.FUNCTIONAL:
                     case = _functional(context, op, suite)
@@ -787,10 +949,13 @@ class GeneratorAgent(BaseAgent):
                     case = _business_rule(context, op, suite)
                 if case is not None:
                     per_operation.append(case)
+                else:
+                    accounting["invalid_generated_cases"] += 1
                 if len(per_operation) >= item.max_cases:
                     break
             cases.extend(per_operation)
-        return _dedupe(cases)
+        accounting["raw_attempts_within_budget"] += len(cases)
+        return cases
 
     def _operation_payload(self, context: AgentContext, item: TestPlanItem) -> dict[str, Any]:
         op = context.spec.operation(item.operation_id)
@@ -835,20 +1000,37 @@ class GeneratorAgent(BaseAgent):
             },
         }
 
-    def _parse_cases(self, context: AgentContext, raw_cases: Any) -> list[TestCase]:
+    def _parse_cases(
+        self,
+        context: AgentContext,
+        raw_cases: Any,
+        accounting: dict[str, Any] | None = None,
+    ) -> list[TestCase]:
         if not isinstance(raw_cases, list):
             return []
+        budget = max(0, int(context.config.max_cases_total))
+        budgeted = raw_cases[:budget]
+        if accounting is not None:
+            accounting["llm_raw_attempts"] += len(raw_cases)
+            accounting["raw_generated_attempts"] += len(raw_cases)
+            accounting["raw_attempts_within_budget"] += len(budgeted)
         known = context.spec.operation_map()
         cases: list[TestCase] = []
-        for raw in raw_cases[: context.config.max_cases_total]:
+        for raw in budgeted:
             if not isinstance(raw, dict):
+                if accounting is not None:
+                    accounting["invalid_generated_cases"] += 1
                 continue
             operation_id = str(raw.get("operation_id", ""))
             if operation_id not in known:
+                if accounting is not None:
+                    accounting["invalid_generated_cases"] += 1
                 continue
             try:
                 technique = Technique(str(raw.get("technique", "")))
             except ValueError:
+                if accounting is not None:
+                    accounting["invalid_generated_cases"] += 1
                 continue
             op = known[operation_id]
             default_auth = (
@@ -860,6 +1042,8 @@ class GeneratorAgent(BaseAgent):
                 context, op, raw.get("steps", []), default_auth=default_auth
             )
             if not steps:
+                if accounting is not None:
+                    accounting["invalid_generated_cases"] += 1
                 continue
             assertions = [
                 Assertion(

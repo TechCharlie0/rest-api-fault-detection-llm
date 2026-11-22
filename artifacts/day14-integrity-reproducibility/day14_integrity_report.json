@@ -1,0 +1,2389 @@
+{
+  "checks": [
+    {
+      "check": "errors_empty",
+      "condition": "C1_schema",
+      "detail": "[]",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1_schema",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1_schema",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1_schema",
+      "detail": "41",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1_schema",
+      "detail": "[]",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1_schema",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1_schema",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1_schema",
+      "detail": "41",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1_schema",
+      "detail": "[]",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1_schema",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1_schema",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1_schema",
+      "detail": "41",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1R_randomized",
+      "detail": "[]",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1R_randomized",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1R_randomized",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1R_randomized",
+      "detail": "41",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1R_randomized",
+      "detail": "[]",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1R_randomized",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1R_randomized",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1R_randomized",
+      "detail": "41",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1R_randomized",
+      "detail": "[]",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1R_randomized",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1R_randomized",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1R_randomized",
+      "detail": "41",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1_schema",
+      "detail": "[]",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1_schema",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1_schema",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1_schema",
+      "detail": "41",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1_schema",
+      "detail": "[]",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1_schema",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1_schema",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1_schema",
+      "detail": "41",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1_schema",
+      "detail": "[]",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1_schema",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1_schema",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1_schema",
+      "detail": "41",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1R_randomized",
+      "detail": "[]",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1R_randomized",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1R_randomized",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1R_randomized",
+      "detail": "41",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1R_randomized",
+      "detail": "[]",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1R_randomized",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1R_randomized",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1R_randomized",
+      "detail": "41",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1R_randomized",
+      "detail": "[]",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1R_randomized",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1R_randomized",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1R_randomized",
+      "detail": "41",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "blocked_has_error",
+      "condition": "C3_multi_llm",
+      "detail": "[\"LLM generation blocked: LLM generation failed: Ollama request failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=180.0)\"]",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "blocked_executed_zero",
+      "condition": "C3_multi_llm",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "blocked_has_error",
+      "condition": "C3_multi_llm",
+      "detail": "[\"LLM generation blocked: LLM generation failed: Ollama request failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=180.0)\"]",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "blocked_executed_zero",
+      "condition": "C3_multi_llm",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "blocked_has_error",
+      "condition": "C3_multi_llm",
+      "detail": "[\"LLM generation blocked: LLM generation failed: Ollama request failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=180.0)\"]",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "blocked_executed_zero",
+      "condition": "C3_multi_llm",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "condition_result_exists",
+      "condition": "C4_no_planner",
+      "detail": "missing condition_result.json",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "MISSING"
+    },
+    {
+      "check": "condition_result_exists",
+      "condition": "C4_no_planner",
+      "detail": "missing condition_result.json",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "MISSING"
+    },
+    {
+      "check": "condition_result_exists",
+      "condition": "C4_no_planner",
+      "detail": "missing condition_result.json",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "MISSING"
+    },
+    {
+      "check": "condition_result_exists",
+      "condition": "C5_no_validator",
+      "detail": "missing condition_result.json",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "MISSING"
+    },
+    {
+      "check": "condition_result_exists",
+      "condition": "C5_no_validator",
+      "detail": "missing condition_result.json",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "MISSING"
+    },
+    {
+      "check": "condition_result_exists",
+      "condition": "C5_no_validator",
+      "detail": "missing condition_result.json",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "MISSING"
+    },
+    {
+      "check": "condition_result_exists",
+      "condition": "D7_no_repair",
+      "detail": "missing condition_result.json",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "MISSING"
+    },
+    {
+      "check": "condition_result_exists",
+      "condition": "D7_no_repair",
+      "detail": "missing condition_result.json",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "MISSING"
+    },
+    {
+      "check": "condition_result_exists",
+      "condition": "D7_no_repair",
+      "detail": "missing condition_result.json",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "MISSING"
+    },
+    {
+      "check": "condition_result_exists",
+      "condition": "D7_execution_feedback",
+      "detail": "missing condition_result.json",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "MISSING"
+    },
+    {
+      "check": "condition_result_exists",
+      "condition": "D7_execution_feedback",
+      "detail": "missing condition_result.json",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "MISSING"
+    },
+    {
+      "check": "condition_result_exists",
+      "condition": "D7_execution_feedback",
+      "detail": "missing condition_result.json",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "MISSING"
+    },
+    {
+      "check": "condition_result_exists",
+      "condition": "C8_status_oracle",
+      "detail": "missing condition_result.json",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 1,
+      "status": "MISSING"
+    },
+    {
+      "check": "condition_result_exists",
+      "condition": "C8_status_oracle",
+      "detail": "missing condition_result.json",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 2,
+      "status": "MISSING"
+    },
+    {
+      "check": "condition_result_exists",
+      "condition": "C8_status_oracle",
+      "detail": "missing condition_result.json",
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "seed": 3,
+      "status": "MISSING"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1_schema",
+      "detail": "[]",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1_schema",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1_schema",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1_schema",
+      "detail": "40",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1_schema",
+      "detail": "[]",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1_schema",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1_schema",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1_schema",
+      "detail": "40",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1_schema",
+      "detail": "[]",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1_schema",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1_schema",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1_schema",
+      "detail": "40",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1R_randomized",
+      "detail": "[]",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1R_randomized",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1R_randomized",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1R_randomized",
+      "detail": "40",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1R_randomized",
+      "detail": "[]",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1R_randomized",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1R_randomized",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1R_randomized",
+      "detail": "40",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1R_randomized",
+      "detail": "[]",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1R_randomized",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1R_randomized",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1R_randomized",
+      "detail": "40",
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1_schema",
+      "detail": "[]",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1_schema",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1_schema",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1_schema",
+      "detail": "41",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1_schema",
+      "detail": "[]",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1_schema",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1_schema",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1_schema",
+      "detail": "41",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1_schema",
+      "detail": "[]",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1_schema",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1_schema",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1_schema",
+      "detail": "41",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1R_randomized",
+      "detail": "[]",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1R_randomized",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1R_randomized",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1R_randomized",
+      "detail": "41",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1R_randomized",
+      "detail": "[]",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1R_randomized",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1R_randomized",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1R_randomized",
+      "detail": "41",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1R_randomized",
+      "detail": "[]",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1R_randomized",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1R_randomized",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1R_randomized",
+      "detail": "41",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1_schema",
+      "detail": "[]",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1_schema",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1_schema",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1_schema",
+      "detail": "40",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1_schema",
+      "detail": "[]",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1_schema",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1_schema",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1_schema",
+      "detail": "40",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1_schema",
+      "detail": "[]",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1_schema",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1_schema",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1_schema",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1_schema",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1_schema",
+      "detail": "40",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1R_randomized",
+      "detail": "[]",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1R_randomized",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1R_randomized",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1R_randomized",
+      "detail": "40",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1R_randomized",
+      "detail": "[]",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1R_randomized",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1R_randomized",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1R_randomized",
+      "detail": "40",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "errors_empty",
+      "condition": "C1R_randomized",
+      "detail": "[]",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_generated_matches_budget",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_valid_matches_generated",
+      "condition": "C1R_randomized",
+      "detail": "valid=7 generated=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "cases_executed_matches_valid",
+      "condition": "C1R_randomized",
+      "detail": "executed=7 valid=7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_llm_calls_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "base_cases_after_cap_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "feedback_added_cases_zero",
+      "condition": "C1R_randomized",
+      "detail": "0",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "final_executable_cases_seven",
+      "condition": "C1R_randomized",
+      "detail": "7",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "ground_truth_recorded",
+      "condition": "C1R_randomized",
+      "detail": "40",
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "seed": 3,
+      "status": "PASS"
+    }
+  ],
+  "checks_failed": 0,
+  "checks_total": 291,
+  "day13_inventory_status_counts": {
+    "BLOCKED": 3,
+    "COMPLETED": 18,
+    "MISSING": 15
+  },
+  "run_details": [
+    {
+      "expected": 6,
+      "failed_checks": 0,
+      "observed": 6,
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "status_counts": {
+        "COMPLETED": 6
+      }
+    },
+    {
+      "expected": 24,
+      "failed_checks": 0,
+      "observed": 9,
+      "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+      "status_counts": {
+        "BLOCKED": 3,
+        "COMPLETED": 6,
+        "MISSING": 15
+      }
+    },
+    {
+      "expected": 6,
+      "failed_checks": 0,
+      "observed": 6,
+      "run_root": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "status_counts": {
+        "COMPLETED": 6
+      }
+    },
+    {
+      "expected": 6,
+      "failed_checks": 0,
+      "observed": 6,
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "status_counts": {
+        "COMPLETED": 6
+      }
+    },
+    {
+      "expected": 6,
+      "failed_checks": 0,
+      "observed": 6,
+      "run_root": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "status_counts": {
+        "COMPLETED": 6
+      }
+    }
+  ],
+  "status": "PASS"
+}

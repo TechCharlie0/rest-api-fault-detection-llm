@@ -1,0 +1,142 @@
+{
+  "ablation_run": "artifacts/day4/runs/20261120T123821Z-day4-ablation",
+  "c7_feedback": {
+    "adapted_cases": [
+      "create_order__feedback_negative"
+    ],
+    "details": {
+      "details": [
+        {
+          "case_id": "create_order__negative",
+          "messages": [
+            "step 1: expected HTTP 400, got 404"
+          ],
+          "operation_id": "create_order",
+          "outcome": "FAIL",
+          "status": null
+        }
+      ],
+      "operation_ids": [
+        "create_order"
+      ]
+    },
+    "plan_item": {
+      "max_cases": 8,
+      "operation_id": "create_order",
+      "priority": 1090,
+      "rationale": "reprioritized from clean execution feedback",
+      "techniques": [
+        "functional",
+        "negative",
+        "boundary",
+        "auth",
+        "business_rule",
+        "idempotency",
+        "stateful"
+      ]
+    }
+  },
+  "v2_operations": {
+    "create_order": {
+      "cases": 4,
+      "errors": [
+        "step 1: expected HTTP 400, got 404"
+      ],
+      "outcomes": {
+        "FAIL": 1,
+        "PASS": 3
+      },
+      "status_codes": [
+        201,
+        404,
+        400,
+        401
+      ]
+    },
+    "create_product": {
+      "cases": 4,
+      "errors": [],
+      "outcomes": {
+        "PASS": 4
+      },
+      "status_codes": [
+        201,
+        400,
+        400,
+        401
+      ]
+    },
+    "create_user": {
+      "cases": 3,
+      "errors": [
+        "step 1: expected HTTP 201, got 400"
+      ],
+      "outcomes": {
+        "FAIL": 1,
+        "PASS": 2
+      },
+      "status_codes": [
+        400,
+        400,
+        401
+      ]
+    },
+    "health": {
+      "cases": 2,
+      "errors": [
+        "step 1: expected HTTP 401, got 200"
+      ],
+      "outcomes": {
+        "FAIL": 1,
+        "PASS": 1
+      },
+      "status_codes": [
+        200,
+        200
+      ]
+    },
+    "list_orders": {
+      "cases": 2,
+      "errors": [
+        "step 1: response does not match the declared schema: $[0]['id']: 'o2' is not of type 'integer'",
+        "step 1: response does not match the declared schema: $[0]['product_id']: 'p2' is not of type 'integer'"
+      ],
+      "outcomes": {
+        "FAIL": 1,
+        "PASS": 1
+      },
+      "status_codes": [
+        200,
+        401
+      ]
+    },
+    "list_products": {
+      "cases": 2,
+      "errors": [
+        "step 1: response does not match the declared schema: $[0]['id']: 'p1' is not of type 'integer'",
+        "step 1: response does not match the declared schema: $[1]['id']: 'p2' is not of type 'integer'",
+        "step 1: response does not match the declared schema: $[2]['id']: 'p3' is not of type 'integer'",
+        "step 1: expected HTTP 401, got 200"
+      ],
+      "outcomes": {
+        "FAIL": 2
+      },
+      "status_codes": [
+        200,
+        200
+      ]
+    },
+    "list_users": {
+      "cases": 2,
+      "errors": [],
+      "outcomes": {
+        "PASS": 2
+      },
+      "status_codes": [
+        200,
+        401
+      ]
+    }
+  },
+  "v2_run": "artifacts/day4/runs/20261120T123837Z-day4-v2"
+}

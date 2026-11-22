@@ -1,0 +1,42 @@
+[
+  {
+    "path": "artifacts/day17-human-validation-audit/human_validation_package/README.md",
+    "sha256": "4fd3b39c5e84c02eb13acd0186d5c35d2783eb0b7969e11182608ed918ff91ec"
+  },
+  {
+    "path": "artifacts/day17-human-validation-audit/human_validation_package/adjudication_blank.csv",
+    "sha256": "0c15bddf45363fddd8b03313506f79df044e1a7896c6501afeb7e198eb4b1ebf"
+  },
+  {
+    "path": "artifacts/day17-human-validation-audit/human_validation_package/annotation_guidelines.md",
+    "sha256": "fdf332de18fceba96f8f3ed482d5f0a8b3c71ebd7aa92b8cab951a5895d2ed66"
+  },
+  {
+    "path": "artifacts/day17-human-validation-audit/human_validation_package/api_a_openapi.json",
+    "sha256": "f04525039e7680b52f79d1695cf382cc402b5915f20e29caa03a5055a4cc293e"
+  },
+  {
+    "path": "artifacts/day17-human-validation-audit/human_validation_package/api_b_openapi.json",
+    "sha256": "80403b4d9fa5708014a37bed9ebd811bfb59706ed8682ada2f1ceafd617bc3c2"
+  },
+  {
+    "path": "artifacts/day17-human-validation-audit/human_validation_package/blinded_sample.csv",
+    "sha256": "3d3096bea6675a08ae9756256b74a9524a564062eaa76daff72fd34e88858bc9"
+  },
+  {
+    "path": "artifacts/day17-human-validation-audit/human_validation_package/integrity_rules.md",
+    "sha256": "bbb5c63951b22959904aca588c615be9a5f2512e7d3089796ddea5fe41e09ccb"
+  },
+  {
+    "path": "artifacts/day17-human-validation-audit/human_validation_package/reviewer1_blank.csv",
+    "sha256": "68285d86df31fb9423fe58c2851f8e5c4718c6a7784f5acc5be0b51035adea49"
+  },
+  {
+    "path": "artifacts/day17-human-validation-audit/human_validation_package/reviewer2_blank.csv",
+    "sha256": "ffbcc074bfca105ea08ac65196c00bddb8328eb4009b73866b92ae1282ca62e8"
+  },
+  {
+    "path": "artifacts/day17-human-validation-audit/human_validation_package/reviewer_instructions.md",
+    "sha256": "ad44d84bfedd0547940598a7fed695c3a1b4be1d5a8e41329c25c2c5064edb25"
+  }
+]

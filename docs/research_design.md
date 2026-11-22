@@ -75,6 +75,29 @@ against a public service.
   provider is used.
 - **Duration**: wall-clock run time per condition/seed.
 
+### Generation accounting (Day 11.3)
+
+The generation budget is split into base and feedback cases:
+
+- `base_generated_cases` is the number of deduplicated initial cases retained after
+  the configured `max_cases_total` cap. Invalid generated cases are counted in the
+  raw accounting and LLM raw entries consume budget slots before parsing.
+- `feedback_generated_cases` counts execution-feedback adaptations separately.
+  Feedback is appended after the base cap and is not clipped by the base budget.
+- `total_generated_cases` is the sum of base and feedback cases. This is not an
+  equal-total-execution-budget comparison across conditions.
+- `final_executable_cases` records the cases actually executed after validation,
+  code-policy filtering, and repair. Repair replacements do not consume another
+  base slot.
+
+### Three-state ground truth (Day 11.3)
+
+Differential ground truth is `True`, `False`, or `None`. `None` covers missing,
+incomplete, inconclusive, or mixed evidence and is never coerced to `False`.
+Unresolved pairs are excluded from comparable denominators and are reported
+separately; a zero comparable denominator is reported as `None`, not as a zero
+rate.
+
 The primary comparison is `C1` vs `C0`. It is confounded: C0 uses 15 cases and a
 `status < 500` oracle, while C1 uses 51 cases and a full status/schema/rule oracle.
 `C1R` changes functional bodies/query values only. LLM conditions are reported only
@@ -112,3 +135,48 @@ stochastic runs, and confidence intervals.
 - Deterministic conditions are stable across seeds by construction.
 - LLM conditions are blocked, so no claim about agentic LLM benefit is supported.
 - Generated cases are judged by machine, not by external developers.
+
+## Addendum — Day 7 causal-ablation matrix (Nov 21, 2026)
+
+Supersedes the earlier "C6 == C7" notes for Day 7 claims only (`configs/day7_ablation.json`,
+`artifacts/day7-ablation/ablation-validity-matrix.json`):
+- `C3_multi_llm` is the unchanged baseline: 7-case equal budget, canonical oracle, seeds 1-10.
+- The five valid single-variable ablations: `C4_no_planner` (planner off), `C5_no_validator`
+  (validator gate off), `C8_status_oracle` (status-only scoring), `D7_execution_feedback`
+  (feedback enabled), `D7_no_repair` (repair off).
+- `C6_no_execution_feedback` is a runtime no-op: baseline already has `execution_feedback_enabled=False`;
+  exclude from causal claims. `C7_no_repair` changes repair AND enables feedback (confounded);
+  exclude; use `D7_no_repair` for the repair ablation.
+- `C9_oracle_status_only`–`C13_oracle_false_positive_bias` are historical full-budget
+  oracle-defect conditions (different spec/budget, no LLM agents), not part of the Day 7 matrix.
+- C5 orchestrator fix: with `use_validator=False`, repair-rejected invalid cases are retained
+  (previously re-filtered, making C5 identical to baseline).
+
+## Addendum — Day 8 independent second dataset (Nov 21, 2026)
+
+`configs/day8_second_dataset.json` repeats the Day 7 equal-budget matrix on a genuinely
+independent OpenAPI 3 fixture: `datasets/deskops_openapi3.json` (DeskOps Facilities Repair
+API, seven operations, bearer auth, loopback mock). The Shop v1/v2 pair was not treated as
+an independent replication because it shares domain, operation names and mock state.
+
+- Conditions: `C1_schema`, `C1R_randomized`, `C3_multi_llm`, `C4_no_planner`,
+  `C5_no_validator`, `D7_no_repair`, `D7_execution_feedback`, `C8_status_oracle`.
+- Budget and seeds are identical to Day 7: seven total cases, one per operation, seeds 1-10.
+- `C3_multi_llm` remains the unchanged baseline; C6_no_execution_feedback and C7_no_repair
+  remain excluded for the same validity reasons as Day 7.
+- The six DeskOps faults `L01`-`L06` cover status, schema, authentication, authorization,
+  state and idempotency. They live in a separate domain catalogue so the Shop 12-fault
+  catalogue and its tests remain unchanged.
+- Cross-dataset comparison is descriptive: different schemas, fault catalogues and mock
+  semantics mean absolute rates are not directly causal estimates of dataset independence.
+
+## Addendum — Day 9 human-validation protocol (Nov 22, 2026)
+
+Day 9 adds a blinded review protocol, not human results. The sampling frame is the canonical
+Day 7 and Day 8 runs; the fixed 28-case slot table is in
+`artifacts/day9-human-validation/sampling_log.json` and `sampling_method.md`.
+
+- Reviewers see `api_fixture` labels (`API-A`/`API-B`) and neutral `Run A`/`Run B` evidence only; condition names, fault IDs, automated predictions and source paths stay in `sample_mapping_private.csv`.
+- Two independent, blank templates use stable `HV-####` IDs; `reviewer_id` is a separate field and is not pre-filled.
+- Agreement analysis is implemented for raw agreement and Cohen's kappa with missing/unclear pairs excluded from denominators; no confidence intervals are reported for the small purposive sample.
+- Human data collection is PENDING. Until genuine independent annotations are returned, Day 9 must be described as implementation of infrastructure, not completed human validation.

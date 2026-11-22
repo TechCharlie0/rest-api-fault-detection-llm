@@ -1,0 +1,3389 @@
+{
+  "experiment": "day8-second-dataset",
+  "config_path": "configs/day8_second_dataset.json",
+  "run_dir": "artifacts/day8-second-dataset/runs/20261121T125027Z-day8-second-dataset",
+  "dataset_sha256": "7a8b3147f77a55962a84d6a2143a32d20909d15c06d65a40c3843705fface5b6",
+  "config": {
+    "name": "day8-second-dataset",
+    "spec_path": "datasets/deskops_openapi3.json",
+    "mock_server": "deskops",
+    "conditions": [
+      "C1_schema",
+      "C1R_randomized",
+      "C3_multi_llm",
+      "C4_no_planner",
+      "C5_no_validator",
+      "D7_no_repair",
+      "D7_execution_feedback",
+      "C8_status_oracle"
+    ],
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "output_dir": "artifacts/day8-second-dataset",
+    "max_cases_per_operation": 1,
+    "max_cases_total": 7,
+    "max_repairs": 2,
+    "pytest_timeout_seconds": 180,
+    "llm_timeout_seconds": 180,
+    "max_llm_calls": 60,
+    "max_cost_usd": 0.0,
+    "allow_llm_fallback": false,
+    "llm_provider": "ollama",
+    "llm_model": "qwen2.5:1.5b",
+    "notes": "Day 8 independent second-dataset replication on the DeskOps Facilities Repair API (7 operations, L01-L06 fault catalogue). Same 7-case shared ceiling and seeds 1-10 as Day 7. C1_schema and C1R_randomized are deterministic references; C3_multi_llm is the unchanged baseline; C4_no_planner, C5_no_validator, C8_status_oracle, D7_no_repair and D7_execution_feedback repeat the Day 7 single-variable ablations. C6_no_execution_feedback and C7_no_repair remain excluded as invalid/confounded. Local Ollama qwen2.5:1.5b only, fallback disabled."
+  },
+  "baseline_condition": "C3_multi_llm",
+  "conditions": {
+    "C1_schema": {
+      "completed": 10,
+      "runs": 10,
+      "statuses": [
+        "COMPLETED"
+      ],
+      "per_seed": [
+        {
+          "seed": 1,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 0.3721611090004444,
+          "llm_calls": 0,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 2,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 0.5763575299934018,
+          "llm_calls": 0,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 3,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 0.4497145549976267,
+          "llm_calls": 0,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 4,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 0.2317585689961561,
+          "llm_calls": 0,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 5,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 0.2993538119990262,
+          "llm_calls": 0,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 6,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 0.23303442900214577,
+          "llm_calls": 0,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 7,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 0.18729184800031362,
+          "llm_calls": 0,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 8,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 0.18822730300598778,
+          "llm_calls": 0,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 9,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 0.1844458389969077,
+          "llm_calls": 0,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 10,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 0.18857969899545424,
+          "llm_calls": 0,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        }
+      ],
+      "no_opportunity_sets_observed": [
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ]
+      ],
+      "summary": {
+        "generated": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "valid": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "executed": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "unique_operations": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "clean_pass_rate": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "detection_rate": {
+          "mean": 0.3333,
+          "min": 0.3333,
+          "max": 0.3333
+        },
+        "detection_rate_with_opportunity": {
+          "mean": 0.6667,
+          "min": 0.6667,
+          "max": 0.6667
+        },
+        "f1": {
+          "mean": 0.8,
+          "min": 0.8,
+          "max": 0.8
+        },
+        "runtime_seconds": {
+          "mean": 0.2911,
+          "min": 0.1844,
+          "max": 0.5764
+        },
+        "llm_calls": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "faults_total": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "faults_detected": {
+          "mean": 2.0,
+          "min": 2,
+          "max": 2
+        },
+        "faults_no_opportunity": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "applicable_faults": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "errors": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    "C1R_randomized": {
+      "completed": 10,
+      "runs": 10,
+      "statuses": [
+        "COMPLETED"
+      ],
+      "per_seed": [
+        {
+          "seed": 1,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 0.18331410700193373,
+          "llm_calls": 0,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 2,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 0.19225052899855655,
+          "llm_calls": 0,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 3,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 0.18328510300489143,
+          "llm_calls": 0,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 4,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 0.1847487720006029,
+          "llm_calls": 0,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 5,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 0.21116540000366513,
+          "llm_calls": 0,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 6,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 0.18749592400126858,
+          "llm_calls": 0,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 7,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 0.18504951600334607,
+          "llm_calls": 0,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 8,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 0.18823610800609458,
+          "llm_calls": 0,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 9,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 0.20749788000102853,
+          "llm_calls": 0,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 10,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 0.1926159889990231,
+          "llm_calls": 0,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        }
+      ],
+      "no_opportunity_sets_observed": [
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ]
+      ],
+      "summary": {
+        "generated": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "valid": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "executed": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "unique_operations": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "clean_pass_rate": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "detection_rate": {
+          "mean": 0.3333,
+          "min": 0.3333,
+          "max": 0.3333
+        },
+        "detection_rate_with_opportunity": {
+          "mean": 0.6667,
+          "min": 0.6667,
+          "max": 0.6667
+        },
+        "f1": {
+          "mean": 0.8,
+          "min": 0.8,
+          "max": 0.8
+        },
+        "runtime_seconds": {
+          "mean": 0.1916,
+          "min": 0.1833,
+          "max": 0.2112
+        },
+        "llm_calls": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "faults_total": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "faults_detected": {
+          "mean": 2.0,
+          "min": 2,
+          "max": 2
+        },
+        "faults_no_opportunity": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "applicable_faults": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "errors": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    "C3_multi_llm": {
+      "completed": 10,
+      "runs": 10,
+      "statuses": [
+        "COMPLETED"
+      ],
+      "per_seed": [
+        {
+          "seed": 1,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 326.80250325100496,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 2,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 254.3959671670018,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 3,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 256.26544539099996,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 4,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 263.4622427419963,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 5,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 258.45583532199817,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 6,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 259.04099997799494,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 7,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 262.9343463709956,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 8,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 258.73314719700284,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 9,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 258.3995699950028,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 10,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 257.85702895899885,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        }
+      ],
+      "no_opportunity_sets_observed": [
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ]
+      ],
+      "summary": {
+        "generated": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "valid": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "executed": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "unique_operations": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "clean_pass_rate": {
+          "mean": 0.8571,
+          "min": 0.8571,
+          "max": 0.8571
+        },
+        "detection_rate": {
+          "mean": 0.3333,
+          "min": 0.3333,
+          "max": 0.3333
+        },
+        "detection_rate_with_opportunity": {
+          "mean": 0.6667,
+          "min": 0.6667,
+          "max": 0.6667
+        },
+        "f1": {
+          "mean": 0.8,
+          "min": 0.8,
+          "max": 0.8
+        },
+        "runtime_seconds": {
+          "mean": 265.6347,
+          "min": 254.396,
+          "max": 326.8025
+        },
+        "llm_calls": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "faults_total": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "faults_detected": {
+          "mean": 2.0,
+          "min": 2,
+          "max": 2
+        },
+        "faults_no_opportunity": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "applicable_faults": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "errors": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    "C4_no_planner": {
+      "completed": 10,
+      "runs": 10,
+      "statuses": [
+        "COMPLETED"
+      ],
+      "per_seed": [
+        {
+          "seed": 1,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 247.88777961500455,
+          "llm_calls": 2,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 2,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 148.50765349200083,
+          "llm_calls": 2,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 3,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 144.77017159800016,
+          "llm_calls": 2,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 4,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 142.43485123100254,
+          "llm_calls": 2,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 5,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 141.57273207099934,
+          "llm_calls": 2,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 6,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 141.34387872499792,
+          "llm_calls": 2,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 7,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 143.4282574300014,
+          "llm_calls": 2,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 8,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 142.7896766260019,
+          "llm_calls": 2,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 9,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 141.68118150000373,
+          "llm_calls": 2,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 10,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 1.0,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 142.41872851199878,
+          "llm_calls": 2,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        }
+      ],
+      "no_opportunity_sets_observed": [
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ]
+      ],
+      "summary": {
+        "generated": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "valid": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "executed": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "unique_operations": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "clean_pass_rate": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "detection_rate": {
+          "mean": 0.3333,
+          "min": 0.3333,
+          "max": 0.3333
+        },
+        "detection_rate_with_opportunity": {
+          "mean": 0.6667,
+          "min": 0.6667,
+          "max": 0.6667
+        },
+        "f1": {
+          "mean": 0.8,
+          "min": 0.8,
+          "max": 0.8
+        },
+        "runtime_seconds": {
+          "mean": 153.6835,
+          "min": 141.3439,
+          "max": 247.8878
+        },
+        "llm_calls": {
+          "mean": 2.0,
+          "min": 2,
+          "max": 2
+        },
+        "faults_total": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "faults_detected": {
+          "mean": 2.0,
+          "min": 2,
+          "max": 2
+        },
+        "faults_no_opportunity": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "applicable_faults": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "errors": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    "C5_no_validator": {
+      "completed": 10,
+      "runs": 10,
+      "statuses": [
+        "COMPLETED"
+      ],
+      "per_seed": [
+        {
+          "seed": 1,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 246.33108426899707,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 2,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 294.8930652499985,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 3,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 312.57824105599866,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 4,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 319.9075164869937,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 5,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 328.19726208099746,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 6,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 327.3481609099981,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 7,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 329.40906045000156,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 8,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 442.38948732100107,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 9,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 468.1095403279978,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 10,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 395.23339671400026,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        }
+      ],
+      "no_opportunity_sets_observed": [
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ]
+      ],
+      "summary": {
+        "generated": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "valid": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "executed": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "unique_operations": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "clean_pass_rate": {
+          "mean": 0.8571,
+          "min": 0.8571,
+          "max": 0.8571
+        },
+        "detection_rate": {
+          "mean": 0.3333,
+          "min": 0.3333,
+          "max": 0.3333
+        },
+        "detection_rate_with_opportunity": {
+          "mean": 0.6667,
+          "min": 0.6667,
+          "max": 0.6667
+        },
+        "f1": {
+          "mean": 0.8,
+          "min": 0.8,
+          "max": 0.8
+        },
+        "runtime_seconds": {
+          "mean": 346.4397,
+          "min": 246.3311,
+          "max": 468.1095
+        },
+        "llm_calls": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "faults_total": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "faults_detected": {
+          "mean": 2.0,
+          "min": 2,
+          "max": 2
+        },
+        "faults_no_opportunity": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "applicable_faults": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "errors": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    "D7_no_repair": {
+      "completed": 10,
+      "runs": 10,
+      "statuses": [
+        "COMPLETED"
+      ],
+      "per_seed": [
+        {
+          "seed": 1,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 343.2110433619964,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 2,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 349.99450724399503,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 3,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 362.80736886199884,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 4,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 363.1616675230034,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 5,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 446.22502967799664,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 6,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 493.00315281400253,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 7,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 444.39897015500173,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 8,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 365.06648119099555,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 9,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 385.032697593997,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 10,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 468.806327049002,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        }
+      ],
+      "no_opportunity_sets_observed": [
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ]
+      ],
+      "summary": {
+        "generated": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "valid": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "executed": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "unique_operations": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "clean_pass_rate": {
+          "mean": 0.8571,
+          "min": 0.8571,
+          "max": 0.8571
+        },
+        "detection_rate": {
+          "mean": 0.3333,
+          "min": 0.3333,
+          "max": 0.3333
+        },
+        "detection_rate_with_opportunity": {
+          "mean": 0.6667,
+          "min": 0.6667,
+          "max": 0.6667
+        },
+        "f1": {
+          "mean": 0.8,
+          "min": 0.8,
+          "max": 0.8
+        },
+        "runtime_seconds": {
+          "mean": 402.1707,
+          "min": 343.211,
+          "max": 493.0032
+        },
+        "llm_calls": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "faults_total": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "faults_detected": {
+          "mean": 2.0,
+          "min": 2,
+          "max": 2
+        },
+        "faults_no_opportunity": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "applicable_faults": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "errors": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    "D7_execution_feedback": {
+      "completed": 10,
+      "runs": 10,
+      "statuses": [
+        "COMPLETED"
+      ],
+      "per_seed": [
+        {
+          "seed": 1,
+          "status": "COMPLETED",
+          "generated": 8,
+          "valid": 8,
+          "executed": 8,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.875,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 883.1225920869983,
+          "llm_calls": 5,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 2,
+          "status": "COMPLETED",
+          "generated": 8,
+          "valid": 8,
+          "executed": 8,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.875,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 785.1479898879988,
+          "llm_calls": 5,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 3,
+          "status": "COMPLETED",
+          "generated": 8,
+          "valid": 8,
+          "executed": 8,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.875,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 684.5646808269958,
+          "llm_calls": 5,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 4,
+          "status": "COMPLETED",
+          "generated": 8,
+          "valid": 8,
+          "executed": 8,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.875,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 616.0079349459993,
+          "llm_calls": 5,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 5,
+          "status": "COMPLETED",
+          "generated": 8,
+          "valid": 8,
+          "executed": 8,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.875,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 589.6659862439992,
+          "llm_calls": 5,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 6,
+          "status": "COMPLETED",
+          "generated": 8,
+          "valid": 8,
+          "executed": 8,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.875,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 551.7464384569976,
+          "llm_calls": 5,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 7,
+          "status": "COMPLETED",
+          "generated": 8,
+          "valid": 8,
+          "executed": 8,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.875,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 507.8730978320018,
+          "llm_calls": 5,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 8,
+          "status": "COMPLETED",
+          "generated": 8,
+          "valid": 8,
+          "executed": 8,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.875,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 512.4230327909972,
+          "llm_calls": 5,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 9,
+          "status": "COMPLETED",
+          "generated": 8,
+          "valid": 8,
+          "executed": 8,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.875,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 611.4145749429954,
+          "llm_calls": 5,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 10,
+          "status": "COMPLETED",
+          "generated": 8,
+          "valid": 8,
+          "executed": 8,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.875,
+          "detection_rate": 0.3333333333333333,
+          "detection_rate_with_opportunity": 0.6666666666666666,
+          "f1": 0.8,
+          "runtime_seconds": 773.8527855940047,
+          "llm_calls": 5,
+          "faults_total": 6,
+          "faults_detected": 2,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01",
+            "L02"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        }
+      ],
+      "no_opportunity_sets_observed": [
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ]
+      ],
+      "summary": {
+        "generated": {
+          "mean": 8.0,
+          "min": 8,
+          "max": 8
+        },
+        "valid": {
+          "mean": 8.0,
+          "min": 8,
+          "max": 8
+        },
+        "executed": {
+          "mean": 8.0,
+          "min": 8,
+          "max": 8
+        },
+        "unique_operations": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "clean_pass_rate": {
+          "mean": 0.875,
+          "min": 0.875,
+          "max": 0.875
+        },
+        "detection_rate": {
+          "mean": 0.3333,
+          "min": 0.3333,
+          "max": 0.3333
+        },
+        "detection_rate_with_opportunity": {
+          "mean": 0.6667,
+          "min": 0.6667,
+          "max": 0.6667
+        },
+        "f1": {
+          "mean": 0.8,
+          "min": 0.8,
+          "max": 0.8
+        },
+        "runtime_seconds": {
+          "mean": 651.5819,
+          "min": 507.8731,
+          "max": 883.1226
+        },
+        "llm_calls": {
+          "mean": 5.0,
+          "min": 5,
+          "max": 5
+        },
+        "faults_total": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "faults_detected": {
+          "mean": 2.0,
+          "min": 2,
+          "max": 2
+        },
+        "faults_no_opportunity": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "applicable_faults": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "errors": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    "C8_status_oracle": {
+      "completed": 10,
+      "runs": 10,
+      "statuses": [
+        "COMPLETED"
+      ],
+      "per_seed": [
+        {
+          "seed": 1,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.16666666666666666,
+          "detection_rate_with_opportunity": 0.3333333333333333,
+          "f1": 0.5,
+          "runtime_seconds": 647.7383531489904,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 1,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 2,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.16666666666666666,
+          "detection_rate_with_opportunity": 0.3333333333333333,
+          "f1": 0.5,
+          "runtime_seconds": 2129.261990287996,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 1,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 3,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.16666666666666666,
+          "detection_rate_with_opportunity": 0.3333333333333333,
+          "f1": 0.5,
+          "runtime_seconds": 1194.584234933005,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 1,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 4,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.16666666666666666,
+          "detection_rate_with_opportunity": 0.3333333333333333,
+          "f1": 0.5,
+          "runtime_seconds": 2327.1484417280008,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 1,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 5,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.16666666666666666,
+          "detection_rate_with_opportunity": 0.3333333333333333,
+          "f1": 0.5,
+          "runtime_seconds": 433.121514835002,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 1,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 6,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.16666666666666666,
+          "detection_rate_with_opportunity": 0.3333333333333333,
+          "f1": 0.5,
+          "runtime_seconds": 1924.1506411419978,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 1,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 7,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.16666666666666666,
+          "detection_rate_with_opportunity": 0.3333333333333333,
+          "f1": 0.5,
+          "runtime_seconds": 620.195967733991,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 1,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 8,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.16666666666666666,
+          "detection_rate_with_opportunity": 0.3333333333333333,
+          "f1": 0.5,
+          "runtime_seconds": 1442.2782579970008,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 1,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 9,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.16666666666666666,
+          "detection_rate_with_opportunity": 0.3333333333333333,
+          "f1": 0.5,
+          "runtime_seconds": 1690.492149316,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 1,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        },
+        {
+          "seed": 10,
+          "status": "COMPLETED",
+          "generated": 7,
+          "valid": 7,
+          "executed": 7,
+          "unique_operations": 7,
+          "clean_pass_rate": 0.8571428571428571,
+          "detection_rate": 0.16666666666666666,
+          "detection_rate_with_opportunity": 0.3333333333333333,
+          "f1": 0.5,
+          "runtime_seconds": 360.349848037,
+          "llm_calls": 3,
+          "faults_total": 6,
+          "faults_detected": 1,
+          "faults_no_opportunity": 3,
+          "detected_faults": [
+            "L01"
+          ],
+          "no_opportunity_faults": [
+            "L03",
+            "L05",
+            "L06"
+          ],
+          "errors": []
+        }
+      ],
+      "no_opportunity_sets_observed": [
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ]
+      ],
+      "summary": {
+        "generated": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "valid": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "executed": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "unique_operations": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "clean_pass_rate": {
+          "mean": 0.8571,
+          "min": 0.8571,
+          "max": 0.8571
+        },
+        "detection_rate": {
+          "mean": 0.1667,
+          "min": 0.1667,
+          "max": 0.1667
+        },
+        "detection_rate_with_opportunity": {
+          "mean": 0.3333,
+          "min": 0.3333,
+          "max": 0.3333
+        },
+        "f1": {
+          "mean": 0.5,
+          "min": 0.5,
+          "max": 0.5
+        },
+        "runtime_seconds": {
+          "mean": 1276.9321,
+          "min": 360.3498,
+          "max": 2327.1484
+        },
+        "llm_calls": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "faults_total": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "faults_detected": {
+          "mean": 1.0,
+          "min": 1,
+          "max": 1
+        },
+        "faults_no_opportunity": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "applicable_faults": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "errors": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    }
+  },
+  "ablation_deltas_vs_baseline": {
+    "C1_schema": {
+      "generated": 0.0,
+      "valid": 0.0,
+      "executed": 0.0,
+      "unique_operations": 0.0,
+      "clean_pass_rate": 0.1429,
+      "detection_rate": 0.0,
+      "detection_rate_with_opportunity": 0.0,
+      "f1": 0.0,
+      "runtime_seconds": -265.3436,
+      "llm_calls": -3.0
+    },
+    "C1R_randomized": {
+      "generated": 0.0,
+      "valid": 0.0,
+      "executed": 0.0,
+      "unique_operations": 0.0,
+      "clean_pass_rate": 0.1429,
+      "detection_rate": 0.0,
+      "detection_rate_with_opportunity": 0.0,
+      "f1": 0.0,
+      "runtime_seconds": -265.4431,
+      "llm_calls": -3.0
+    },
+    "C4_no_planner": {
+      "generated": 0.0,
+      "valid": 0.0,
+      "executed": 0.0,
+      "unique_operations": 0.0,
+      "clean_pass_rate": 0.1429,
+      "detection_rate": 0.0,
+      "detection_rate_with_opportunity": 0.0,
+      "f1": 0.0,
+      "runtime_seconds": -111.9512,
+      "llm_calls": -1.0
+    },
+    "C5_no_validator": {
+      "generated": 0.0,
+      "valid": 0.0,
+      "executed": 0.0,
+      "unique_operations": 0.0,
+      "clean_pass_rate": 0.0,
+      "detection_rate": 0.0,
+      "detection_rate_with_opportunity": 0.0,
+      "f1": 0.0,
+      "runtime_seconds": 80.805,
+      "llm_calls": 0.0
+    },
+    "D7_no_repair": {
+      "generated": 0.0,
+      "valid": 0.0,
+      "executed": 0.0,
+      "unique_operations": 0.0,
+      "clean_pass_rate": 0.0,
+      "detection_rate": 0.0,
+      "detection_rate_with_opportunity": 0.0,
+      "f1": 0.0,
+      "runtime_seconds": 136.536,
+      "llm_calls": 0.0
+    },
+    "D7_execution_feedback": {
+      "generated": 1.0,
+      "valid": 1.0,
+      "executed": 1.0,
+      "unique_operations": 0.0,
+      "clean_pass_rate": 0.0179,
+      "detection_rate": 0.0,
+      "detection_rate_with_opportunity": 0.0,
+      "f1": 0.0,
+      "runtime_seconds": 385.9472,
+      "llm_calls": 2.0
+    },
+    "C8_status_oracle": {
+      "generated": 0.0,
+      "valid": 0.0,
+      "executed": 0.0,
+      "unique_operations": 0.0,
+      "clean_pass_rate": 0.0,
+      "detection_rate": -0.1666,
+      "detection_rate_with_opportunity": -0.3334,
+      "f1": -0.3,
+      "runtime_seconds": 1011.2974,
+      "llm_calls": 0.0
+    }
+  },
+  "statistical_note": "Ten stochastic seeds per condition; descriptive means only, no significance claims."
+}

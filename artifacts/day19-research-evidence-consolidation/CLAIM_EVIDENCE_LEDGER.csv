@@ -1,0 +1,14 @@
+claim_id,claim,status,evidence,limitations
+C1,Two-budget generation accounting is implemented,SUPPORTED,Day11.3 report and tests,No execution-level comparison of feedback costs
+C2,Tri-state GT is implemented,SUPPORTED,Day11.3 report and tests,Day18 fixed incomplete-record handling after original runs
+C3,Deterministic corrected runs are complete,SUPPORTED,Day13 run summaries,Only deterministic conditions
+C4,Deterministic runs are reproducible,SUPPORTED,Day14 12/12 semantic matches,Timing fields excluded
+C5,Shop deterministic detection-with-opportunity is 1.0,SUPPORTED_DESCRIPTIVE,Day15 group summary,One comparable fault per seed; five unresolved faults per seed
+C6,DeskOps deterministic detection-with-opportunity is 0.666667,SUPPORTED_DESCRIPTIVE,Day15 group summary,Two comparable faults per seed; four unresolved faults per seed
+C7,Randomization changes deterministic outcomes,NOT_SUPPORTED,Day15 descriptive deltas are zero,No effect inference
+C8,Shop is superior to DeskOps,NOT_SUPPORTED,Day15 cross-domain delta is descriptive only,Small denominators; robustness sample not independent replication
+C9,LLM ablations identify planner/validator/repair effects,NOT_SUPPORTED,Day16 ablation coverage blocked,No completed LLM ablation matrix
+C10,Oracle gaps were caused by validation filtering,NOT_SUPPORTED,Day18 documentation correction,Metrics cannot attribute mechanisms
+C11,Independent human validation was completed,NOT_SUPPORTED,Day17 audit,No genuine independent labels or adjudication
+C12,Existing R1/R2 kappa is inter-rater agreement,NOT_SUPPORTED,Day17 audit,R1 unverified; R2 assisted; all judgment fields identical
+C13,The project is publication-ready,NOT_SUPPORTED,Day19 and Day20 classification,Blocked LLM matrix and absent human validation

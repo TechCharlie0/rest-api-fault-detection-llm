@@ -1,0 +1,7 @@
+condition,runs,completed,statuses,generated,valid,executed,operations_covered,clean_pass_rate,fault_detection_rate,detection_rate_with_opportunity,f1,runtime_seconds,llm_calls,prompt_tokens,completion_tokens,errors
+C3_multi_llm,10,10,COMPLETED,7.0,4.0,4.0,4.0,1.0,0.0,0.0,0.0,334.764,4.0,4633.0,2317.0,
+C4_no_planner,10,10,COMPLETED,7.0,7.0,7.0,7.0,0.7,0.15,0.9,0.9,137.0943,2.0,2007.0,1044.0,
+C5_no_validator,10,10,COMPLETED,7.0,7.0,7.0,7.0,0.5714,0.0,0.0,0.0,296.5839,4.0,4633.0,2317.0,
+D7_no_repair,10,10,COMPLETED,7.0,4.0,4.0,4.0,1.0,0.0,0.0,0.0,207.7535,3.0,2447.0,1769.0,
+D7_execution_feedback,10,10,COMPLETED,7.0,4.0,4.0,4.0,1.0,0.0,0.0,0.0,271.7728,4.0,4633.0,2317.0,
+C8_status_oracle,10,10,COMPLETED,7.0,4.0,4.0,4.0,1.0,0.0,0.0,0.0,301.1487,4.0,4633.0,2317.0,

@@ -1,0 +1,1169 @@
+{
+  "canonical_dataset_sha256": "4a1d500a6203521748be0972bd78505bcd4483fb252c475f0c583e386941f74b",
+  "comparison": {
+    "c1_vs_c1r_mean_deltas": {
+      "applicable_faults": 0.0,
+      "cases_executed": 0.0,
+      "cases_generated": 0.0,
+      "clean_error": 0.0,
+      "clean_fail": 0.6,
+      "clean_pass": -0.6,
+      "clean_pass_rate": -0.0353,
+      "detection_rate": 0.0,
+      "detection_rate_with_opportunity": 0.0,
+      "duration_seconds": -0.0001,
+      "f1": 0.0,
+      "faults_detected": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+    }
+  },
+  "conditions": {
+    "C1R_randomized": {
+      "per_seed": [
+        {
+          "applicable_fault_ids": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "applicable_faults": 4,
+          "cases_executed": 17,
+          "cases_generated": 17,
+          "cases_valid": 17,
+          "clean_error": 0,
+          "clean_fail": 1,
+          "clean_failures": [
+            "create_order__functional"
+          ],
+          "clean_false_alarm_rate": 0.0588,
+          "clean_pass": 16,
+          "clean_pass_rate": 0.9412,
+          "condition": "C1R_randomized",
+          "cost_usd": null,
+          "detected_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "detection_rate": 0.6667,
+          "detection_rate_with_opportunity": 1.0,
+          "duration_seconds": 0.4555338179998216,
+          "errors": [],
+          "f1": 1.0,
+          "faults_detected": 4,
+          "faults_no_opportunity": 2,
+          "faults_total": 6,
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "seed": 1,
+          "status": "COMPLETED"
+        },
+        {
+          "applicable_fault_ids": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "applicable_faults": 4,
+          "cases_executed": 17,
+          "cases_generated": 17,
+          "cases_valid": 17,
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_failures": [],
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 17,
+          "clean_pass_rate": 1.0,
+          "condition": "C1R_randomized",
+          "cost_usd": null,
+          "detected_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "detection_rate": 0.6667,
+          "detection_rate_with_opportunity": 1.0,
+          "duration_seconds": 0.46716721700067865,
+          "errors": [],
+          "f1": 1.0,
+          "faults_detected": 4,
+          "faults_no_opportunity": 2,
+          "faults_total": 6,
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "seed": 2,
+          "status": "COMPLETED"
+        },
+        {
+          "applicable_fault_ids": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "applicable_faults": 4,
+          "cases_executed": 17,
+          "cases_generated": 17,
+          "cases_valid": 17,
+          "clean_error": 0,
+          "clean_fail": 1,
+          "clean_failures": [
+            "create_order__functional"
+          ],
+          "clean_false_alarm_rate": 0.0588,
+          "clean_pass": 16,
+          "clean_pass_rate": 0.9412,
+          "condition": "C1R_randomized",
+          "cost_usd": null,
+          "detected_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "detection_rate": 0.6667,
+          "detection_rate_with_opportunity": 1.0,
+          "duration_seconds": 0.46348628099804046,
+          "errors": [],
+          "f1": 1.0,
+          "faults_detected": 4,
+          "faults_no_opportunity": 2,
+          "faults_total": 6,
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "seed": 3,
+          "status": "COMPLETED"
+        },
+        {
+          "applicable_fault_ids": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "applicable_faults": 4,
+          "cases_executed": 17,
+          "cases_generated": 17,
+          "cases_valid": 17,
+          "clean_error": 0,
+          "clean_fail": 1,
+          "clean_failures": [
+            "create_order__functional"
+          ],
+          "clean_false_alarm_rate": 0.0588,
+          "clean_pass": 16,
+          "clean_pass_rate": 0.9412,
+          "condition": "C1R_randomized",
+          "cost_usd": null,
+          "detected_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "detection_rate": 0.6667,
+          "detection_rate_with_opportunity": 1.0,
+          "duration_seconds": 0.5149017100047786,
+          "errors": [],
+          "f1": 1.0,
+          "faults_detected": 4,
+          "faults_no_opportunity": 2,
+          "faults_total": 6,
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "seed": 4,
+          "status": "COMPLETED"
+        },
+        {
+          "applicable_fault_ids": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "applicable_faults": 4,
+          "cases_executed": 17,
+          "cases_generated": 17,
+          "cases_valid": 17,
+          "clean_error": 0,
+          "clean_fail": 1,
+          "clean_failures": [
+            "create_order__functional"
+          ],
+          "clean_false_alarm_rate": 0.0588,
+          "clean_pass": 16,
+          "clean_pass_rate": 0.9412,
+          "condition": "C1R_randomized",
+          "cost_usd": null,
+          "detected_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "detection_rate": 0.6667,
+          "detection_rate_with_opportunity": 1.0,
+          "duration_seconds": 0.44897919800132513,
+          "errors": [],
+          "f1": 1.0,
+          "faults_detected": 4,
+          "faults_no_opportunity": 2,
+          "faults_total": 6,
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "seed": 5,
+          "status": "COMPLETED"
+        },
+        {
+          "applicable_fault_ids": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "applicable_faults": 4,
+          "cases_executed": 17,
+          "cases_generated": 17,
+          "cases_valid": 17,
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_failures": [],
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 17,
+          "clean_pass_rate": 1.0,
+          "condition": "C1R_randomized",
+          "cost_usd": null,
+          "detected_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "detection_rate": 0.6667,
+          "detection_rate_with_opportunity": 1.0,
+          "duration_seconds": 0.46955551400606055,
+          "errors": [],
+          "f1": 1.0,
+          "faults_detected": 4,
+          "faults_no_opportunity": 2,
+          "faults_total": 6,
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "seed": 6,
+          "status": "COMPLETED"
+        },
+        {
+          "applicable_fault_ids": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "applicable_faults": 4,
+          "cases_executed": 17,
+          "cases_generated": 17,
+          "cases_valid": 17,
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_failures": [],
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 17,
+          "clean_pass_rate": 1.0,
+          "condition": "C1R_randomized",
+          "cost_usd": null,
+          "detected_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "detection_rate": 0.6667,
+          "detection_rate_with_opportunity": 1.0,
+          "duration_seconds": 0.4515016799996374,
+          "errors": [],
+          "f1": 1.0,
+          "faults_detected": 4,
+          "faults_no_opportunity": 2,
+          "faults_total": 6,
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "seed": 7,
+          "status": "COMPLETED"
+        },
+        {
+          "applicable_fault_ids": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "applicable_faults": 4,
+          "cases_executed": 17,
+          "cases_generated": 17,
+          "cases_valid": 17,
+          "clean_error": 0,
+          "clean_fail": 1,
+          "clean_failures": [
+            "create_order__functional"
+          ],
+          "clean_false_alarm_rate": 0.0588,
+          "clean_pass": 16,
+          "clean_pass_rate": 0.9412,
+          "condition": "C1R_randomized",
+          "cost_usd": null,
+          "detected_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "detection_rate": 0.6667,
+          "detection_rate_with_opportunity": 1.0,
+          "duration_seconds": 0.4510498329982511,
+          "errors": [],
+          "f1": 1.0,
+          "faults_detected": 4,
+          "faults_no_opportunity": 2,
+          "faults_total": 6,
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "seed": 8,
+          "status": "COMPLETED"
+        },
+        {
+          "applicable_fault_ids": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "applicable_faults": 4,
+          "cases_executed": 17,
+          "cases_generated": 17,
+          "cases_valid": 17,
+          "clean_error": 0,
+          "clean_fail": 1,
+          "clean_failures": [
+            "create_order__functional"
+          ],
+          "clean_false_alarm_rate": 0.0588,
+          "clean_pass": 16,
+          "clean_pass_rate": 0.9412,
+          "condition": "C1R_randomized",
+          "cost_usd": null,
+          "detected_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "detection_rate": 0.6667,
+          "detection_rate_with_opportunity": 1.0,
+          "duration_seconds": 0.4522466829948826,
+          "errors": [],
+          "f1": 1.0,
+          "faults_detected": 4,
+          "faults_no_opportunity": 2,
+          "faults_total": 6,
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "seed": 9,
+          "status": "COMPLETED"
+        },
+        {
+          "applicable_fault_ids": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "applicable_faults": 4,
+          "cases_executed": 17,
+          "cases_generated": 17,
+          "cases_valid": 17,
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_failures": [],
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 17,
+          "clean_pass_rate": 1.0,
+          "condition": "C1R_randomized",
+          "cost_usd": null,
+          "detected_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "detection_rate": 0.6667,
+          "detection_rate_with_opportunity": 1.0,
+          "duration_seconds": 0.45223080400319304,
+          "errors": [],
+          "f1": 1.0,
+          "faults_detected": 4,
+          "faults_no_opportunity": 2,
+          "faults_total": 6,
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "seed": 10,
+          "status": "COMPLETED"
+        }
+      ],
+      "summary": {
+        "applicable_faults": {
+          "distinct_values": [
+            4.0
+          ],
+          "max": 4.0,
+          "mean": 4.0,
+          "median": 4.0,
+          "min": 4.0,
+          "stdev_sample": 0.0
+        },
+        "cases_executed": {
+          "distinct_values": [
+            17.0
+          ],
+          "max": 17.0,
+          "mean": 17.0,
+          "median": 17.0,
+          "min": 17.0,
+          "stdev_sample": 0.0
+        },
+        "cases_generated": {
+          "distinct_values": [
+            17.0
+          ],
+          "max": 17.0,
+          "mean": 17.0,
+          "median": 17.0,
+          "min": 17.0,
+          "stdev_sample": 0.0
+        },
+        "clean_error": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "clean_fail": {
+          "distinct_values": [
+            0.0,
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 0.6,
+          "median": 1.0,
+          "min": 0.0,
+          "stdev_sample": 0.5164
+        },
+        "clean_pass": {
+          "distinct_values": [
+            16.0,
+            17.0
+          ],
+          "max": 17.0,
+          "mean": 16.4,
+          "median": 16.0,
+          "min": 16.0,
+          "stdev_sample": 0.5164
+        },
+        "clean_pass_rate": {
+          "distinct_values": [
+            0.9412,
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 0.9647,
+          "median": 0.9412,
+          "min": 0.9412,
+          "stdev_sample": 0.0304
+        },
+        "detection_rate": {
+          "distinct_values": [
+            0.6667
+          ],
+          "max": 0.6667,
+          "mean": 0.6667,
+          "median": 0.6667,
+          "min": 0.6667,
+          "stdev_sample": 0.0
+        },
+        "detection_rate_with_opportunity": {
+          "distinct_values": [
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "stdev_sample": 0.0
+        },
+        "duration_seconds": {
+          "distinct_values": [
+            0.448979,
+            0.45105,
+            0.451502,
+            0.452231,
+            0.452247,
+            0.455534,
+            0.463486,
+            0.467167,
+            0.469556,
+            0.514902
+          ],
+          "max": 0.5149,
+          "mean": 0.4627,
+          "median": 0.4539,
+          "min": 0.449,
+          "stdev_sample": 0.0198
+        },
+        "f1": {
+          "distinct_values": [
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "stdev_sample": 0.0
+        },
+        "faults_detected": {
+          "distinct_values": [
+            4.0
+          ],
+          "max": 4.0,
+          "mean": 4.0,
+          "median": 4.0,
+          "min": 4.0,
+          "stdev_sample": 0.0
+        },
+        "precision": {
+          "distinct_values": [
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "stdev_sample": 0.0
+        },
+        "recall": {
+          "distinct_values": [
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "stdev_sample": 0.0
+        }
+      }
+    },
+    "C1_schema": {
+      "per_seed": [
+        {
+          "applicable_fault_ids": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "applicable_faults": 4,
+          "cases_executed": 17,
+          "cases_generated": 17,
+          "cases_valid": 17,
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_failures": [],
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 17,
+          "clean_pass_rate": 1.0,
+          "condition": "C1_schema",
+          "cost_usd": null,
+          "detected_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "detection_rate": 0.6667,
+          "detection_rate_with_opportunity": 1.0,
+          "duration_seconds": 0.4626854420057498,
+          "errors": [],
+          "f1": 1.0,
+          "faults_detected": 4,
+          "faults_no_opportunity": 2,
+          "faults_total": 6,
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "seed": 1,
+          "status": "COMPLETED"
+        },
+        {
+          "applicable_fault_ids": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "applicable_faults": 4,
+          "cases_executed": 17,
+          "cases_generated": 17,
+          "cases_valid": 17,
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_failures": [],
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 17,
+          "clean_pass_rate": 1.0,
+          "condition": "C1_schema",
+          "cost_usd": null,
+          "detected_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "detection_rate": 0.6667,
+          "detection_rate_with_opportunity": 1.0,
+          "duration_seconds": 0.4595305839975481,
+          "errors": [],
+          "f1": 1.0,
+          "faults_detected": 4,
+          "faults_no_opportunity": 2,
+          "faults_total": 6,
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "seed": 2,
+          "status": "COMPLETED"
+        },
+        {
+          "applicable_fault_ids": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "applicable_faults": 4,
+          "cases_executed": 17,
+          "cases_generated": 17,
+          "cases_valid": 17,
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_failures": [],
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 17,
+          "clean_pass_rate": 1.0,
+          "condition": "C1_schema",
+          "cost_usd": null,
+          "detected_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "detection_rate": 0.6667,
+          "detection_rate_with_opportunity": 1.0,
+          "duration_seconds": 0.4515925140003674,
+          "errors": [],
+          "f1": 1.0,
+          "faults_detected": 4,
+          "faults_no_opportunity": 2,
+          "faults_total": 6,
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "seed": 3,
+          "status": "COMPLETED"
+        },
+        {
+          "applicable_fault_ids": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "applicable_faults": 4,
+          "cases_executed": 17,
+          "cases_generated": 17,
+          "cases_valid": 17,
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_failures": [],
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 17,
+          "clean_pass_rate": 1.0,
+          "condition": "C1_schema",
+          "cost_usd": null,
+          "detected_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "detection_rate": 0.6667,
+          "detection_rate_with_opportunity": 1.0,
+          "duration_seconds": 0.5133129189998726,
+          "errors": [],
+          "f1": 1.0,
+          "faults_detected": 4,
+          "faults_no_opportunity": 2,
+          "faults_total": 6,
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "seed": 4,
+          "status": "COMPLETED"
+        },
+        {
+          "applicable_fault_ids": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "applicable_faults": 4,
+          "cases_executed": 17,
+          "cases_generated": 17,
+          "cases_valid": 17,
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_failures": [],
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 17,
+          "clean_pass_rate": 1.0,
+          "condition": "C1_schema",
+          "cost_usd": null,
+          "detected_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "detection_rate": 0.6667,
+          "detection_rate_with_opportunity": 1.0,
+          "duration_seconds": 0.4645378459972562,
+          "errors": [],
+          "f1": 1.0,
+          "faults_detected": 4,
+          "faults_no_opportunity": 2,
+          "faults_total": 6,
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "seed": 5,
+          "status": "COMPLETED"
+        },
+        {
+          "applicable_fault_ids": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "applicable_faults": 4,
+          "cases_executed": 17,
+          "cases_generated": 17,
+          "cases_valid": 17,
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_failures": [],
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 17,
+          "clean_pass_rate": 1.0,
+          "condition": "C1_schema",
+          "cost_usd": null,
+          "detected_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "detection_rate": 0.6667,
+          "detection_rate_with_opportunity": 1.0,
+          "duration_seconds": 0.4545557059973362,
+          "errors": [],
+          "f1": 1.0,
+          "faults_detected": 4,
+          "faults_no_opportunity": 2,
+          "faults_total": 6,
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "seed": 6,
+          "status": "COMPLETED"
+        },
+        {
+          "applicable_fault_ids": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "applicable_faults": 4,
+          "cases_executed": 17,
+          "cases_generated": 17,
+          "cases_valid": 17,
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_failures": [],
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 17,
+          "clean_pass_rate": 1.0,
+          "condition": "C1_schema",
+          "cost_usd": null,
+          "detected_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "detection_rate": 0.6667,
+          "detection_rate_with_opportunity": 1.0,
+          "duration_seconds": 0.4514779169985559,
+          "errors": [],
+          "f1": 1.0,
+          "faults_detected": 4,
+          "faults_no_opportunity": 2,
+          "faults_total": 6,
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "seed": 7,
+          "status": "COMPLETED"
+        },
+        {
+          "applicable_fault_ids": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "applicable_faults": 4,
+          "cases_executed": 17,
+          "cases_generated": 17,
+          "cases_valid": 17,
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_failures": [],
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 17,
+          "clean_pass_rate": 1.0,
+          "condition": "C1_schema",
+          "cost_usd": null,
+          "detected_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "detection_rate": 0.6667,
+          "detection_rate_with_opportunity": 1.0,
+          "duration_seconds": 0.46357419199921424,
+          "errors": [],
+          "f1": 1.0,
+          "faults_detected": 4,
+          "faults_no_opportunity": 2,
+          "faults_total": 6,
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "seed": 8,
+          "status": "COMPLETED"
+        },
+        {
+          "applicable_fault_ids": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "applicable_faults": 4,
+          "cases_executed": 17,
+          "cases_generated": 17,
+          "cases_valid": 17,
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_failures": [],
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 17,
+          "clean_pass_rate": 1.0,
+          "condition": "C1_schema",
+          "cost_usd": null,
+          "detected_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "detection_rate": 0.6667,
+          "detection_rate_with_opportunity": 1.0,
+          "duration_seconds": 0.45128482000291115,
+          "errors": [],
+          "f1": 1.0,
+          "faults_detected": 4,
+          "faults_no_opportunity": 2,
+          "faults_total": 6,
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "seed": 9,
+          "status": "COMPLETED"
+        },
+        {
+          "applicable_fault_ids": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "applicable_faults": 4,
+          "cases_executed": 17,
+          "cases_generated": 17,
+          "cases_valid": 17,
+          "clean_error": 0,
+          "clean_fail": 0,
+          "clean_failures": [],
+          "clean_false_alarm_rate": 0.0,
+          "clean_pass": 17,
+          "clean_pass_rate": 1.0,
+          "condition": "C1_schema",
+          "cost_usd": null,
+          "detected_faults": [
+            "F04",
+            "F05",
+            "F08",
+            "F12"
+          ],
+          "detection_rate": 0.6667,
+          "detection_rate_with_opportunity": 1.0,
+          "duration_seconds": 0.4554826090025017,
+          "errors": [],
+          "f1": 1.0,
+          "faults_detected": 4,
+          "faults_no_opportunity": 2,
+          "faults_total": 6,
+          "precision": 1.0,
+          "prompt_tokens": 0,
+          "recall": 1.0,
+          "seed": 10,
+          "status": "COMPLETED"
+        }
+      ],
+      "summary": {
+        "applicable_faults": {
+          "distinct_values": [
+            4.0
+          ],
+          "max": 4.0,
+          "mean": 4.0,
+          "median": 4.0,
+          "min": 4.0,
+          "stdev_sample": 0.0
+        },
+        "cases_executed": {
+          "distinct_values": [
+            17.0
+          ],
+          "max": 17.0,
+          "mean": 17.0,
+          "median": 17.0,
+          "min": 17.0,
+          "stdev_sample": 0.0
+        },
+        "cases_generated": {
+          "distinct_values": [
+            17.0
+          ],
+          "max": 17.0,
+          "mean": 17.0,
+          "median": 17.0,
+          "min": 17.0,
+          "stdev_sample": 0.0
+        },
+        "clean_error": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "clean_fail": {
+          "distinct_values": [
+            0.0
+          ],
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "stdev_sample": 0.0
+        },
+        "clean_pass": {
+          "distinct_values": [
+            17.0
+          ],
+          "max": 17.0,
+          "mean": 17.0,
+          "median": 17.0,
+          "min": 17.0,
+          "stdev_sample": 0.0
+        },
+        "clean_pass_rate": {
+          "distinct_values": [
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "stdev_sample": 0.0
+        },
+        "detection_rate": {
+          "distinct_values": [
+            0.6667
+          ],
+          "max": 0.6667,
+          "mean": 0.6667,
+          "median": 0.6667,
+          "min": 0.6667,
+          "stdev_sample": 0.0
+        },
+        "detection_rate_with_opportunity": {
+          "distinct_values": [
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "stdev_sample": 0.0
+        },
+        "duration_seconds": {
+          "distinct_values": [
+            0.451285,
+            0.451478,
+            0.451593,
+            0.454556,
+            0.455483,
+            0.459531,
+            0.462685,
+            0.463574,
+            0.464538,
+            0.513313
+          ],
+          "max": 0.5133,
+          "mean": 0.4628,
+          "median": 0.4575,
+          "min": 0.4513,
+          "stdev_sample": 0.0185
+        },
+        "f1": {
+          "distinct_values": [
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "stdev_sample": 0.0
+        },
+        "faults_detected": {
+          "distinct_values": [
+            4.0
+          ],
+          "max": 4.0,
+          "mean": 4.0,
+          "median": 4.0,
+          "min": 4.0,
+          "stdev_sample": 0.0
+        },
+        "precision": {
+          "distinct_values": [
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "stdev_sample": 0.0
+        },
+        "recall": {
+          "distinct_values": [
+            1.0
+          ],
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "stdev_sample": 0.0
+        }
+      }
+    }
+  },
+  "config": {
+    "allow_llm_fallback": false,
+    "condition_id": "",
+    "conditions": [
+      "C1_schema",
+      "C1R_randomized"
+    ],
+    "fault_ids": [],
+    "llm_model": "gpt-4o-mini",
+    "llm_provider": "openai_compatible",
+    "llm_timeout_seconds": 60,
+    "max_cases_per_operation": 8,
+    "max_cases_total": 80,
+    "max_cost_usd": 0.0,
+    "max_llm_calls": 60,
+    "max_repairs": 2,
+    "name": "day5-seed-study",
+    "notes": "Day 5 reproducibility study: C1_schema vs C1R_randomized across ten independent seeds on the aligned v2 specification; canonical oracle, deterministic provider.",
+    "output_dir": "artifacts/day5-seed-study",
+    "pytest_timeout_seconds": 180,
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "spec_path": "datasets/shop_openapi3_v2.json"
+  },
+  "config_path": "configs/day5_seed_study.json",
+  "dataset": "datasets/shop_openapi3_v2.json",
+  "dataset_sha256": "cb105d2b393f062153910b6b97e003e9fa45f47ec205ecab31a9b79917fc3f9b",
+  "experiment": "day5-seed-study",
+  "is_llm": false,
+  "provider": "deterministic",
+  "run_dir": "artifacts/day5-seed-study/runs/20261120T181124Z-day5-seed-study"
+}

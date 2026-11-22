@@ -71,19 +71,33 @@ numerically equivalent to recall.
    it is a "clean pass" opportunity for that fault.
 4. Under the injected fault, the same case is re-executed: if it fails, the fault
    is detected.
-5. A fault is "observed" when at least one case passes on the clean run and fails
-   under the injected fault.
-6. `ERROR` and `INVALID_TEST` outcomes are reported separately and are never counted
+5. A fault is "observed" when the independent differential ground-truth predicate
+   confirms the fault signature under injection and confirms its absence in the
+   paired clean execution.
+6. Ground truth is tri-state: `True` confirms the differential signature, `False`
+   confirms its absence in both executions, and `None` means missing, incomplete,
+   inconclusive, or conflicting evidence. Mixed signatures across multiple
+   relevant requests are unresolved rather than coerced to either boolean.
+7. A missing clean record, a step-less clean record, or inconclusive clean evidence
+   yields `None` even if the fault execution looks positive.
+8. Unresolved case pairs are excluded from comparable denominators and are never
+   counted as oracle gaps, spurious detections, false positives, or false negatives.
+9. `ERROR` and `INVALID_TEST` outcomes are reported separately and are never counted
    as detections.
 
 ### Ground truth fields (from `metrics.py` summarize() return)
 
 | Field | Description |
 |---|---|
-| `observed_faults` | Fault IDs where at least one clean-pass + fail-under-fault case pair exists. |
-| `oracle_gaps` | Fault IDs where a clean-pass + fail pair exists but the oracle did not report detection. |
-| `spurious_detections` | Fault IDs where the system detected a fault but the differential ground truth says no fault. |
-| `agreements` | Fault IDs where the system's detection matches the differential ground truth. |
+| `observed_faults` | Fault IDs with at least one confirmed differential positive case pair. |
+| `negative_faults` | Fault IDs whose comparable case pairs all confirm absence of the differential signature. |
+| `unresolved_faults` | Fault IDs with no comparable case pair; unresolved is not a negative result. |
+| `oracle_gaps` | Fault IDs where differential ground truth is `True` but the oracle did not report detection. |
+| `spurious_detections` | Fault IDs where the system detected a fault but comparable differential ground truth is `False`. |
+| `agreements` | Fault IDs where the system's detection matches comparable differential ground truth. |
+| `comparable_case_pairs` | Case pairs with a resolved `True` or `False` differential value. |
+| `unresolved_case_pairs` | Case pairs with a `None` differential value. |
+| `oracle_gap_rate`, `spurious_detection_rate`, `agreement_rate` | Rates over comparable faults; `None` when no fault is comparable, distinct from a genuine zero rate. |
 
 ### Per-condition evaluation
 
@@ -153,11 +167,12 @@ raw detection rate.
 
 ## Spurious Detections and Oracle Gaps
 
-- **Spurious detection**: A fault is flagged as detected, but the differential
-  ground truth says no fault exists (i.e., the case did not pass on the clean run
-  or did not fail under the injected fault).
-- **Oracle gap**: A fault has a clean-pass + fail-under-fault pair, but the oracle
-  did not report it as detected (e.g., due to validation filtering).
+- **Spurious detection**: A fault is flagged as detected, but comparable
+  differential ground truth is `False`.
+- **Oracle gap**: Comparable differential ground truth is `True`, but the oracle
+  did not report detection. The current metrics loop does not attribute oracle
+  gaps to a mechanism such as validation filtering; such claims require separate
+  execution evidence.
 
 Both are tracked in the evaluation output but are not included in the primary
 TP/FP/FN/TN matrix.

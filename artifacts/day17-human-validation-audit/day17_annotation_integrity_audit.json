@@ -1,0 +1,25 @@
+{
+  "adjudicated_labels_present": false,
+  "adjudicator_count_planned_optional": 1,
+  "ai_preliminary_flagged_rows": 26,
+  "all_judgment_fields_identical": true,
+  "classification": "EXPLORATORY_ASSISTED_COMPARISON_ONLY",
+  "conclusion": "No independent human validation, no verified reviewer labels, and no adjudicated consensus are available. Kappa values computed from R1 and assisted R2 must not be reported as inter-rater agreement.",
+  "genuine_independent_human_labels_present": false,
+  "r1_r2_identical_fields": {
+    "assertion_correctness": true,
+    "case_validity": true,
+    "confidence": true,
+    "expected_result_correctness": true,
+    "false_positive_classification": true,
+    "operation_input_validity": true,
+    "overall_quality": true,
+    "run_b_failure_genuine": true
+  },
+  "r1_rows": 28,
+  "r2_rows": 28,
+  "reviewer_completion_dates_found": false,
+  "reviewer_count_planned": 2,
+  "sample_size": 28,
+  "status": "PASS_WITH_LIMITATIONS"
+}

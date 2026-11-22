@@ -1,0 +1,12 @@
+{
+  "api_key_present": false,
+  "env_base_url": "",
+  "env_model": "",
+  "env_provider": "",
+  "local_models": [
+    "qwen2.5:1.5b"
+  ],
+  "local_ollama_status": "available",
+  "ollama_binary": "/usr/local/bin/ollama",
+  "target_model_available": true
+}

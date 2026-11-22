@@ -8,6 +8,7 @@ the clean run and fails under the injected fault.  ``ERROR`` and
 from __future__ import annotations
 
 from collections import Counter
+from collections.abc import Callable
 from typing import Any
 
 from agenticapi.evaluation.faults import all_faults
@@ -27,8 +28,15 @@ def summarize(
     fault_catalogue: list[Fault] | None = None,
     clean_records: dict[str, dict[str, Any]] | None = None,
     fault_records: dict[str, list[dict[str, Any]]] | None = None,
+    exercises_fault: Callable[[dict[str, Any], str], bool] | None = None,
+    differential_gt: Callable[
+        [dict[str, Any], dict[str, Any] | None, dict[str, Any], str], bool | None
+    ]
+    | None = None,
 ) -> dict[str, Any]:
     catalogue = fault_catalogue or all_faults()
+    exercises = exercises_fault or case_exercises_fault
+    differential = differential_gt or differential_ground_truth
     catalogue_by_id = {fault.fault_id: fault for fault in catalogue}
     eligible = [
         fault_id
@@ -59,9 +67,13 @@ def summarize(
     missed_faults: list[str] = []
     no_opportunity_faults: list[str] = []
     ground_truth_true: list[str] = []
+    ground_truth_false: list[str] = []
+    ground_truth_unresolved: list[str] = []
     oracle_gaps: list[str] = []
     spurious_detections: list[str] = []
     agreement_faults: list[str] = []
+    comparable_case_pairs = 0
+    unresolved_case_pairs = 0
     detected_case_pairs = 0
     missed_case_pairs = 0
     clean_failure_pairs = 0
@@ -76,7 +88,7 @@ def summarize(
             opportunity_ids = {
                 case.case_id
                 for case in cases
-                if case_exercises_fault(case.to_dict(), fault_id)
+                if exercises(case.to_dict(), fault_id)
             }
         clean_pass_ids = {
             case_id
@@ -116,8 +128,13 @@ def summarize(
         invalid_pairs += len(invalid_ids)
 
         gt_value: bool | None = None
+        gt_status = "unresolved"
+        fault_comparable = 0
+        fault_unresolved = 0
+        fault_positive = 0
+        fault_negative = 0
         if fault_records is not None:
-            values: list[bool] = []
+            values: list[bool | None] = []
             for result in results:
                 raw_fault = raw_fault_by_case.get(fault_id, {}).get(result.case_id)
                 if raw_fault is None:
@@ -126,24 +143,35 @@ def summarize(
                 if case is None:
                     continue
                 case_dict = case.to_dict()
-                value = differential_ground_truth(
+                value = differential(
                     case_dict,
                     clean_record_by_id.get(result.case_id),
                     raw_fault,
                     fault_id,
                 )
-                if value is not None:
-                    values.append(value)
-            if values:
-                gt_value = any(values)
+                values.append(value)
+            resolved = [value for value in values if value is not None]
+            fault_comparable = len(resolved)
+            fault_unresolved = len(values) - len(resolved)
+            fault_positive = sum(1 for value in resolved if value)
+            fault_negative = len(resolved) - fault_positive
+            comparable_case_pairs += fault_comparable
+            unresolved_case_pairs += fault_unresolved
+            if resolved:
+                gt_value = any(resolved)
+                gt_status = "positive" if gt_value else "negative"
                 if gt_value:
                     ground_truth_true.append(fault_id)
+                else:
+                    ground_truth_false.append(fault_id)
                 if gt_value and not detected:
                     oracle_gaps.append(fault_id)
                 if detected and not gt_value:
                     spurious_detections.append(fault_id)
                 if gt_value == detected:
                     agreement_faults.append(fault_id)
+            else:
+                ground_truth_unresolved.append(fault_id)
 
         fault_details[fault_id] = {
             "eligible": True,
@@ -158,6 +186,14 @@ def summarize(
             "error_case_ids": error_ids,
             "invalid_case_ids": invalid_ids,
             "ground_truth_observed": gt_value,
+            "ground_truth_status": gt_status,
+            "ground_truth_comparable_cases": fault_comparable,
+            "ground_truth_unresolved_cases": fault_unresolved,
+            "ground_truth_positive_cases": fault_positive,
+            "ground_truth_negative_cases": fault_negative,
+            "ground_truth_agreement": (gt_value == detected)
+            if gt_value is not None
+            else None,
             "oracle_gap": (True if gt_value and not detected else False)
             if gt_value is not None
             else None,
@@ -173,6 +209,7 @@ def summarize(
         1
         for fault_id in eligible
         if fault_details[fault_id]["clean_fail_case_ids"]
+        and not fault_details[fault_id]["detected"]
     )
     tn = max(0, opportunity_count - fp)
     precision = tp / (tp + fp) if tp + fp else 0.0
@@ -196,6 +233,11 @@ def summarize(
         }
 
     total = len(oracle_results)
+    comparable_faults = len(ground_truth_true) + len(ground_truth_false)
+
+    def _gt_rate(count: int) -> float | None:
+        return count / comparable_faults if comparable_faults else None
+
     return {
         "clean_cases": total,
         "pass": outcomes.get("PASS", 0),
@@ -246,9 +288,18 @@ def summarize(
         },
         "ground_truth": {
             "observed_faults": ground_truth_true,
+            "negative_faults": ground_truth_false,
+            "unresolved_faults": ground_truth_unresolved,
             "oracle_gaps": oracle_gaps,
             "spurious_detections": spurious_detections,
             "agreements": agreement_faults,
+            "comparable_faults": comparable_faults,
+            "unresolved_fault_count": len(ground_truth_unresolved),
+            "comparable_case_pairs": comparable_case_pairs,
+            "unresolved_case_pairs": unresolved_case_pairs,
+            "oracle_gap_rate": _gt_rate(len(oracle_gaps)),
+            "spurious_detection_rate": _gt_rate(len(spurious_detections)),
+            "agreement_rate": _gt_rate(len(agreement_faults)),
         },
     }
 

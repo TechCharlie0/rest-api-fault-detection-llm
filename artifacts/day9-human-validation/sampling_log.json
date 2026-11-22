@@ -1,0 +1,257 @@
+{
+  "sample_count": 28,
+  "slots_defined": 28,
+  "selected_by_dataset": {
+    "day7": 14,
+    "day8": 14
+  },
+  "selected_by_condition": {
+    "C3_multi_llm": 5,
+    "C4_no_planner": 5,
+    "C5_no_validator": 4,
+    "C8_status_oracle": 3,
+    "D7_execution_feedback": 4,
+    "D7_no_repair": 3,
+    "C1_schema": 2,
+    "C1R_randomized": 2
+  },
+  "selected_by_category": {
+    "clean_pass": 10,
+    "invalid_case": 5,
+    "detected_fault": 6,
+    "incomplete_assertions": 1,
+    "clean_fail": 6
+  },
+  "selected": [
+    {
+      "sample_id": "HV-0001",
+      "dataset": "day7",
+      "condition": "C3_multi_llm",
+      "seed": 1,
+      "category": "clean_pass",
+      "case_id": "4"
+    },
+    {
+      "sample_id": "HV-0002",
+      "dataset": "day7",
+      "condition": "C3_multi_llm",
+      "seed": 1,
+      "category": "invalid_case",
+      "case_id": "1"
+    },
+    {
+      "sample_id": "HV-0003",
+      "dataset": "day7",
+      "condition": "C4_no_planner",
+      "seed": 2,
+      "category": "detected_fault",
+      "case_id": "5"
+    },
+    {
+      "sample_id": "HV-0004",
+      "dataset": "day7",
+      "condition": "C4_no_planner",
+      "seed": 1,
+      "category": "incomplete_assertions",
+      "case_id": "1"
+    },
+    {
+      "sample_id": "HV-0005",
+      "dataset": "day7",
+      "condition": "C4_no_planner",
+      "seed": 1,
+      "category": "clean_fail",
+      "case_id": "3"
+    },
+    {
+      "sample_id": "HV-0006",
+      "dataset": "day7",
+      "condition": "C5_no_validator",
+      "seed": 1,
+      "category": "clean_fail",
+      "case_id": "1"
+    },
+    {
+      "sample_id": "HV-0007",
+      "dataset": "day7",
+      "condition": "C5_no_validator",
+      "seed": 1,
+      "category": "invalid_case",
+      "case_id": "2"
+    },
+    {
+      "sample_id": "HV-0008",
+      "dataset": "day7",
+      "condition": "C5_no_validator",
+      "seed": 1,
+      "category": "clean_pass",
+      "case_id": "4"
+    },
+    {
+      "sample_id": "HV-0009",
+      "dataset": "day7",
+      "condition": "C8_status_oracle",
+      "seed": 1,
+      "category": "clean_pass",
+      "case_id": "4"
+    },
+    {
+      "sample_id": "HV-0010",
+      "dataset": "day7",
+      "condition": "C8_status_oracle",
+      "seed": 1,
+      "category": "invalid_case",
+      "case_id": "1"
+    },
+    {
+      "sample_id": "HV-0011",
+      "dataset": "day7",
+      "condition": "D7_execution_feedback",
+      "seed": 1,
+      "category": "clean_pass",
+      "case_id": "4"
+    },
+    {
+      "sample_id": "HV-0012",
+      "dataset": "day7",
+      "condition": "D7_execution_feedback",
+      "seed": 1,
+      "category": "invalid_case",
+      "case_id": "1"
+    },
+    {
+      "sample_id": "HV-0013",
+      "dataset": "day7",
+      "condition": "D7_no_repair",
+      "seed": 1,
+      "category": "clean_pass",
+      "case_id": "4"
+    },
+    {
+      "sample_id": "HV-0014",
+      "dataset": "day7",
+      "condition": "D7_no_repair",
+      "seed": 1,
+      "category": "invalid_case",
+      "case_id": "1"
+    },
+    {
+      "sample_id": "HV-0015",
+      "dataset": "day8",
+      "condition": "C1_schema",
+      "seed": 1,
+      "category": "clean_pass",
+      "case_id": "create_ticket__functional"
+    },
+    {
+      "sample_id": "HV-0016",
+      "dataset": "day8",
+      "condition": "C1_schema",
+      "seed": 1,
+      "category": "detected_fault",
+      "case_id": "get_ticket__functional"
+    },
+    {
+      "sample_id": "HV-0017",
+      "dataset": "day8",
+      "condition": "C1R_randomized",
+      "seed": 1,
+      "category": "clean_pass",
+      "case_id": "create_ticket__functional"
+    },
+    {
+      "sample_id": "HV-0018",
+      "dataset": "day8",
+      "condition": "C1R_randomized",
+      "seed": 1,
+      "category": "detected_fault",
+      "case_id": "get_ticket__functional"
+    },
+    {
+      "sample_id": "HV-0019",
+      "dataset": "day8",
+      "condition": "C3_multi_llm",
+      "seed": 1,
+      "category": "clean_pass",
+      "case_id": "1"
+    },
+    {
+      "sample_id": "HV-0020",
+      "dataset": "day8",
+      "condition": "C3_multi_llm",
+      "seed": 1,
+      "category": "clean_fail",
+      "case_id": "5"
+    },
+    {
+      "sample_id": "HV-0021",
+      "dataset": "day8",
+      "condition": "C3_multi_llm",
+      "seed": 1,
+      "category": "detected_fault",
+      "case_id": "4"
+    },
+    {
+      "sample_id": "HV-0022",
+      "dataset": "day8",
+      "condition": "C4_no_planner",
+      "seed": 1,
+      "category": "clean_pass",
+      "case_id": "1"
+    },
+    {
+      "sample_id": "HV-0023",
+      "dataset": "day8",
+      "condition": "C4_no_planner",
+      "seed": 1,
+      "category": "detected_fault",
+      "case_id": "4"
+    },
+    {
+      "sample_id": "HV-0024",
+      "dataset": "day8",
+      "condition": "C5_no_validator",
+      "seed": 1,
+      "category": "clean_fail",
+      "case_id": "5"
+    },
+    {
+      "sample_id": "HV-0025",
+      "dataset": "day8",
+      "condition": "C8_status_oracle",
+      "seed": 1,
+      "category": "clean_fail",
+      "case_id": "5"
+    },
+    {
+      "sample_id": "HV-0026",
+      "dataset": "day8",
+      "condition": "D7_no_repair",
+      "seed": 1,
+      "category": "clean_fail",
+      "case_id": "5"
+    },
+    {
+      "sample_id": "HV-0027",
+      "dataset": "day8",
+      "condition": "D7_execution_feedback",
+      "seed": 1,
+      "category": "clean_pass",
+      "case_id": "1"
+    },
+    {
+      "sample_id": "HV-0028",
+      "dataset": "day8",
+      "condition": "D7_execution_feedback",
+      "seed": 1,
+      "category": "detected_fault",
+      "case_id": "4"
+    }
+  ],
+  "skipped": [],
+  "limitations": [
+    "Day 7 and Day 8 canonical runs contain no single-LLM condition; no single-LLM case was sampled.",
+    "Day 8 has no validation-invalid or assertion-empty cases; invalid/incomplete samples are from Day 7 only.",
+    "Samples are from fixed seeds 1 and 2 and are a purposeive review set, not a probability sample or population estimate."
+  ]
+}

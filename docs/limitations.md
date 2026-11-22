@@ -6,12 +6,13 @@ clear reference.
 
 ## 1. Single synthetic specification
 
-The experiment uses one 15-operation OpenAPI specification (petstore/shop). The
-spec includes operations across product, order, user, health, and inventory domains.
-Results may not generalize to other APIs with different structures, scales, or
-domains (e.g., banking, healthcare, microservices architectures). The 15-operation
-size is relatively small, and larger or more complex APIs may produce different
-fault detection rates.
+The primary results use one 15-operation OpenAPI specification (petstore/shop)
+with operations across product, order, user, health, and inventory domains. Day 4
+added a seven-operation v2 fixture, but both are small synthetic shop APIs from
+the same authored family. Results may not generalize to APIs with different
+structures, scales, or domains (e.g., banking, healthcare, microservices
+architectures). Larger or more complex APIs may produce different fault detection
+rates.
 
 ## 2. Spec-derived oracle
 
@@ -23,12 +24,13 @@ is unclear whether detected faults are "real" or merely reflect spec compliance.
 
 ## 3. Author-made fault catalogue
 
-The 12 injected faults are authored alongside the mock API. The catalogue may
-favor schema-aware cases, creating a bias toward C1_schema detection. Faults
-that are schema-rich (F02, F03, F10, F11) may be more readily detected by a
-schema-aware pipeline, while faults that are more "logic-rich" may not be as well
-represented. The catalogue does not claim statistical representativeness of
-real-world API faults.
+The primary 12 injected faults are authored alongside the mock API. The v2 run
+supports only six applicable faults (F04, F05, F08, F09, F11, F12) because the
+smaller seven-operation spec does not contain all original routes. The catalogue
+may favor schema-aware cases, creating a bias toward C1_schema detection. Faults
+that are schema-rich may be more readily detected by a schema-aware pipeline,
+while faults that are more "logic-rich" may not be as well represented. The
+catalogue does not claim statistical representativeness of real-world API faults.
 
 ## 4. One mock API implementation
 
@@ -40,13 +42,14 @@ mechanisms, and stateful behaviors that are not captured by the mock.
 ## 5. One LLM deployment
 
 The deterministic conditions (C0_legacy, C1_schema, C1R_randomized) do not use
-LLMs. The blocked conditions (C2–C8) have not been executed with real credentials,
-so no claims about multi-agent LLM behavior are supported. Any claims about
-single-agent or multi-agent LLM performance would be speculative. The research
-team observed that when LLM credentials are available, the multi-agent pipeline
-may produce more false positives without proportional recall gains, but this
-observation requires further investigation with proper credentials and statistical
-evaluation across multiple specs.
+LLMs. Phase 4 executed C2 and C3 with local `qwen2.5:1.5b`, and Day 4 executed C6
+and C7 with the deterministic provider, not a real LLM. The remaining LLM
+conditions have not been executed with real credentials, so broad claims about
+multi-agent LLM behavior are not supported. Any claims about single-agent or
+multi-agent LLM performance beyond those bounded runs would be speculative. The
+multi-agent pipeline may produce more false positives without proportional recall
+gains, but this requires further investigation with stronger models and multiple
+specifications.
 
 ## 6. Deterministic stability across seeds
 
@@ -80,10 +83,12 @@ stochastic runs, and confidence intervals to support statistical claims.
 
 ## 9. LLM conditions blocked
 
-Without API key, conditions C2–C8 have not been executed. No claims about
-single-agent or multi-agent LLM performance can be made. The code infrastructure
-is designed to support these conditions when credentials are provided; the
-blocking is a configuration state, not a design limitation.
+Without an API key, the default configuration blocks LLM conditions. Phase 4
+executed C2 and C3 with a local Ollama model, and Day 4 used the deterministic
+provider for C6/C7, so those bounded results exist. The remaining conditions
+have not been executed with a real hosted LLM. The code infrastructure supports
+them when credentials are provided; the blocking is a configuration state, not a
+design limitation.
 
 ## 10. Randomized values only affect functional bodies
 
@@ -92,6 +97,17 @@ values or query values) drive the detection behavior. This limits the
 generalizability of findings to scenarios where functional value diversity matters
 (e.g., boundary value analysis, randomized query parameter testing). The finding
 does not extend to scenarios where value diversity is the primary detection driver.
+
+## 11. Day 4 feedback and v2 limitations
+
+Day 4 shows that execution feedback is now a real adaptation loop: C7 changed
+planning and generation after a clean failure, while C6 did not. However, with
+the deterministic provider it added one clean false alarm and did not improve
+fault detection (10/12 in both C6 and C7). The v2 fixture executed all seven
+operations, but its clean pass rate was 13/19 because the mock and spec disagree
+on global security, multipart bodies, ID types, and one negative-status
+expectation. These results should be reported as bounded implementation evidence,
+not as general evidence that feedback improves fault detection.
 
 ## Summary
 

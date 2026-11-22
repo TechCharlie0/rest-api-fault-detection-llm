@@ -1,0 +1,9 @@
+condition,oracle_variant,detection_rate,canonical_full_budget_score,equal_budget_fair_score,delta_vs_canonical,inflation_vs_fair,canonical_reported_minus_fair
+C10_oracle_too_strong,too_strong,0.8333,0.8333,0.4167,0.0,0.4166,0.4166
+C1_full_budget,canonical,0.8333,0.8333,0.4167,0.0,0.4166,0.4166
+C11_oracle_auth_blind,auth_blind,0.6667,0.8333,0.4167,-0.1666,0.25,0.4166
+C12_oracle_state_blind,state_blind,0.6667,0.8333,0.4167,-0.1666,0.25,0.4166
+C13_oracle_false_positive_bias,false_positive_bias,0.5,0.8333,0.4167,-0.3333,0.0833,0.4166
+C9_oracle_status_only,status_only,0.5,0.8333,0.4167,-0.3333,0.0833,0.4166
+C0_full_oracle,canonical,0.4167,0.8333,0.4167,-0.4166,0.0,0.4166
+C1_equal_budget,canonical,0.4167,0.8333,0.4167,-0.4166,0.0,0.4166

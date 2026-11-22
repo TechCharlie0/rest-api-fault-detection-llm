@@ -1,0 +1,292 @@
+run_root,condition,seed,check,status,detail
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,1,errors_empty,PASS,[]
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,1,cases_generated_matches_budget,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,1,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,1,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,1,deterministic_llm_calls_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,1,base_cases_after_cap_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,1,feedback_added_cases_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,1,final_executable_cases_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,1,ground_truth_recorded,PASS,41
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,2,errors_empty,PASS,[]
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,2,cases_generated_matches_budget,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,2,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,2,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,2,deterministic_llm_calls_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,2,base_cases_after_cap_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,2,feedback_added_cases_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,2,final_executable_cases_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,2,ground_truth_recorded,PASS,41
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,3,errors_empty,PASS,[]
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,3,cases_generated_matches_budget,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,3,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,3,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,3,deterministic_llm_calls_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,3,base_cases_after_cap_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,3,feedback_added_cases_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,3,final_executable_cases_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1_schema,3,ground_truth_recorded,PASS,41
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,1,errors_empty,PASS,[]
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,1,cases_generated_matches_budget,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,1,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,1,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,1,deterministic_llm_calls_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,1,base_cases_after_cap_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,1,feedback_added_cases_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,1,final_executable_cases_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,1,ground_truth_recorded,PASS,41
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,2,errors_empty,PASS,[]
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,2,cases_generated_matches_budget,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,2,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,2,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,2,deterministic_llm_calls_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,2,base_cases_after_cap_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,2,feedback_added_cases_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,2,final_executable_cases_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,2,ground_truth_recorded,PASS,41
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,3,errors_empty,PASS,[]
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,3,cases_generated_matches_budget,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,3,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,3,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,3,deterministic_llm_calls_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,3,base_cases_after_cap_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,3,feedback_added_cases_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,3,final_executable_cases_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2,C1R_randomized,3,ground_truth_recorded,PASS,41
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,1,errors_empty,PASS,[]
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,1,cases_generated_matches_budget,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,1,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,1,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,1,deterministic_llm_calls_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,1,base_cases_after_cap_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,1,feedback_added_cases_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,1,final_executable_cases_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,1,ground_truth_recorded,PASS,41
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,2,errors_empty,PASS,[]
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,2,cases_generated_matches_budget,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,2,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,2,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,2,deterministic_llm_calls_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,2,base_cases_after_cap_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,2,feedback_added_cases_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,2,final_executable_cases_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,2,ground_truth_recorded,PASS,41
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,3,errors_empty,PASS,[]
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,3,cases_generated_matches_budget,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,3,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,3,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,3,deterministic_llm_calls_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,3,base_cases_after_cap_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,3,feedback_added_cases_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,3,final_executable_cases_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1_schema,3,ground_truth_recorded,PASS,41
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,1,errors_empty,PASS,[]
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,1,cases_generated_matches_budget,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,1,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,1,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,1,deterministic_llm_calls_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,1,base_cases_after_cap_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,1,feedback_added_cases_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,1,final_executable_cases_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,1,ground_truth_recorded,PASS,41
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,2,errors_empty,PASS,[]
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,2,cases_generated_matches_budget,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,2,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,2,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,2,deterministic_llm_calls_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,2,base_cases_after_cap_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,2,feedback_added_cases_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,2,final_executable_cases_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,2,ground_truth_recorded,PASS,41
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,3,errors_empty,PASS,[]
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,3,cases_generated_matches_budget,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,3,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,3,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,3,deterministic_llm_calls_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,3,base_cases_after_cap_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,3,feedback_added_cases_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,3,final_executable_cases_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C1R_randomized,3,ground_truth_recorded,PASS,41
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C3_multi_llm,1,blocked_has_error,PASS,"[""LLM generation blocked: LLM generation failed: Ollama request failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=180.0)""]"
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C3_multi_llm,1,blocked_executed_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C3_multi_llm,2,blocked_has_error,PASS,"[""LLM generation blocked: LLM generation failed: Ollama request failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=180.0)""]"
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C3_multi_llm,2,blocked_executed_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C3_multi_llm,3,blocked_has_error,PASS,"[""LLM generation blocked: LLM generation failed: Ollama request failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=180.0)""]"
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C3_multi_llm,3,blocked_executed_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C4_no_planner,1,condition_result_exists,MISSING,missing condition_result.json
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C4_no_planner,2,condition_result_exists,MISSING,missing condition_result.json
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C4_no_planner,3,condition_result_exists,MISSING,missing condition_result.json
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C5_no_validator,1,condition_result_exists,MISSING,missing condition_result.json
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C5_no_validator,2,condition_result_exists,MISSING,missing condition_result.json
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C5_no_validator,3,condition_result_exists,MISSING,missing condition_result.json
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,D7_no_repair,1,condition_result_exists,MISSING,missing condition_result.json
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,D7_no_repair,2,condition_result_exists,MISSING,missing condition_result.json
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,D7_no_repair,3,condition_result_exists,MISSING,missing condition_result.json
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,D7_execution_feedback,1,condition_result_exists,MISSING,missing condition_result.json
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,D7_execution_feedback,2,condition_result_exists,MISSING,missing condition_result.json
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,D7_execution_feedback,3,condition_result_exists,MISSING,missing condition_result.json
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C8_status_oracle,1,condition_result_exists,MISSING,missing condition_result.json
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C8_status_oracle,2,condition_result_exists,MISSING,missing condition_result.json
+artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2,C8_status_oracle,3,condition_result_exists,MISSING,missing condition_result.json
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,1,errors_empty,PASS,[]
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,1,cases_generated_matches_budget,PASS,7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,1,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,1,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,1,deterministic_llm_calls_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,1,base_cases_after_cap_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,1,feedback_added_cases_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,1,final_executable_cases_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,1,ground_truth_recorded,PASS,40
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,2,errors_empty,PASS,[]
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,2,cases_generated_matches_budget,PASS,7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,2,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,2,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,2,deterministic_llm_calls_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,2,base_cases_after_cap_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,2,feedback_added_cases_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,2,final_executable_cases_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,2,ground_truth_recorded,PASS,40
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,3,errors_empty,PASS,[]
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,3,cases_generated_matches_budget,PASS,7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,3,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,3,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,3,deterministic_llm_calls_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,3,base_cases_after_cap_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,3,feedback_added_cases_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,3,final_executable_cases_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1_schema,3,ground_truth_recorded,PASS,40
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,1,errors_empty,PASS,[]
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,1,cases_generated_matches_budget,PASS,7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,1,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,1,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,1,deterministic_llm_calls_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,1,base_cases_after_cap_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,1,feedback_added_cases_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,1,final_executable_cases_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,1,ground_truth_recorded,PASS,40
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,2,errors_empty,PASS,[]
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,2,cases_generated_matches_budget,PASS,7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,2,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,2,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,2,deterministic_llm_calls_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,2,base_cases_after_cap_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,2,feedback_added_cases_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,2,final_executable_cases_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,2,ground_truth_recorded,PASS,40
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,3,errors_empty,PASS,[]
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,3,cases_generated_matches_budget,PASS,7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,3,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,3,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,3,deterministic_llm_calls_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,3,base_cases_after_cap_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,3,feedback_added_cases_zero,PASS,0
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,3,final_executable_cases_seven,PASS,7
+artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops,C1R_randomized,3,ground_truth_recorded,PASS,40
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,1,errors_empty,PASS,[]
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,1,cases_generated_matches_budget,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,1,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,1,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,1,deterministic_llm_calls_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,1,base_cases_after_cap_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,1,feedback_added_cases_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,1,final_executable_cases_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,1,ground_truth_recorded,PASS,41
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,2,errors_empty,PASS,[]
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,2,cases_generated_matches_budget,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,2,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,2,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,2,deterministic_llm_calls_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,2,base_cases_after_cap_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,2,feedback_added_cases_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,2,final_executable_cases_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,2,ground_truth_recorded,PASS,41
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,3,errors_empty,PASS,[]
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,3,cases_generated_matches_budget,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,3,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,3,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,3,deterministic_llm_calls_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,3,base_cases_after_cap_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,3,feedback_added_cases_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,3,final_executable_cases_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1_schema,3,ground_truth_recorded,PASS,41
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,1,errors_empty,PASS,[]
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,1,cases_generated_matches_budget,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,1,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,1,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,1,deterministic_llm_calls_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,1,base_cases_after_cap_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,1,feedback_added_cases_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,1,final_executable_cases_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,1,ground_truth_recorded,PASS,41
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,2,errors_empty,PASS,[]
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,2,cases_generated_matches_budget,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,2,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,2,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,2,deterministic_llm_calls_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,2,base_cases_after_cap_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,2,feedback_added_cases_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,2,final_executable_cases_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,2,ground_truth_recorded,PASS,41
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,3,errors_empty,PASS,[]
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,3,cases_generated_matches_budget,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,3,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,3,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,3,deterministic_llm_calls_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,3,base_cases_after_cap_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,3,feedback_added_cases_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,3,final_executable_cases_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2,C1R_randomized,3,ground_truth_recorded,PASS,41
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,1,errors_empty,PASS,[]
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,1,cases_generated_matches_budget,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,1,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,1,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,1,deterministic_llm_calls_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,1,base_cases_after_cap_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,1,feedback_added_cases_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,1,final_executable_cases_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,1,ground_truth_recorded,PASS,40
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,2,errors_empty,PASS,[]
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,2,cases_generated_matches_budget,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,2,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,2,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,2,deterministic_llm_calls_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,2,base_cases_after_cap_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,2,feedback_added_cases_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,2,final_executable_cases_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,2,ground_truth_recorded,PASS,40
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,3,errors_empty,PASS,[]
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,3,cases_generated_matches_budget,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,3,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,3,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,3,deterministic_llm_calls_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,3,base_cases_after_cap_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,3,feedback_added_cases_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,3,final_executable_cases_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1_schema,3,ground_truth_recorded,PASS,40
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,1,errors_empty,PASS,[]
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,1,cases_generated_matches_budget,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,1,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,1,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,1,deterministic_llm_calls_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,1,base_cases_after_cap_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,1,feedback_added_cases_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,1,final_executable_cases_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,1,ground_truth_recorded,PASS,40
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,2,errors_empty,PASS,[]
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,2,cases_generated_matches_budget,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,2,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,2,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,2,deterministic_llm_calls_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,2,base_cases_after_cap_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,2,feedback_added_cases_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,2,final_executable_cases_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,2,ground_truth_recorded,PASS,40
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,3,errors_empty,PASS,[]
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,3,cases_generated_matches_budget,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,3,cases_valid_matches_generated,PASS,valid=7 generated=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,3,cases_executed_matches_valid,PASS,executed=7 valid=7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,3,deterministic_llm_calls_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,3,base_cases_after_cap_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,3,feedback_added_cases_zero,PASS,0
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,3,final_executable_cases_seven,PASS,7
+artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops,C1R_randomized,3,ground_truth_recorded,PASS,40

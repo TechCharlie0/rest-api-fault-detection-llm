@@ -1,0 +1,193 @@
+{
+  "conditions": {
+    "C3_multi_llm": {
+      "accuracy_mean": 0.0,
+      "audit_group": "core",
+      "cases_executed_mean": 4.0,
+      "cases_generated_mean": 7.0,
+      "cases_valid_mean": 4.0,
+      "clean_false_alarm_rate_mean": 0.0,
+      "completed": 10,
+      "completion_tokens_mean": 2317.0,
+      "cost_usd_mean": null,
+      "coverage_operation_mean": 0.5714,
+      "coverage_technique_mean": 0.125,
+      "duration_seconds_mean": 248.9787,
+      "errors": [],
+      "execution_feedback_adaptations_mean": 0.0,
+      "execution_feedback_applied_mean": 0.0,
+      "execution_feedback_events_mean": 0.0,
+      "execution_feedback_requested_mean": 1.0,
+      "f1_mean": 0.0,
+      "fault_detection_rate_mean": 0.0,
+      "fault_detection_rate_with_opportunity_mean": 0.0,
+      "faults_detected_mean": 0.0,
+      "faults_no_opportunity_mean": 6.0,
+      "is_llm": true,
+      "llm_calls_mean": 4.0,
+      "max_cases_per_operation_mean": 1.0,
+      "max_cases_total_mean": 7.0,
+      "oracle_variant": "canonical",
+      "pass_rate_mean": 1.0,
+      "precision_mean": 0.0,
+      "prompt_tokens_mean": 4633.0,
+      "recall_mean": 0.0,
+      "repair_attempted_mean": 3.0,
+      "repair_llm_repaired_mean": 0.0,
+      "runs": 10,
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "statuses": [
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED"
+      ],
+      "valid_test_rate_mean": 1.0
+    }
+  },
+  "generated_at": "2026-11-21T05:59:14.069056+00:00",
+  "manifest": {
+    "code": {
+      "source_root": "<repo-root>",
+      "source_sha256": "82d53e2edf669661627446cc325fbd8aef1d5ec076c5d5223a0708ca373f44cd"
+    },
+    "conditions": [
+      "C3_multi_llm"
+    ],
+    "config": {
+      "allow_llm_fallback": false,
+      "condition_id": "",
+      "conditions": [
+        "C3_multi_llm"
+      ],
+      "fault_ids": [],
+      "llm_model": "qwen2.5:1.5b",
+      "llm_provider": "ollama",
+      "llm_timeout_seconds": 180,
+      "max_cases_per_operation": 1,
+      "max_cases_total": 7,
+      "max_cost_usd": 0.0,
+      "max_llm_calls": 60,
+      "max_repairs": 2,
+      "name": "day6-equal-budget",
+      "notes": "Day 6 equal-budget comparison on the aligned v2 fixture: a common 7-case ceiling (one case per operation, all 7 operations) shared by C0_legacy, C1_schema, C1R_randomized, C2_single_llm and C3_multi_llm. Seeds 1-10 for every condition. LLM conditions use only the local Ollama qwen2.5:1.5b model (no paid APIs, fallback disabled). C1R_randomized is the unchanged Day 5 condition; its known fixture-constraint seed sensitivity is reported separately, not fixed.",
+      "output_dir": "artifacts/day6-equal-budget",
+      "pytest_timeout_seconds": 180,
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "spec_path": "datasets/shop_openapi3_v2.json"
+    },
+    "created_at": "2026-11-21T05:17:43.755230+00:00",
+    "dataset": {
+      "openapi_version": "3.0.3",
+      "operations": 7,
+      "path": "<repo-root>/datasets/shop_openapi3_v2.json",
+      "sha256": "cb105d2b393f062153910b6b97e003e9fa45f47ec205ecab31a9b79917fc3f9b",
+      "title": "Shop API v2"
+    },
+    "environment": {
+      "cpu_count": 4,
+      "cpu_model": "Intel(R) Core(TM) i3-10110U CPU @ 2.10GHz",
+      "machine": "x86_64",
+      "memory_gb": 7.51,
+      "packages": {
+        "jsonschema": "4.26.0",
+        "requests": "2.32.5"
+      },
+      "platform": "Linux-6.19.10-300.fc44.x86_64-x86_64-with-glibc2.43",
+      "python": "3.14.3"
+    },
+    "llm": {
+      "base_url": "http://localhost:11434",
+      "model": "qwen2.5:1.5b",
+      "num_ctx": 8192,
+      "num_predict": 5120,
+      "ollama": {
+        "available_models": [
+          "qwen2.5:1.5b"
+        ],
+        "version": "0.40.16"
+      },
+      "provider": "ollama",
+      "temperature": 0.0
+    },
+    "prompt_schema": {
+      "prompts_sha256": "dd1bfca05ffd7eaa85deb174a7b607809b69a294f3aa0717b464ff17d81d10c8",
+      "schemas_sha256": "7571c179693d523fdf6ba1565302a2e912b7bf4c74db5ebc5bd8054a7b4f4e6b"
+    },
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "run_dir": "<repo-root>/artifacts/day6-equal-budget/runs/20261121T051743Z-day6-equal-budget",
+  "spec": {
+    "metrics": {
+      "auth_edges": 0,
+      "auth_protected_operations": 5,
+      "avg_schema_depth": 1.0,
+      "declared_workflows": 0,
+      "definitions": {
+        "auth_edges": "Number of login-to-protected-operation edges.",
+        "declared_workflows": "Number of x-agenticapi-workflows sequences in the specification.",
+        "max_operation_in_degree": "Maximum number of incoming dependency edges for an operation.",
+        "max_operation_out_degree": "Maximum number of outgoing dependency edges for an operation.",
+        "max_schema_depth": "Maximum number of schema-reference hops from a named schema.",
+        "operation_edges": "Number of distinct operation dependency edges (CRUD, auth, workflow).",
+        "schema_edges": "Number of distinct schema-to-schema $ref dependencies.",
+        "schema_nodes": "Number of named schemas in the specification."
+      },
+      "max_operation_in_degree": 0,
+      "max_operation_out_degree": 0,
+      "max_schema_depth": 1,
+      "operation_edges": 0,
+      "operation_nodes": 7,
+      "schema_edges": 0,
+      "schema_nodes": 5
+    },
+    "path": "datasets/shop_openapi3_v2.json",
+    "title": "Shop API v2",
+    "version": "3.0.3"
+  },
+  "totals": {
+    "blocked": 0,
+    "completed": 10,
+    "failed": 0,
+    "runs": 10
+  }
+}

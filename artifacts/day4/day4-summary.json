@@ -1,0 +1,680 @@
+{
+  "ablation": {
+    "conditions": {
+      "C0_legacy": {
+        "accuracy_mean": 0.6,
+        "audit_group": "core",
+        "cases_executed_mean": 15.0,
+        "cases_generated_mean": 15.0,
+        "cases_valid_mean": 15.0,
+        "clean_false_alarm_rate_mean": 0.0,
+        "completed": 1,
+        "completion_tokens_mean": 0.0,
+        "cost_usd_mean": null,
+        "coverage_operation_mean": 1.0,
+        "coverage_technique_mean": 0.125,
+        "duration_seconds_mean": 0.7349,
+        "errors": [],
+        "execution_feedback_adaptations_mean": 0.0,
+        "execution_feedback_applied_mean": 0.0,
+        "execution_feedback_events_mean": 0.0,
+        "execution_feedback_requested_mean": 1.0,
+        "f1_mean": 0.3333,
+        "fault_detection_rate_mean": 0.0833,
+        "fault_detection_rate_with_opportunity_mean": 0.2,
+        "faults_detected_mean": 1.0,
+        "faults_no_opportunity_mean": 7.0,
+        "is_llm": false,
+        "llm_calls_mean": 0.0,
+        "max_cases_per_operation_mean": 8.0,
+        "max_cases_total_mean": 80.0,
+        "oracle_variant": "canonical",
+        "pass_rate_mean": 1.0,
+        "precision_mean": 1.0,
+        "prompt_tokens_mean": 0.0,
+        "recall_mean": 0.2,
+        "repair_attempted_mean": 0.0,
+        "repair_llm_repaired_mean": 0.0,
+        "runs": 1,
+        "seeds": [
+          1
+        ],
+        "statuses": [
+          "COMPLETED"
+        ],
+        "valid_test_rate_mean": 1.0
+      },
+      "C1R_randomized": {
+        "accuracy_mean": 1.0,
+        "audit_group": "core",
+        "cases_executed_mean": 51.0,
+        "cases_generated_mean": 51.0,
+        "cases_valid_mean": 51.0,
+        "clean_false_alarm_rate_mean": 0.0196,
+        "completed": 1,
+        "completion_tokens_mean": 0.0,
+        "cost_usd_mean": null,
+        "coverage_operation_mean": 1.0,
+        "coverage_technique_mean": 1.0,
+        "duration_seconds_mean": 2.6255,
+        "errors": [],
+        "execution_feedback_adaptations_mean": 0.0,
+        "execution_feedback_applied_mean": 0.0,
+        "execution_feedback_events_mean": 0.0,
+        "execution_feedback_requested_mean": 1.0,
+        "f1_mean": 1.0,
+        "fault_detection_rate_mean": 0.8333,
+        "fault_detection_rate_with_opportunity_mean": 1.0,
+        "faults_detected_mean": 10.0,
+        "faults_no_opportunity_mean": 2.0,
+        "is_llm": false,
+        "llm_calls_mean": 0.0,
+        "max_cases_per_operation_mean": 8.0,
+        "max_cases_total_mean": 80.0,
+        "oracle_variant": "canonical",
+        "pass_rate_mean": 0.9804,
+        "precision_mean": 1.0,
+        "prompt_tokens_mean": 0.0,
+        "recall_mean": 1.0,
+        "repair_attempted_mean": 0.0,
+        "repair_llm_repaired_mean": 0.0,
+        "runs": 1,
+        "seeds": [
+          1
+        ],
+        "statuses": [
+          "COMPLETED"
+        ],
+        "valid_test_rate_mean": 0.9804
+      },
+      "C1_equal_budget": {
+        "accuracy_mean": 1.0,
+        "audit_group": "equal-budget",
+        "cases_executed_mean": 15.0,
+        "cases_generated_mean": 15.0,
+        "cases_valid_mean": 15.0,
+        "clean_false_alarm_rate_mean": 0.0,
+        "completed": 1,
+        "completion_tokens_mean": 0.0,
+        "cost_usd_mean": null,
+        "coverage_operation_mean": 1.0,
+        "coverage_technique_mean": 0.125,
+        "duration_seconds_mean": 0.7391,
+        "errors": [],
+        "execution_feedback_adaptations_mean": 0.0,
+        "execution_feedback_applied_mean": 0.0,
+        "execution_feedback_events_mean": 0.0,
+        "execution_feedback_requested_mean": 1.0,
+        "f1_mean": 1.0,
+        "fault_detection_rate_mean": 0.4167,
+        "fault_detection_rate_with_opportunity_mean": 1.0,
+        "faults_detected_mean": 5.0,
+        "faults_no_opportunity_mean": 7.0,
+        "is_llm": false,
+        "llm_calls_mean": 0.0,
+        "max_cases_per_operation_mean": 1.0,
+        "max_cases_total_mean": 15.0,
+        "oracle_variant": "canonical",
+        "pass_rate_mean": 1.0,
+        "precision_mean": 1.0,
+        "prompt_tokens_mean": 0.0,
+        "recall_mean": 1.0,
+        "repair_attempted_mean": 0.0,
+        "repair_llm_repaired_mean": 0.0,
+        "runs": 1,
+        "seeds": [
+          1
+        ],
+        "statuses": [
+          "COMPLETED"
+        ],
+        "valid_test_rate_mean": 1.0
+      },
+      "C1_full_budget": {
+        "accuracy_mean": 1.0,
+        "audit_group": "full-budget",
+        "cases_executed_mean": 51.0,
+        "cases_generated_mean": 51.0,
+        "cases_valid_mean": 51.0,
+        "clean_false_alarm_rate_mean": 0.0196,
+        "completed": 1,
+        "completion_tokens_mean": 0.0,
+        "cost_usd_mean": null,
+        "coverage_operation_mean": 1.0,
+        "coverage_technique_mean": 1.0,
+        "duration_seconds_mean": 2.5562,
+        "errors": [],
+        "execution_feedback_adaptations_mean": 0.0,
+        "execution_feedback_applied_mean": 0.0,
+        "execution_feedback_events_mean": 0.0,
+        "execution_feedback_requested_mean": 1.0,
+        "f1_mean": 1.0,
+        "fault_detection_rate_mean": 0.8333,
+        "fault_detection_rate_with_opportunity_mean": 1.0,
+        "faults_detected_mean": 10.0,
+        "faults_no_opportunity_mean": 2.0,
+        "is_llm": false,
+        "llm_calls_mean": 0.0,
+        "max_cases_per_operation_mean": 8.0,
+        "max_cases_total_mean": 80.0,
+        "oracle_variant": "canonical",
+        "pass_rate_mean": 0.9804,
+        "precision_mean": 1.0,
+        "prompt_tokens_mean": 0.0,
+        "recall_mean": 1.0,
+        "repair_attempted_mean": 0.0,
+        "repair_llm_repaired_mean": 0.0,
+        "runs": 1,
+        "seeds": [
+          1
+        ],
+        "statuses": [
+          "COMPLETED"
+        ],
+        "valid_test_rate_mean": 0.9804
+      },
+      "C1_schema": {
+        "accuracy_mean": 1.0,
+        "audit_group": "core",
+        "cases_executed_mean": 51.0,
+        "cases_generated_mean": 51.0,
+        "cases_valid_mean": 51.0,
+        "clean_false_alarm_rate_mean": 0.0196,
+        "completed": 1,
+        "completion_tokens_mean": 0.0,
+        "cost_usd_mean": null,
+        "coverage_operation_mean": 1.0,
+        "coverage_technique_mean": 1.0,
+        "duration_seconds_mean": 2.6284,
+        "errors": [],
+        "execution_feedback_adaptations_mean": 0.0,
+        "execution_feedback_applied_mean": 0.0,
+        "execution_feedback_events_mean": 0.0,
+        "execution_feedback_requested_mean": 1.0,
+        "f1_mean": 1.0,
+        "fault_detection_rate_mean": 0.8333,
+        "fault_detection_rate_with_opportunity_mean": 1.0,
+        "faults_detected_mean": 10.0,
+        "faults_no_opportunity_mean": 2.0,
+        "is_llm": false,
+        "llm_calls_mean": 0.0,
+        "max_cases_per_operation_mean": 8.0,
+        "max_cases_total_mean": 80.0,
+        "oracle_variant": "canonical",
+        "pass_rate_mean": 0.9804,
+        "precision_mean": 1.0,
+        "prompt_tokens_mean": 0.0,
+        "recall_mean": 1.0,
+        "repair_attempted_mean": 0.0,
+        "repair_llm_repaired_mean": 0.0,
+        "runs": 1,
+        "seeds": [
+          1
+        ],
+        "statuses": [
+          "COMPLETED"
+        ],
+        "valid_test_rate_mean": 0.9804
+      },
+      "C6_no_execution_feedback": {
+        "accuracy_mean": 1.0,
+        "audit_group": "core",
+        "cases_executed_mean": 51.0,
+        "cases_generated_mean": 51.0,
+        "cases_valid_mean": 51.0,
+        "clean_false_alarm_rate_mean": 0.0196,
+        "completed": 1,
+        "completion_tokens_mean": 0.0,
+        "cost_usd_mean": null,
+        "coverage_operation_mean": 1.0,
+        "coverage_technique_mean": 1.0,
+        "duration_seconds_mean": 2.6476,
+        "errors": [],
+        "execution_feedback_adaptations_mean": 0.0,
+        "execution_feedback_applied_mean": 0.0,
+        "execution_feedback_events_mean": 0.0,
+        "execution_feedback_requested_mean": 0.0,
+        "f1_mean": 1.0,
+        "fault_detection_rate_mean": 0.8333,
+        "fault_detection_rate_with_opportunity_mean": 1.0,
+        "faults_detected_mean": 10.0,
+        "faults_no_opportunity_mean": 2.0,
+        "is_llm": false,
+        "llm_calls_mean": 0.0,
+        "max_cases_per_operation_mean": 8.0,
+        "max_cases_total_mean": 80.0,
+        "oracle_variant": "canonical",
+        "pass_rate_mean": 0.9804,
+        "precision_mean": 1.0,
+        "prompt_tokens_mean": 0.0,
+        "recall_mean": 1.0,
+        "repair_attempted_mean": 0.0,
+        "repair_llm_repaired_mean": 0.0,
+        "runs": 1,
+        "seeds": [
+          1
+        ],
+        "statuses": [
+          "COMPLETED"
+        ],
+        "valid_test_rate_mean": 0.9804
+      },
+      "C7_no_repair": {
+        "accuracy_mean": 1.0,
+        "audit_group": "core",
+        "cases_executed_mean": 52.0,
+        "cases_generated_mean": 52.0,
+        "cases_valid_mean": 52.0,
+        "clean_false_alarm_rate_mean": 0.0385,
+        "completed": 1,
+        "completion_tokens_mean": 0.0,
+        "cost_usd_mean": null,
+        "coverage_operation_mean": 1.0,
+        "coverage_technique_mean": 1.0,
+        "duration_seconds_mean": 2.6081,
+        "errors": [],
+        "execution_feedback_adaptations_mean": 1.0,
+        "execution_feedback_applied_mean": 1.0,
+        "execution_feedback_events_mean": 1.0,
+        "execution_feedback_requested_mean": 1.0,
+        "f1_mean": 1.0,
+        "fault_detection_rate_mean": 0.8333,
+        "fault_detection_rate_with_opportunity_mean": 1.0,
+        "faults_detected_mean": 10.0,
+        "faults_no_opportunity_mean": 2.0,
+        "is_llm": false,
+        "llm_calls_mean": 0.0,
+        "max_cases_per_operation_mean": 8.0,
+        "max_cases_total_mean": 80.0,
+        "oracle_variant": "canonical",
+        "pass_rate_mean": 0.9615,
+        "precision_mean": 1.0,
+        "prompt_tokens_mean": 0.0,
+        "recall_mean": 1.0,
+        "repair_attempted_mean": 0.0,
+        "repair_llm_repaired_mean": 0.0,
+        "runs": 1,
+        "seeds": [
+          1
+        ],
+        "statuses": [
+          "COMPLETED"
+        ],
+        "valid_test_rate_mean": 0.9615
+      }
+    },
+    "generated_at": "2026-11-20T12:38:37.008654+00:00",
+    "manifest": {
+      "code": {
+        "source_root": "<repo-root>",
+        "source_sha256": "c896a703a8ffd5b83e6a00d2387cddfb977dc073501373a90287c7c21e74b508"
+      },
+      "conditions": [
+        "C0_legacy",
+        "C1_schema",
+        "C1R_randomized",
+        "C1_full_budget",
+        "C1_equal_budget",
+        "C6_no_execution_feedback",
+        "C7_no_repair"
+      ],
+      "config": {
+        "allow_llm_fallback": false,
+        "condition_id": "",
+        "conditions": [
+          "C0_legacy",
+          "C1_schema",
+          "C1R_randomized",
+          "C1_full_budget",
+          "C1_equal_budget",
+          "C6_no_execution_feedback",
+          "C7_no_repair"
+        ],
+        "fault_ids": [],
+        "llm_model": "gpt-4o-mini",
+        "llm_provider": "openai_compatible",
+        "llm_timeout_seconds": 60,
+        "max_cases_per_operation": 8,
+        "max_cases_total": 80,
+        "max_cost_usd": 0.0,
+        "max_llm_calls": 60,
+        "max_repairs": 2,
+        "name": "day4-ablation",
+        "notes": "Day 4 controlled ablation with a deterministic provider and no paid API usage.",
+        "output_dir": "artifacts/day4",
+        "pytest_timeout_seconds": 180,
+        "seeds": [
+          1
+        ],
+        "spec_path": "datasets/shop_openapi3.json"
+      },
+      "created_at": "2026-11-20T12:38:21.998609+00:00",
+      "dataset": {
+        "openapi_version": "3.0.3",
+        "operations": 15,
+        "path": "<repo-root>/datasets/shop_openapi3.json",
+        "sha256": "4a1d500a6203521748be0972bd78505bcd4483fb252c475f0c583e386941f74b",
+        "title": "AgenticAPI Local Shop"
+      },
+      "environment": {
+        "cpu_count": 4,
+        "cpu_model": "Intel(R) Core(TM) i3-10110U CPU @ 2.10GHz",
+        "machine": "x86_64",
+        "memory_gb": 7.51,
+        "packages": {
+          "jsonschema": "4.26.0",
+          "requests": "2.32.5"
+        },
+        "platform": "Linux-6.19.10-300.fc44.x86_64-x86_64-with-glibc2.43",
+        "python": "3.14.3"
+      },
+      "llm": {
+        "base_url": "https://api.openai.com/v1",
+        "model": "gpt-4o-mini",
+        "num_ctx": null,
+        "num_predict": null,
+        "ollama": {},
+        "provider": "openai_compatible",
+        "temperature": 0.0
+      },
+      "prompt_schema": {
+        "prompts_sha256": "dd1bfca05ffd7eaa85deb174a7b607809b69a294f3aa0717b464ff17d81d10c8",
+        "schemas_sha256": "a931ad78a2115e1a3db0176b019511f952d000afa10d2aed22130c0d2935434b"
+      },
+      "seeds": [
+        1
+      ]
+    },
+    "run_dir": "<repo-root>/artifacts/day4/runs/20261120T123821Z-day4-ablation",
+    "spec": {
+      "metrics": {
+        "auth_edges": 11,
+        "auth_protected_operations": 11,
+        "avg_schema_depth": 1.0,
+        "declared_workflows": 3,
+        "definitions": {
+          "auth_edges": "Number of login-to-protected-operation edges.",
+          "declared_workflows": "Number of x-agenticapi-workflows sequences in the specification.",
+          "max_operation_in_degree": "Maximum number of incoming dependency edges for an operation.",
+          "max_operation_out_degree": "Maximum number of outgoing dependency edges for an operation.",
+          "max_schema_depth": "Maximum number of schema-reference hops from a named schema.",
+          "operation_edges": "Number of distinct operation dependency edges (CRUD, auth, workflow).",
+          "schema_edges": "Number of distinct schema-to-schema $ref dependencies.",
+          "schema_nodes": "Number of named schemas in the specification."
+        },
+        "max_operation_in_degree": 7,
+        "max_operation_out_degree": 13,
+        "max_schema_depth": 1,
+        "operation_edges": 36,
+        "operation_nodes": 15,
+        "schema_edges": 0,
+        "schema_nodes": 12
+      },
+      "path": "datasets/shop_openapi3.json",
+      "title": "AgenticAPI Local Shop",
+      "version": "3.0.3"
+    },
+    "totals": {
+      "blocked": 0,
+      "completed": 7,
+      "failed": 0,
+      "runs": 7
+    }
+  },
+  "is_llm": false,
+  "provider": "deterministic",
+  "v2": {
+    "conditions": {
+      "C1_schema": {
+        "accuracy_mean": 1.0,
+        "audit_group": "core",
+        "cases_executed_mean": 19.0,
+        "cases_generated_mean": 19.0,
+        "cases_valid_mean": 19.0,
+        "clean_false_alarm_rate_mean": 0.3158,
+        "completed": 1,
+        "completion_tokens_mean": 0.0,
+        "cost_usd_mean": null,
+        "coverage_operation_mean": 1.0,
+        "coverage_technique_mean": 0.5,
+        "duration_seconds_mean": 0.4931,
+        "errors": [],
+        "execution_feedback_adaptations_mean": 0.0,
+        "execution_feedback_applied_mean": 0.0,
+        "execution_feedback_events_mean": 0.0,
+        "execution_feedback_requested_mean": 1.0,
+        "f1_mean": 1.0,
+        "fault_detection_rate_mean": 0.6667,
+        "fault_detection_rate_with_opportunity_mean": 1.0,
+        "faults_detected_mean": 4.0,
+        "faults_no_opportunity_mean": 2.0,
+        "is_llm": false,
+        "llm_calls_mean": 0.0,
+        "max_cases_per_operation_mean": 8.0,
+        "max_cases_total_mean": 80.0,
+        "oracle_variant": "canonical",
+        "pass_rate_mean": 0.6842,
+        "precision_mean": 1.0,
+        "prompt_tokens_mean": 0.0,
+        "recall_mean": 1.0,
+        "repair_attempted_mean": 0.0,
+        "repair_llm_repaired_mean": 0.0,
+        "runs": 1,
+        "seeds": [
+          1
+        ],
+        "statuses": [
+          "COMPLETED"
+        ],
+        "valid_test_rate_mean": 0.6842
+      }
+    },
+    "generated_at": "2026-11-20T12:38:38.077582+00:00",
+    "manifest": {
+      "code": {
+        "source_root": "<repo-root>",
+        "source_sha256": "c896a703a8ffd5b83e6a00d2387cddfb977dc073501373a90287c7c21e74b508"
+      },
+      "conditions": [
+        "C1_schema"
+      ],
+      "config": {
+        "allow_llm_fallback": false,
+        "condition_id": "",
+        "conditions": [
+          "C1_schema"
+        ],
+        "fault_ids": [],
+        "llm_model": "gpt-4o-mini",
+        "llm_provider": "openai_compatible",
+        "llm_timeout_seconds": 60,
+        "max_cases_per_operation": 8,
+        "max_cases_total": 80,
+        "max_cost_usd": 0.0,
+        "max_llm_calls": 60,
+        "max_repairs": 2,
+        "name": "day4-v2-independent",
+        "notes": "Day 4 independent run on the seven-operation v2 specification.",
+        "output_dir": "artifacts/day4",
+        "pytest_timeout_seconds": 180,
+        "seeds": [
+          1
+        ],
+        "spec_path": "datasets/shop_openapi3_v2.json"
+      },
+      "created_at": "2026-11-20T12:38:37.096565+00:00",
+      "dataset": {
+        "openapi_version": "3.0.3",
+        "operations": 7,
+        "path": "<repo-root>/datasets/shop_openapi3_v2.json",
+        "sha256": "7d086c2267c8c0e8f53ad05695641cb37cc956f4652edc9c940e54ec946fc7da",
+        "title": "Shop API v2"
+      },
+      "environment": {
+        "cpu_count": 4,
+        "cpu_model": "Intel(R) Core(TM) i3-10110U CPU @ 2.10GHz",
+        "machine": "x86_64",
+        "memory_gb": 7.51,
+        "packages": {
+          "jsonschema": "4.26.0",
+          "requests": "2.32.5"
+        },
+        "platform": "Linux-6.19.10-300.fc44.x86_64-x86_64-with-glibc2.43",
+        "python": "3.14.3"
+      },
+      "llm": {
+        "base_url": "https://api.openai.com/v1",
+        "model": "gpt-4o-mini",
+        "num_ctx": null,
+        "num_predict": null,
+        "ollama": {},
+        "provider": "openai_compatible",
+        "temperature": 0.0
+      },
+      "prompt_schema": {
+        "prompts_sha256": "dd1bfca05ffd7eaa85deb174a7b607809b69a294f3aa0717b464ff17d81d10c8",
+        "schemas_sha256": "a931ad78a2115e1a3db0176b019511f952d000afa10d2aed22130c0d2935434b"
+      },
+      "seeds": [
+        1
+      ]
+    },
+    "run_dir": "<repo-root>/artifacts/day4/runs/20261120T123837Z-day4-v2",
+    "spec": {
+      "metrics": {
+        "auth_edges": 0,
+        "auth_protected_operations": 7,
+        "avg_schema_depth": 1.0,
+        "declared_workflows": 0,
+        "definitions": {
+          "auth_edges": "Number of login-to-protected-operation edges.",
+          "declared_workflows": "Number of x-agenticapi-workflows sequences in the specification.",
+          "max_operation_in_degree": "Maximum number of incoming dependency edges for an operation.",
+          "max_operation_out_degree": "Maximum number of outgoing dependency edges for an operation.",
+          "max_schema_depth": "Maximum number of schema-reference hops from a named schema.",
+          "operation_edges": "Number of distinct operation dependency edges (CRUD, auth, workflow).",
+          "schema_edges": "Number of distinct schema-to-schema $ref dependencies.",
+          "schema_nodes": "Number of named schemas in the specification."
+        },
+        "max_operation_in_degree": 0,
+        "max_operation_out_degree": 0,
+        "max_schema_depth": 1,
+        "operation_edges": 0,
+        "operation_nodes": 7,
+        "schema_edges": 0,
+        "schema_nodes": 5
+      },
+      "path": "datasets/shop_openapi3_v2.json",
+      "title": "Shop API v2",
+      "version": "3.0.3"
+    },
+    "totals": {
+      "blocked": 0,
+      "completed": 1,
+      "failed": 0,
+      "runs": 1
+    }
+  },
+  "v2_operations": {
+    "create_order": {
+      "cases": 4,
+      "errors": [
+        "step 1: expected HTTP 400, got 404"
+      ],
+      "outcomes": {
+        "FAIL": 1,
+        "PASS": 3
+      },
+      "statuses": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "create_product": {
+      "cases": 4,
+      "errors": [],
+      "outcomes": {
+        "PASS": 4
+      },
+      "statuses": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "create_user": {
+      "cases": 3,
+      "errors": [
+        "step 1: expected HTTP 201, got 400"
+      ],
+      "outcomes": {
+        "FAIL": 1,
+        "PASS": 2
+      },
+      "statuses": [
+        null,
+        null,
+        null
+      ]
+    },
+    "health": {
+      "cases": 2,
+      "errors": [
+        "step 1: expected HTTP 401, got 200"
+      ],
+      "outcomes": {
+        "FAIL": 1,
+        "PASS": 1
+      },
+      "statuses": [
+        null,
+        null
+      ]
+    },
+    "list_orders": {
+      "cases": 2,
+      "errors": [
+        "step 1: response does not match the declared schema: $[0]['id']: 'o2' is not of type 'integer'",
+        "step 1: response does not match the declared schema: $[0]['product_id']: 'p2' is not of type 'integer'"
+      ],
+      "outcomes": {
+        "FAIL": 1,
+        "PASS": 1
+      },
+      "statuses": [
+        null,
+        null
+      ]
+    },
+    "list_products": {
+      "cases": 2,
+      "errors": [
+        "step 1: response does not match the declared schema: $[0]['id']: 'p1' is not of type 'integer'",
+        "step 1: response does not match the declared schema: $[1]['id']: 'p2' is not of type 'integer'",
+        "step 1: response does not match the declared schema: $[2]['id']: 'p3' is not of type 'integer'",
+        "step 1: expected HTTP 401, got 200"
+      ],
+      "outcomes": {
+        "FAIL": 2
+      },
+      "statuses": [
+        null,
+        null
+      ]
+    },
+    "list_users": {
+      "cases": 2,
+      "errors": [],
+      "outcomes": {
+        "PASS": 2
+      },
+      "statuses": [
+        null,
+        null
+      ]
+    }
+  }
+}

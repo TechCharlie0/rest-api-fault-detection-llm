@@ -1,0 +1,25 @@
+{
+  "name": "day7-ablation",
+  "spec_path": "datasets/shop_openapi3_v2.json",
+  "conditions": [
+    "C3_multi_llm",
+    "C4_no_planner",
+    "C5_no_validator",
+    "D7_no_repair",
+    "D7_execution_feedback",
+    "C8_status_oracle"
+  ],
+  "seeds": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "output_dir": "artifacts/day7-ablation",
+  "max_cases_per_operation": 1,
+  "max_cases_total": 7,
+  "max_repairs": 2,
+  "pytest_timeout_seconds": 180,
+  "llm_timeout_seconds": 180,
+  "max_llm_calls": 60,
+  "max_cost_usd": 0.0,
+  "allow_llm_fallback": false,
+  "llm_provider": "ollama",
+  "llm_model": "qwen2.5:1.5b",
+  "notes": "Day 7 complete ablation study on the aligned v2 fixture with a shared 7-case ceiling (one case per operation). C3_multi_llm is the unchanged baseline. The five single-variable ablations are: C4_no_planner (planner off), C5_no_validator (validator gate not applied, including after repair), C8_status_oracle (status-only oracle scoring), D7_execution_feedback (feedback-driven replanning enabled), and D7_no_repair (repair off). C6_no_execution_feedback is a runtime no-op and C7_no_repair changes two variables, so both are excluded from causal comparisons and documented as invalid/confounded. Seeds 1-10 for every condition. LLM conditions use only local Ollama qwen2.5:1.5b with fallback disabled."
+}

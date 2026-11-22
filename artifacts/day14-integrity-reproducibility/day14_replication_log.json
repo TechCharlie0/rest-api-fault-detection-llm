@@ -1,0 +1,20 @@
+[
+  {
+    "config": "artifacts/day12-corrected-evaluation-design/day12_corrected_deterministic_shop_v2.json",
+    "duration_seconds": 1.991,
+    "error": "",
+    "label": "day14-replicate-shop-v2",
+    "output_root": "<repo-root>/artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2",
+    "run_dir": "<repo-root>/artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+    "status": "completed"
+  },
+  {
+    "config": "artifacts/day13-corrected-execution/day13_deterministic_deskops.json",
+    "duration_seconds": 1.839,
+    "error": "",
+    "label": "day14-replicate-deskops",
+    "output_root": "<repo-root>/artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops",
+    "run_dir": "<repo-root>/artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+    "status": "completed"
+  }
+]

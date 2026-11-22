@@ -1,0 +1,28 @@
+{
+  "name": "day8-second-dataset",
+  "spec_path": "datasets/deskops_openapi3.json",
+  "mock_server": "deskops",
+  "conditions": [
+    "C1_schema",
+    "C1R_randomized",
+    "C3_multi_llm",
+    "C4_no_planner",
+    "C5_no_validator",
+    "D7_no_repair",
+    "D7_execution_feedback",
+    "C8_status_oracle"
+  ],
+  "seeds": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "output_dir": "artifacts/day8-second-dataset",
+  "max_cases_per_operation": 1,
+  "max_cases_total": 7,
+  "max_repairs": 2,
+  "pytest_timeout_seconds": 180,
+  "llm_timeout_seconds": 180,
+  "max_llm_calls": 60,
+  "max_cost_usd": 0.0,
+  "allow_llm_fallback": false,
+  "llm_provider": "ollama",
+  "llm_model": "qwen2.5:1.5b",
+  "notes": "Day 8 independent second-dataset replication on the DeskOps Facilities Repair API (7 operations, L01-L06 fault catalogue). Same 7-case shared ceiling and seeds 1-10 as Day 7. C1_schema and C1R_randomized are deterministic references; C3_multi_llm is the unchanged baseline; C4_no_planner, C5_no_validator, C8_status_oracle, D7_no_repair and D7_execution_feedback repeat the Day 7 single-variable ablations. C6_no_execution_feedback and C7_no_repair remain excluded as invalid/confounded. Local Ollama qwen2.5:1.5b only, fallback disabled."
+}

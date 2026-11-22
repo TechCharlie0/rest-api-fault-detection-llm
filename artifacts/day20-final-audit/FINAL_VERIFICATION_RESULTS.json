@@ -1,0 +1,67 @@
+{
+  "final_state_before_file_inventory": {
+    "delta_from_day12_baseline": {
+      "added": 726,
+      "changed": 12,
+      "changed_paths": [
+        ".mypy_cache/3.12/agenticapi/evaluation/deskops_domain.data.json",
+        ".mypy_cache/3.12/agenticapi/evaluation/deskops_domain.meta.json",
+        ".mypy_cache/3.12/agenticapi/evaluation/domains.meta.json",
+        ".mypy_cache/3.12/agenticapi/evaluation/ground_truth.data.json",
+        ".mypy_cache/3.12/agenticapi/evaluation/ground_truth.meta.json",
+        ".mypy_cache/3.12/agenticapi/evaluation/metrics.meta.json",
+        ".pytest_cache/v/cache/nodeids",
+        "agenticapi/evaluation/__pycache__/deskops_domain.cpython-314.pyc",
+        "agenticapi/evaluation/__pycache__/ground_truth.cpython-314.pyc",
+        "agenticapi/evaluation/deskops_domain.py",
+        "agenticapi/evaluation/ground_truth.py",
+        "docs/evaluation.md"
+      ],
+      "removed": 0
+    },
+    "file_count": 20270,
+    "git_status": {
+      "deleted": 0,
+      "entries": 10907,
+      "modified": 29,
+      "untracked": 10878
+    },
+    "historical_hashes": {
+      "changed": [],
+      "missing": [],
+      "present": 16,
+      "unchanged": 16
+    },
+    "important_hashes": {
+      "changed": [
+        "agenticapi/evaluation/ground_truth.py",
+        "agenticapi/evaluation/deskops_domain.py",
+        "docs/evaluation.md"
+      ],
+      "missing": [],
+      "present": 45,
+      "unchanged": 42
+    },
+    "manifest_sha256": "d6ac4ec417af09c1e624e9029f41402d5ab723e0428d0691905956f4fb7d3dae"
+  },
+  "release_classification": "NOT_READY_FOR_RELEASE",
+  "self_invalidation_note": "FINAL_FILE_INVENTORY.csv is generated after this file and therefore changes the final manifest hash.",
+  "verification_commands": [
+    {
+      "command": "python -m pytest -q",
+      "result": "142 passed"
+    },
+    {
+      "command": "python -m ruff check --no-cache agenticapi tests",
+      "result": "All checks passed!"
+    },
+    {
+      "command": "python -m mypy agenticapi",
+      "result": "Success: no issues found in 56 source files"
+    },
+    {
+      "command": "python scripts/check_secrets.py",
+      "result": "no credential-like strings found in scanned files"
+    }
+  ]
+}

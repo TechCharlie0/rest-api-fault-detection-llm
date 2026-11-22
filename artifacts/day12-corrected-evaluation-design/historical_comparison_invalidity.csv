@@ -1,0 +1,11 @@
+comparison,status,reason,source
+C0_legacy_vs_C1_schema,INVALID,Confounded by case count and oracle strength,docs/research_design.md:101-104
+Day3_canonical_vs_equal_budget_gap,INVALID,0.4166 gap reflects budget and oracle confound rather than a clean intervention,docs/PROJECT_GUIDE.md:23
+C6_no_execution_feedback,INVALID_RUNTIME_NOOP,Feedback replanning is already disabled in the C3 baseline,docs/research_design.md:141
+C7_no_repair,INVALID_TWO_FACTOR,Changes repair and execution feedback together,docs/research_design.md:147-149
+C9_to_C13_vs_Day7,INVALID_DIFFERENT_DESIGN,Full-budget oracle-defect conditions from a different design,docs/research_design.md:150-151
+Shop_v1_vs_Shop_v2,NOT_INDEPENDENT_REPLICATION,Shared domain names and mock state,docs/research_design.md:155-166
+Day9_R1_R2, NOT_INDEPENDENT_HUMAN_VALIDATION,AI-assisted annotations are not independent reviewer agreement,artifacts/day9-human-validation/DAY9_FINAL_AUDIT_REPORT.md:116
+Historical_aggregates_pre_Day11_3,NOT_DIRECTLY_COMPARABLE,Generated before approved two-budget and tri-state GT semantics,artifacts/day11-3-approved-methodology/deferred_corrected_evaluation.md:20-22
+Day11_2_feedback_only_remaining_slots,SUPERSEDED,Day11.3 feedback may exceed the base budget,artifacts/day11-3-approved-methodology/budget_implementation.md:30
+Oracle_gap_clean_pass_fail_pair_wording,SUPERSEDED_WORDING,Authoritative implementation is GT True and oracle not detected,artifacts/day11-3-approved-methodology/baseline_audit.md:55-68

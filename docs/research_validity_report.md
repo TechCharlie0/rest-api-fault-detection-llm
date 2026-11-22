@@ -25,15 +25,24 @@ The AgenticAPI prototype implements a local, deterministic pipeline for generati
 
 ## 3. C5/C6/C7 Runtime Behavior
 
-| Condition | `use_validator` | `use_repair` | `use_execution_feedback` | `execution_feedback_applied` | Verdict |
+| Condition | `use_validator` | `use_repair` | `use_execution_feedback` | `execution_feedback_enabled` | Verdict |
 |-----------|----------------|-------------|-------------------------|------------------------------|---------|
-| **C5_no_validator** | `False` | `True` | `True` (default) | `True` | **IMPLEMENTED** – validator gate skipped; repair independent |
-| **C6_no_execution_feedback** | `True` | `True` | `False` | `False` | **IMPLEMENTED** – flag disables execution feedback |
-| **C7_no_repair** | `True` | `False` | `True` | `True` | **IMPLEMENTED** – flag enables feedback, disables repair |
+| **C5_no_validator** | `False` | `True` | `True` (default) | `False` (default) | **IMPLEMENTED** – validator gate skipped; repair independent |
+| **C6_no_execution_feedback** | `True` | `True` | `False` | `False` | **IMPLEMENTED** – no feedback requested or applied |
+| **C7_no_repair** | `True` | `False` | `True` | `True` | **IMPLEMENTED** – feedback loop runs; repair disabled |
 
-**Key finding**: The `use_execution_feedback` flag genuinely controls runtime behavior (the Orchestrator records `result.execution_feedback_applied = condition.use_execution_feedback`). This is not merely metadata.
+**Key finding**: C6 and C7 are now behaviorally distinct. C6 requested no
+feedback and produced 51 cases. C7 requested feedback after one clean failure on
+`create_order`, raised that operation's priority from 90 to 1090, generated
+`create_order__feedback_negative`, and produced 52 cases. Both detected 10/12
+faults, so the evidence supports a genuine feedback loop but no detection gain
+on this catalogue. C7's clean pass rate fell from 0.9804 to 0.9615 because the
+additional feedback case was a clean-run failure.
 
-**Test verification**: `test_c6_vs_c7_difference` and `test_c5_no_validator_validation_skipped` pass with proper MockAPIServer + `FakeLLMProvider` + `llm_api_key="fake-key"` configuration.
+**Test verification**: `test_c6_vs_c7_difference`,
+`test_execution_feedback_replans_and_adapts_generation`, and
+`test_c5_no_validator_validation_skipped` pass with the configured mock server
+and deterministic/fake providers.
 
 ---
 
@@ -76,18 +85,19 @@ The AgenticAPI prototype implements a local, deterministic pipeline for generati
 
 ## 5. Second Dataset
 
-**Dataset**: `datasets/shop_openapi3_v2.json` – 8 operations, authentication, multipart upload
+**Dataset**: `datasets/shop_openapi3_v2.json` – 7 operations, global security, multipart-only user creation.
 
-**Status**: **PARTIALLY IMPLEMENTED**
+**Status**: **EXECUTED WITH KNOWN SEMANTIC MISMATCHES**
 
-- Dataset is valid and loadable (`json.load()` succeeds)
-- All 12 fault IDs mapped to checker functions
-- **Execution BLOCKED**: The agent code expects the original 15‑operation specification structure; operation mapping mismatch prevents execution against v2
-- Original dataset `shop_openapi3.json` remains unchanged and functional
+- All seven operations executed under `configs/day4_v2.json` with the deterministic provider.
+- The previous `unknown operation_id: get_order` failure is gone; stateful generation now skips missing item operations instead of raising.
+- Clean execution produced 19 cases: 13 PASS and 6 FAIL (clean pass rate 0.6842).
+- Fault detection was 4/6 applicable faults with precision 1.0000, recall 1.0000 and F1 1.0000.
+- Original dataset `shop_openapi3.json` remains unchanged and functional.
 
-**Verdict**: **PARTIALLY IMPLEMENTED** – dataset creation and verification complete; runtime execution blocked unless operation mapping is fixed.
+**Verdict**: **EXECUTED** – second-dataset execution is genuinely fixed and tested, but clean-pass quality is limited by spec/mock semantic mismatches.
 
-**Limitation**: Second dataset execution remains blocked unless genuinely fixed and tested.
+**Limitation**: The v2 global security declaration is not fully enforced by the mock for `health` and `list_products`; generated functional bodies for `/users` are JSON while the spec requires multipart; v2 uses string IDs where its schemas declare integers; and one negative `create_order` case receives 404 instead of 400. These are documented false alarms rather than execution failures.
 
 ---
 
@@ -97,12 +107,13 @@ The AgenticAPI prototype implements a local, deterministic pipeline for generati
 
 **Lockfile**: `requirements-txt.txt` with 51 pinned dependencies.
 
-**Verification**:
-- `pytest -q`: **52 passed** (51 original + 1 new test file)
-- `ruff check agenticapi tests`: **clean**
-- `mypy agenticapi --ignore-missing-imports`: **clean** (42 source files)
-- Coverage: **80%** aggregate
-- `sha256sum -c datasets/SHA256SUMS`: **OK** (2 dataset files)
+**Verification after Day 4**:
+- `pytest --collect-only -q`: **84 tests** across 10 files.
+- `ruff check agenticapi tests`: `All checks passed!`
+- `mypy agenticapi`: `Success: no issues found in 48 source files`.
+- `pytest -q`: **84 passed**.
+- `python scripts/check_secrets.py`: `no credential-like strings found in scanned files`.
+- Dataset hashes were not rewritten by Day 4; both dataset files remain in place.
 - `(cd artifacts/runs/20261117T171353Z-audit-final && sha256sum -c SHA256SUMS)`: **OK** (488 files)
 - `bash scripts/verify_original_unchanged.sh`: **original artifacts match the backup**
 
@@ -127,19 +138,19 @@ The AgenticAPI prototype implements a local, deterministic pipeline for generati
 
 | Deliverable | Label | Evidence |
 |-------------|-------|----------|
-| C6/C7 differentiation | **IMPLEMENTED** | Flag controls runtime behavior; integration test proves C6=False, C7=True |
+| C6/C7 differentiation | **IMPLEMENTED AND EVALUATED** | Day 4: C6 produced 51 cases with no feedback; C7 produced 52 cases with one adaptation; both detected 10/12 |
 | C5 runtime semantics | **IMPLEMENTED** | Validator gate skipped; repair independent; test verifies |
 | Independent ground‑truth oracle | **VERIFIED** | Checker functions detect/miss faults as specified; 6 test cases pass |
-| Second dataset | **PARTIALLY IMPLEMENTED** | Dataset valid and loadable; execution BLOCKED due to operation mapping mismatch |
-| CI/workflow | **IMPLEMENTED** | CI yaml and lockfile created; local verification passed; all hashes valid |
-| Real LLM experiments | **BLOCKED** | No API key; C2‑C8 correctly blocked |
+| Second dataset | **EXECUTED** | All seven v2 operations executed; 13/19 clean cases and 4/6 applicable faults detected, with documented semantic mismatches |
+| CI/workflow | **IMPLEMENTED** | Lint, type check, 84 tests and secret scan pass locally |
+| Real LLM experiments | **PARTIALLY EVALUATED** | Phase 4 C2/C3 used local Qwen; no hosted LLM credentials, so hosted-model claims remain blocked |
 | Publication‑level novelty | **NOT IMPLEMENTED** | Out of scope – prototype feasibility study only |
 
 ---
 
 ## 9. Remaining Limitations (must preserve)
 
-1. **Second dataset execution** remains blocked unless genuinely fixed and tested (operation mapping mismatch with current agent code expecting 15‑operation spec).
+1. **Second dataset semantics** are not fully aligned: all seven operations execute, but global security, multipart bodies, ID types, and one negative-status expectation still produce clean false alarms.
 
 2. **Real LLM experiments** remain blocked without valid `AGENTICAPI_LLM_API_KEY` credentials.
 
@@ -160,4 +171,45 @@ The AgenticAPI prototype implements a local, deterministic pipeline for generati
 - No changes to GitHub (as requested)
 
 ---
-*Verification performed on November 18, 2026. All changes are local only; nothing pushed to GitHub.*
+*Verification updated after Day 4 on November 20, 2026. All changes are local only; nothing pushed to GitHub.*
+
+## 11. Day 7 addendum (Nov 21, 2026)
+
+For Day 7 causal claims use `docs/research_design.md` → "Day 7 causal-ablation matrix".
+Sections 3 and 8 describe historical Day 4 full-budget C5/C6/C7 behavior, not the Day 7
+matrix: valid Day 7 conditions are baseline `C3_multi_llm` plus `C4_no_planner`,
+`C5_no_validator`, `C8_status_oracle`, `D7_execution_feedback`, `D7_no_repair`; C6 is a
+no-op and C7 is confounded; C9–C13 are historical oracle-defect conditions.
+
+## 12. Day 8 addendum (Nov 21, 2026)
+
+Day 8 repeats the equal-budget matrix on the independent DeskOps Facilities Repair API
+(`datasets/deskops_openapi3.json`, seven operations). It uses domain-specific fault
+catalogue `L01`-`L06`; Shop's F-catalogue remains untouched. The study is a second-dataset
+robustness check, not a paired replication: the API domain, fault mix, authorization model
+and mock semantics all differ from Shop.
+
+DeskOps clean-run alignment required three generic harness extensions, all guarded to
+preserve Shop behavior: role selection now honors `x-agenticapi-required-role`,
+deterministic path values prefer declared path-parameter examples, and declared
+`idempotent_create` rules generate a replay case for POST operations other than `/orders`.
+The new mock omits optional `assignee` when unassigned so responses match the declared
+schema. These changes fix stimulus validity rather than tune detection outcomes.
+
+`C1_schema` and `C1R_randomized` are included as deterministic references, but with the
+seven-case one-per-operation budget they mostly generate functional cases; faults needing
+auth-negative, stateful or repeated-idempotent stimuli can have no execution opportunity.
+  Report those faults in the denominator tables rather than scoring them as misses.
+
+## 13. Day 9 addendum (Nov 22, 2026)
+
+The Day 9 artifacts implement a blinded human-validation workflow: a 28-case purposive sample
+from canonical Day 7/Day 8 runs, two blank reviewer templates, a private source mapping,
+annotation guidelines, and standard-library agreement analysis. No reviewers or annotations
+were available at implementation time, so no agreement scores or human-validated claims exist.
+
+The sample includes clean passes, clean failures, automated fault detections, validation-invalid
+cases and one assertion-empty case. Single-LLM conditions are absent from the Day 7/8 frame,
+and Day 8 has no validation-invalid or assertion-empty cases; these limitations are recorded
+in `artifacts/day9-human-validation/sampling_method.md`. The blinded package was scanned to
+confirm it contains no condition labels, fault IDs, automated predictions or source paths.

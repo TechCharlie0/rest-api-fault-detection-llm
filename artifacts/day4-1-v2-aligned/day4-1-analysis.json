@@ -1,0 +1,187 @@
+{
+  "config": {
+    "allow_llm_fallback": false,
+    "conditions": [
+      "C1_schema"
+    ],
+    "max_cases_per_operation": 8,
+    "max_cost_usd": 0.0,
+    "max_llm_calls": 60,
+    "max_repairs": 2,
+    "name": "day4-1-v2-aligned",
+    "notes": "Day 4.1 isolated rerun of the seven-operation v2 specification after Product.id string alignment and removal of root-level global security (create_product keeps explicit bearer security).",
+    "output_dir": "artifacts/day4-1-v2-aligned",
+    "seeds": [
+      1
+    ],
+    "spec_path": "datasets/shop_openapi3_v2.json"
+  },
+  "config_path": "configs/day4_1_v2_aligned.json",
+  "dataset": "datasets/shop_openapi3_v2.json",
+  "dataset_sha256": "fa05467e87b6dae65a29529caa6ce82aac4a722549b5458d5eee3e25455d029b",
+  "new_aligned_run": {
+    "cases_executed": 17.0,
+    "cases_generated": 17.0,
+    "clean_false_alarm_rate_mean": 0.1765,
+    "clean_outcomes": {
+      "error": 0,
+      "fail": 3,
+      "pass": 14,
+      "total": 17
+    },
+    "errors": [],
+    "f1_mean": 1.0,
+    "fault_detection_rate_mean": 0.6667,
+    "fault_ids_executed": [
+      "F04",
+      "F05",
+      "F08",
+      "F09",
+      "F11",
+      "F12"
+    ],
+    "faults_detected_mean": 4.0,
+    "operations": {
+      "create_order": {
+        "cases": 4,
+        "failures": [
+          {
+            "actual_status": [
+              404
+            ],
+            "case_id": "create_order__negative",
+            "expected_status": 400,
+            "failure_kind": "status",
+            "messages": [
+              "step 1: expected HTTP 400, got 404"
+            ],
+            "technique": "negative"
+          }
+        ],
+        "outcomes": {
+          "FAIL": 1,
+          "PASS": 3
+        },
+        "statuses": [
+          201,
+          404,
+          400,
+          401
+        ]
+      },
+      "create_product": {
+        "cases": 4,
+        "failures": [],
+        "outcomes": {
+          "PASS": 4
+        },
+        "statuses": [
+          201,
+          400,
+          400,
+          401
+        ]
+      },
+      "create_user": {
+        "cases": 3,
+        "failures": [
+          {
+            "actual_status": [
+              400
+            ],
+            "case_id": "create_user__functional",
+            "expected_status": 201,
+            "failure_kind": "status",
+            "messages": [
+              "step 1: expected HTTP 201, got 400"
+            ],
+            "technique": "functional"
+          }
+        ],
+        "outcomes": {
+          "FAIL": 1,
+          "PASS": 2
+        },
+        "statuses": [
+          400,
+          400,
+          401
+        ]
+      },
+      "health": {
+        "cases": 1,
+        "failures": [],
+        "outcomes": {
+          "PASS": 1
+        },
+        "statuses": [
+          200
+        ]
+      },
+      "list_orders": {
+        "cases": 2,
+        "failures": [
+          {
+            "actual_status": [
+              200
+            ],
+            "case_id": "list_orders__functional",
+            "expected_status": 200,
+            "failure_kind": "schema",
+            "messages": [
+              "step 1: response does not match the declared schema: $[0]['id']: 'o2' is not of type 'integer'",
+              "step 1: response does not match the declared schema: $[0]['product_id']: 'p2' is not of type 'integer'"
+            ],
+            "technique": "functional"
+          }
+        ],
+        "outcomes": {
+          "FAIL": 1,
+          "PASS": 1
+        },
+        "statuses": [
+          200,
+          401
+        ]
+      },
+      "list_products": {
+        "cases": 1,
+        "failures": [],
+        "outcomes": {
+          "PASS": 1
+        },
+        "statuses": [
+          200
+        ]
+      },
+      "list_users": {
+        "cases": 2,
+        "failures": [],
+        "outcomes": {
+          "PASS": 2
+        },
+        "statuses": [
+          200,
+          401
+        ]
+      }
+    },
+    "pass_rate_mean": 0.8235,
+    "precision_mean": 1.0,
+    "recall_mean": 1.0,
+    "statuses": [
+      "COMPLETED"
+    ]
+  },
+  "old_unaligned_run_reference": {
+    "cases_generated": 19.0,
+    "f1_mean": 1.0,
+    "faults_detected_mean": 4.0,
+    "pass_rate_mean": 0.6842,
+    "precision_mean": 1.0,
+    "recall_mean": 1.0,
+    "run_dir": "artifacts/day4/runs/20261120T123837Z-day4-v2"
+  },
+  "provider": "deterministic",
+  "run_dir": "artifacts/day4-1-v2-aligned/runs/20261120T171657Z-day4-1-v2-aligned"
+}

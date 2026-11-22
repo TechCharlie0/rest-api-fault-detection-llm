@@ -161,8 +161,12 @@ def all_faults() -> list[Fault]:
     return [FAULTS[key] for key in sorted(FAULTS)]
 
 
-def faults_for_operation(operation_id: str) -> list[Fault]:
-    return [fault for fault in all_faults() if fault.operation_id == operation_id]
+def faults_for_operation(
+    operation_id: str,
+    *,
+    catalogue: list[Fault] | None = None,
+) -> list[Fault]:
+    return [fault for fault in (catalogue or all_faults()) if fault.operation_id == operation_id]
 
 
 def fault_by_id(fault_id: str) -> Fault:
@@ -193,11 +197,15 @@ def paths_overlap(spec_path: str, fault_path: str) -> bool:
     )
 
 
-def applicable_faults(operations: list[Operation]) -> list[Fault]:
+def applicable_faults(
+    operations: list[Operation],
+    *,
+    catalogue: list[Fault] | None = None,
+) -> list[Fault]:
     """Return faults whose method/path can be exercised by the specification."""
     return [
         fault
-        for fault in all_faults()
+        for fault in (catalogue or all_faults())
         if any(
             operation.method.upper() == fault.method.upper()
             and paths_overlap(operation.path, fault.path)
@@ -206,5 +214,11 @@ def applicable_faults(operations: list[Operation]) -> list[Fault]:
     ]
 
 
-def applicable_fault_ids(operations: list[Operation]) -> list[str]:
-    return [fault.fault_id for fault in applicable_faults(operations)]
+def applicable_fault_ids(
+    operations: list[Operation],
+    *,
+    catalogue: list[Fault] | None = None,
+) -> list[str]:
+    return [
+        fault.fault_id for fault in applicable_faults(operations, catalogue=catalogue)
+    ]

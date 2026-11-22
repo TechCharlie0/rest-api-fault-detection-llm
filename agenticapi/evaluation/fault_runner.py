@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+from collections.abc import Callable
 from typing import TYPE_CHECKING, Any
 
 from agenticapi.evaluation.faults import all_faults, fault_by_id
@@ -44,8 +45,13 @@ def case_touches(case: TestCase, fault: Fault) -> bool:
     return False
 
 
-def select_cases(cases: list[TestCase], fault_id: str) -> list[TestCase]:
-    fault = fault_by_id(fault_id)
+def select_cases(
+    cases: list[TestCase],
+    fault_id: str,
+    *,
+    fault_lookup: Callable[[str], Fault] | None = None,
+) -> list[TestCase]:
+    fault = (fault_lookup or fault_by_id)(fault_id)
     return [case for case in cases if case_touches(case, fault)]
 
 
@@ -57,26 +63,44 @@ def run_fault_suite(
     *,
     fault_ids: list[str] | None = None,
     oracle_mode: str = "full",
+    oracle_variant: str = "canonical",
     all_cases: bool = False,
     records: dict[str, list[dict[str, Any]]] | None = None,
+    fault_catalogue: list[Fault] | None = None,
+    fault_lookup: Callable[[str], Fault] | None = None,
 ) -> dict[str, list[OracleResult]]:
     """Run clean-selected or all cases under each eligible fault.
 
     ``all_cases`` is the research default: path-prefiltering hides faults whose
     observable stimulus is not expressed by an operation-id filter.  Every raw
-    execution is written to ``records`` when a sink is supplied.
+    execution is written to ``records`` when a sink is supplied.  ``oracle_variant``
+    selects a deterministic audit variant; ``canonical`` preserves the existing
+    behavior.
     """
     results: dict[str, list[OracleResult]] = {}
-    selected_fault_ids = fault_ids or [fault.fault_id for fault in all_faults()]
+    lookup = fault_lookup or fault_by_id
+    selected_fault_ids = fault_ids or [
+        fault.fault_id for fault in (fault_catalogue or all_faults())
+    ]
     try:
         for fault_id in selected_fault_ids:
-            fault = fault_by_id(fault_id)
-            selected = list(cases) if all_cases else select_cases(cases, fault.fault_id)
+            fault = lookup(fault_id)
+            selected = (
+                list(cases)
+                if all_cases
+                else select_cases(cases, fault.fault_id, fault_lookup=lookup)
+            )
             engine.set_fault(fault.fault_id)
             fault_results: list[OracleResult] = []
             for case in selected:
                 record = engine.execute(case)
-                outcome = oracle.evaluate(context, case, record, mode=oracle_mode)
+                outcome = oracle.evaluate(
+                    context,
+                    case,
+                    record,
+                    mode=oracle_mode,
+                    oracle_variant=oracle_variant,
+                )
                 fault_results.append(outcome)
                 if records is not None:
                     records.setdefault(fault.fault_id, []).append(

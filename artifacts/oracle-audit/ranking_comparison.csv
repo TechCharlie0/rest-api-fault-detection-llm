@@ -1,0 +1,9 @@
+rank,condition,oracle_variant,audit_group,cases_executed,pass_rate,clean_false_alarm_rate,faults_detected,detection_rate
+1,C10_oracle_too_strong,too_strong,oracle-defect,51.0,1.0,0.0,10.0,0.8333
+2,C1_full_budget,canonical,full-budget,51.0,1.0,0.0,10.0,0.8333
+3,C11_oracle_auth_blind,auth_blind,oracle-defect,51.0,1.0,0.0,8.0,0.6667
+4,C12_oracle_state_blind,state_blind,oracle-defect,51.0,1.0,0.0,8.0,0.6667
+5,C13_oracle_false_positive_bias,false_positive_bias,oracle-defect,51.0,0.3725,0.6275,6.0,0.5
+6,C9_oracle_status_only,status_only,oracle-defect,51.0,1.0,0.0,6.0,0.5
+7,C0_full_oracle,canonical,oracle-control,15.0,1.0,0.0,5.0,0.4167
+8,C1_equal_budget,canonical,equal-budget,15.0,1.0,0.0,5.0,0.4167

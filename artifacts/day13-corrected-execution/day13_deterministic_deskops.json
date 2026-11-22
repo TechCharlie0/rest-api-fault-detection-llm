@@ -1,0 +1,19 @@
+{
+  "name": "day13-corrected-deterministic-deskops",
+  "spec_path": "datasets/deskops_openapi3.json",
+  "mock_server": "deskops",
+  "conditions": ["C1_schema", "C1R_randomized"],
+  "seeds": [1, 2, 3],
+  "output_dir": "artifacts/day13-corrected-execution/runs/deskops_deterministic",
+  "max_cases_per_operation": 1,
+  "max_cases_total": 7,
+  "max_repairs": 2,
+  "pytest_timeout_seconds": 180,
+  "llm_timeout_seconds": 60,
+  "max_llm_calls": 0,
+  "max_cost_usd": 0.0,
+  "allow_llm_fallback": false,
+  "llm_provider": "ollama",
+  "llm_model": "qwen2.5:1.5b",
+  "notes": "Day13 resource-limited fallback after local Ollama read timeouts. Deterministic conditions only; no LLM calls; unique output root."
+}

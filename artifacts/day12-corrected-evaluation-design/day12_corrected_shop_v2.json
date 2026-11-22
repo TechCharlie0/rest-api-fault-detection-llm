@@ -1,0 +1,28 @@
+{
+  "name": "day12-corrected-shop-v2",
+  "spec_path": "datasets/shop_openapi3_v2.json",
+  "mock_server": "shop",
+  "conditions": [
+    "C1_schema",
+    "C1R_randomized",
+    "C3_multi_llm",
+    "C4_no_planner",
+    "C5_no_validator",
+    "D7_no_repair",
+    "D7_execution_feedback",
+    "C8_status_oracle"
+  ],
+  "seeds": [1, 2, 3],
+  "output_dir": "artifacts/day13-corrected-execution/runs/shop_v2",
+  "max_cases_per_operation": 1,
+  "max_cases_total": 7,
+  "max_repairs": 2,
+  "pytest_timeout_seconds": 180,
+  "llm_timeout_seconds": 180,
+  "max_llm_calls": 60,
+  "max_cost_usd": 0.0,
+  "allow_llm_fallback": false,
+  "llm_provider": "ollama",
+  "llm_model": "qwen2.5:1.5b",
+  "notes": "Day12 corrected design for Shop v2. Base budget is 7 unique cases with one per operation; feedback cases are separately accounted and may exceed the base budget. C6_no_execution_feedback and C7_no_repair are excluded. C8_status_oracle is a measurement-ablation group, not a pipeline baseline comparison."
+}

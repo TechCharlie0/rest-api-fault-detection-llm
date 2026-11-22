@@ -1,0 +1,77 @@
+{
+  "experiment": "day7-ablation",
+  "matrix": [
+    {
+      "condition": "C3_multi_llm",
+      "component": "baseline",
+      "verdict": "VALID_BASELINE",
+      "changed_vs_baseline": "none",
+      "runtime_evidence": "4 LLM calls (analysis, planning, generation, repair); invalid cases dropped before execution; no execution_feedback.json.",
+      "decision": "Use as unchanged Day 7 baseline (7-case equal budget, canonical oracle, seeds 1-10)."
+    },
+    {
+      "condition": "C4_no_planner",
+      "component": "planner",
+      "verdict": "VALID",
+      "changed_vs_baseline": "use_planner=False",
+      "runtime_evidence": "3 LLM calls vs baseline 4; planning trace absent; default plan used.",
+      "decision": "Include as single-variable planner ablation."
+    },
+    {
+      "condition": "C5_no_validator",
+      "component": "validator",
+      "verdict": "VALID_AFTER_FIX",
+      "changed_vs_baseline": "use_validator=False",
+      "runtime_evidence": "Before fix: identical to baseline (repair re-filtered invalid cases). After orchestrator fix: repair-rejected invalid cases are retained; 3 executable cases vs baseline 2 in scripted audit.",
+      "decision": "Include as single-variable validator ablation; fix is confined to use_validator=False + repair path."
+    },
+    {
+      "condition": "C6_no_execution_feedback",
+      "component": "execution_feedback",
+      "verdict": "INVALID_NO_OP",
+      "changed_vs_baseline": "use_execution_feedback=False (execution_feedback_enabled remains False in baseline)",
+      "runtime_evidence": "Scripted runtime audit produced identical LLM tasks, traces, artifacts and executable cases to baseline; no feedback path is active in either condition.",
+      "decision": "Exclude from causal ablation; document as no-op."
+    },
+    {
+      "condition": "C7_no_repair",
+      "component": "repair",
+      "verdict": "CONFOUNDED",
+      "changed_vs_baseline": "use_repair=False and execution_feedback_enabled=True",
+      "runtime_evidence": "Scripted audit showed both repair removal (no repair trace) and feedback adaptation (extra planning/generation call, extra executable case).",
+      "decision": "Exclude from causal ablation; use D7_no_repair instead."
+    },
+    {
+      "condition": "C8_status_oracle",
+      "component": "oracle_choice",
+      "verdict": "VALID",
+      "changed_vs_baseline": "oracle_mode=status",
+      "runtime_evidence": "Code renderer ignores oracle_mode; scripted audit showed identical generation/execution path and only oracle scoring mode changes.",
+      "decision": "Include as single-variable oracle-scoring ablation."
+    },
+    {
+      "condition": "D7_execution_feedback",
+      "component": "execution_feedback",
+      "verdict": "VALID",
+      "changed_vs_baseline": "execution_feedback_enabled=True",
+      "runtime_evidence": "Scripted audit on a clean-run failure showed execution_feedback.json, feedback_plan.json, extra generation call and an additional executable case; no other spec field differs.",
+      "decision": "Include as single-variable execution-feedback ablation."
+    },
+    {
+      "condition": "D7_no_repair",
+      "component": "repair",
+      "verdict": "VALID",
+      "changed_vs_baseline": "use_repair=False",
+      "runtime_evidence": "Scripted audit showed no repair trace/artifact and no feedback; executable cases otherwise match baseline; no other spec field differs.",
+      "decision": "Include as single-variable repair ablation."
+    },
+    {
+      "condition": "C9_oracle_status_only through C13_oracle_false_positive_bias",
+      "component": "oracle_choice",
+      "verdict": "CONFOUNDED_HISTORICAL",
+      "changed_vs_baseline": "full-budget deterministic pipeline (80 cases / 8 per operation) plus oracle_variant; different audit_group and no LLM agents",
+      "runtime_evidence": "Historical oracle-defect audit artifacts use a different spec and budget from Day 7 equal-budget setup.",
+      "decision": "Report separately as historical oracle-variant defect audit; do not mix into Day 7 causal ablation."
+    }
+  ]
+}

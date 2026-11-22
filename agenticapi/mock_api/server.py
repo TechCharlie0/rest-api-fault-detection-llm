@@ -90,6 +90,15 @@ class MockRequestHandler(BaseHTTPRequestHandler):
             }
         return result
 
+    @staticmethod
+    def _text_part(part: Any) -> str | None:
+        if isinstance(part, dict):
+            content = part.get("content")
+            if isinstance(content, bytes):
+                return content.decode("utf-8", errors="replace")
+            return None if content is None else str(content)
+        return None if part is None else str(part)
+
     def _send(self, status: int, body: Any = None, extra_headers: dict[str, str] | None = None) -> None:
         payload = b"" if body is None else json.dumps(body).encode("utf-8")
         self.send_response(status)
@@ -151,7 +160,7 @@ class MockRequestHandler(BaseHTTPRequestHandler):
     def _validate_order(payload: dict[str, Any]) -> str | None:
         product_id = payload.get("product_id")
         quantity = payload.get("quantity")
-        if not isinstance(product_id, str) or not product_id:
+        if not isinstance(product_id, (str, int)) or isinstance(product_id, bool) or not str(product_id):
             return "product_id is required"
         if not isinstance(quantity, int) or isinstance(quantity, bool) or quantity < 1:
             return "quantity must be a positive integer"
@@ -212,6 +221,13 @@ class MockRequestHandler(BaseHTTPRequestHandler):
                     self._error(405, "method_not_allowed", "method not allowed")
             elif match := ORDER_ITEM_RE.match(path):
                 self._order_item(method, match.group(1))
+            elif path == "/users":
+                if method == "GET":
+                    self._list_users()
+                elif method == "POST":
+                    self._create_user()
+                else:
+                    self._error(405, "method_not_allowed", "method not allowed")
             elif match := USER_ITEM_RE.match(path):
                 self._user_item(method, match.group(1))
             else:
@@ -276,6 +292,8 @@ class MockRequestHandler(BaseHTTPRequestHandler):
             self._error(403, "forbidden", "admin role required")
             return
         payload = self._json_body()
+        payload.setdefault("stock", 0)
+        payload.setdefault("category", "electronics")
         skip_name = self._fault("F11")
         skip_price = self._fault("F04")
         validation_error = self._validate_product(
@@ -399,9 +417,12 @@ class MockRequestHandler(BaseHTTPRequestHandler):
             self._error(400, "validation_error", validation_error)
             return
         idempotency_key = self.headers.get("Idempotency-Key")
+        product_id = str(payload["product_id"])
+        if self.state.get_product(product_id) is None and product_id.isdigit():
+            product_id = f"p{product_id}"
         result, value = self.state.create_order(
             owner=actor,
-            product_id=str(payload["product_id"]),
+            product_id=product_id,
             quantity=int(payload["quantity"]),
             idempotency_key=idempotency_key,
             skip_stock_check=self._fault("F08"),
@@ -450,6 +471,29 @@ class MockRequestHandler(BaseHTTPRequestHandler):
         self._error(405, "method_not_allowed", "method not allowed")
 
     # ---- users -----------------------------------------------------------
+    def _list_users(self) -> None:
+        actor, role, error = self._actor()
+        if actor is None:
+            self._error(401, "unauthorized", error or "authentication required")
+            return
+        self._send(200, self.state.list_users())
+
+    def _create_user(self) -> None:
+        actor, role, error = self._actor()
+        if actor is None:
+            self._error(401, "unauthorized", error or "authentication required")
+            return
+        parts = self._multipart_body()
+        name = self._text_part(parts.get("name"))
+        email = self._text_part(parts.get("email"))
+        if not name or not name.strip():
+            self._error(400, "validation_error", "name is required")
+            return
+        if not email or "@" not in email:
+            self._error(400, "validation_error", "email is invalid")
+            return
+        self._send(201, self.state.create_user(name=name, email=email))
+
     def _user_item(self, method: str, username: str) -> None:
         actor, role, error = self._actor()
         if actor is None:

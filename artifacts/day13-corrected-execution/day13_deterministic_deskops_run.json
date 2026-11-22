@@ -1,0 +1,12 @@
+{
+  "config": "artifacts/day13-corrected-execution/day13_deterministic_deskops.json",
+  "duration_seconds": 2.033,
+  "error": "",
+  "label": "day13-corrected-deterministic-deskops",
+  "model": "qwen2.5:1.5b",
+  "output_root": "<repo-root>/artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops",
+  "paid_api": false,
+  "provider": "ollama",
+  "run_dir": "<repo-root>/artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+  "status": "completed"
+}

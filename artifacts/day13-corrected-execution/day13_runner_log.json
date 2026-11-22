@@ -1,0 +1,15 @@
+[
+  {
+    "base_url": "http://127.0.0.1:11434",
+    "config": "artifacts/day12-corrected-evaluation-design/day12_corrected_deterministic_shop_v2.json",
+    "duration_seconds": 1.945,
+    "error": "",
+    "label": "day12_corrected_deterministic_shop_v2",
+    "model": "qwen2.5:1.5b",
+    "output_root": "<repo-root>/artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2",
+    "paid_api": false,
+    "provider": "ollama",
+    "run_dir": "<repo-root>/artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+    "status": "completed"
+  }
+]

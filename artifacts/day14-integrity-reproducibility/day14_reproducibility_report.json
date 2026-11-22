@@ -1,0 +1,122 @@
+{
+  "comparisons": 12,
+  "details": [
+    {
+      "condition": "C1_schema",
+      "identical": true,
+      "original_run": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "original_sha256": "4ad25bd507337242b2a387573d661db9eaf8f7fce0c9c71d5eacde8b3264a411",
+      "replicated_run": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "replicated_sha256": "4ad25bd507337242b2a387573d661db9eaf8f7fce0c9c71d5eacde8b3264a411",
+      "seed": 1
+    },
+    {
+      "condition": "C1_schema",
+      "identical": true,
+      "original_run": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "original_sha256": "98aa23a813c80188473ace1f8d4ebd0d6845287a5bde5a56520821a585517a55",
+      "replicated_run": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "replicated_sha256": "98aa23a813c80188473ace1f8d4ebd0d6845287a5bde5a56520821a585517a55",
+      "seed": 2
+    },
+    {
+      "condition": "C1_schema",
+      "identical": true,
+      "original_run": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "original_sha256": "fbad49b4296559e4adc784431197bce5d77c9f4b59502d0b42fce60cecc12c65",
+      "replicated_run": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "replicated_sha256": "fbad49b4296559e4adc784431197bce5d77c9f4b59502d0b42fce60cecc12c65",
+      "seed": 3
+    },
+    {
+      "condition": "C1R_randomized",
+      "identical": true,
+      "original_run": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "original_sha256": "f9efd8436e0d5ccc82f5f50589f726c35f477a1769ba2f6739b966ab349a06e1",
+      "replicated_run": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "replicated_sha256": "f9efd8436e0d5ccc82f5f50589f726c35f477a1769ba2f6739b966ab349a06e1",
+      "seed": 1
+    },
+    {
+      "condition": "C1R_randomized",
+      "identical": true,
+      "original_run": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "original_sha256": "48db60bbfe478a1b16ca7ea6c06cf1265186b12b09d5218b2b8b226ba95c4ed4",
+      "replicated_run": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "replicated_sha256": "48db60bbfe478a1b16ca7ea6c06cf1265186b12b09d5218b2b8b226ba95c4ed4",
+      "seed": 2
+    },
+    {
+      "condition": "C1R_randomized",
+      "identical": true,
+      "original_run": "artifacts/day13-corrected-execution/runs/day12_corrected_deterministic_shop_v2/runs/20261122T065202Z-day12_corrected_deterministic_shop_v2",
+      "original_sha256": "e6f64756bd6fea0ca7ab86c5e64140b3a1300c7842ed37668cb71f1fe4e59eb0",
+      "replicated_run": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-shop-v2/runs/20261122T073153Z-day14-replicate-shop-v2",
+      "replicated_sha256": "e6f64756bd6fea0ca7ab86c5e64140b3a1300c7842ed37668cb71f1fe4e59eb0",
+      "seed": 3
+    },
+    {
+      "condition": "C1_schema",
+      "identical": true,
+      "original_run": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "original_sha256": "541db32fcfcee0cea2522a3b2189f2c32095cdd5232ad93c6260664b880461eb",
+      "replicated_run": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "replicated_sha256": "541db32fcfcee0cea2522a3b2189f2c32095cdd5232ad93c6260664b880461eb",
+      "seed": 1
+    },
+    {
+      "condition": "C1_schema",
+      "identical": true,
+      "original_run": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "original_sha256": "18eee338043f72349fce109cfba909664bc1ce8db4aa59c0b23d4e4baac68341",
+      "replicated_run": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "replicated_sha256": "18eee338043f72349fce109cfba909664bc1ce8db4aa59c0b23d4e4baac68341",
+      "seed": 2
+    },
+    {
+      "condition": "C1_schema",
+      "identical": true,
+      "original_run": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "original_sha256": "31801ffecd6399c767037535f7a58301729d3d24f95640c9de4aaedc9a03a898",
+      "replicated_run": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "replicated_sha256": "31801ffecd6399c767037535f7a58301729d3d24f95640c9de4aaedc9a03a898",
+      "seed": 3
+    },
+    {
+      "condition": "C1R_randomized",
+      "identical": true,
+      "original_run": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "original_sha256": "d898f3c033eadafe26b764ade1e5f8519ac0f95929efc678cfd073e545f7672e",
+      "replicated_run": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "replicated_sha256": "d898f3c033eadafe26b764ade1e5f8519ac0f95929efc678cfd073e545f7672e",
+      "seed": 1
+    },
+    {
+      "condition": "C1R_randomized",
+      "identical": true,
+      "original_run": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "original_sha256": "fe985b598b68aef3358251845bc30a3f4e00bba4776d67ba7f2525a40a6b5ab6",
+      "replicated_run": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "replicated_sha256": "fe985b598b68aef3358251845bc30a3f4e00bba4776d67ba7f2525a40a6b5ab6",
+      "seed": 2
+    },
+    {
+      "condition": "C1R_randomized",
+      "identical": true,
+      "original_run": "artifacts/day13-corrected-execution/runs/day13-corrected-deterministic-deskops/runs/20261122T072438Z-day13-corrected-deterministic-deskops",
+      "original_sha256": "f6bed3734cbabebf2ba1b27f4f924fe241c5bd8f1193b1fdd88f60944e8308d6",
+      "replicated_run": "artifacts/day14-integrity-reproducibility/runs/day14-replicate-deskops/runs/20261122T073154Z-day14-replicate-deskops",
+      "replicated_sha256": "f6bed3734cbabebf2ba1b27f4f924fe241c5bd8f1193b1fdd88f60944e8308d6",
+      "seed": 3
+    }
+  ],
+  "different": 0,
+  "excluded_fields": [
+    "artifact_dir",
+    "duration_seconds",
+    "duration_ms",
+    "latency_ms"
+  ],
+  "identical": 12,
+  "status": "PASS"
+}

@@ -173,6 +173,28 @@ class MockState:
             products = products[:limit]
         return products
 
+    def list_users(self) -> list[dict[str, Any]]:
+        with self.lock:
+            return [deepcopy(user) for user in self.users.values()]
+
+    def create_user(self, *, name: str, email: str) -> dict[str, Any]:
+        with self.lock:
+            base = email.split("@", 1)[0] or name.strip().replace(" ", "").lower() or "user"
+            username = base
+            suffix = 2
+            while username in self.users:
+                username = f"{base}{suffix}"
+                suffix += 1
+            user = {
+                "id": len(self.users) + 1,
+                "username": username,
+                "name": name,
+                "email": email,
+                "role": "user",
+            }
+            self.users[username] = user
+            return deepcopy(user)
+
     def get_product(self, product_id: str, *, include_deleted: bool = False) -> dict[str, Any] | None:
         with self.lock:
             product = self.products.get(product_id)

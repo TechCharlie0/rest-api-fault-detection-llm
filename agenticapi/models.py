@@ -458,6 +458,7 @@ class ExperimentConfig:
     name: str = "default"
     condition_id: str = ""
     spec_path: str = "datasets/shop_openapi3.json"
+    mock_server: str = "shop"
     conditions: list[str] = field(
         default_factory=lambda: ["C0_legacy", "C1_schema", "C2_single_llm", "C3_multi_llm"]
     )

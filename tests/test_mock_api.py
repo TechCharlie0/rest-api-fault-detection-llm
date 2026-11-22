@@ -42,6 +42,37 @@ def test_health_and_login(live_server):
     assert response.json()["token"] == "token-alice"
 
 
+def test_v2_collection_operations(live_server):
+    assert call(live_server, "GET", "/health").status_code == 200
+    assert call(live_server, "GET", "/users", token="token-alice").status_code == 200
+    created_user = requests.post(
+        live_server.base_url + "/users",
+        data={"name": "V2 User", "email": "v2@example.com"},
+        files={"avatar": ("avatar.png", b"png", "image/png")},
+        headers={"Authorization": "Bearer token-alice"},
+        timeout=5,
+    )
+    assert created_user.status_code == 201
+    assert call(live_server, "GET", "/products").status_code == 200
+    created_product = call(
+        live_server,
+        "POST",
+        "/products",
+        token="token-admin",
+        json={"name": "V2 Widget", "price": 12.5, "description": "v2 product"},
+    )
+    assert created_product.status_code == 201
+    assert call(live_server, "GET", "/orders", token="token-alice").status_code == 200
+    created_order = call(
+        live_server,
+        "POST",
+        "/orders",
+        token="token-alice",
+        json={"product_id": 1, "quantity": 1},
+    )
+    assert created_order.status_code == 201
+
+
 def test_auth_required(live_server):
     assert call(live_server, "GET", "/orders").status_code == 401
     assert call(live_server, "GET", "/orders", token="token-expired").status_code == 401

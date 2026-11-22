@@ -1,0 +1,1093 @@
+{
+  "run_dir": "<repo-root>/artifacts/day8-second-dataset/runs/20261121T125027Z-day8-second-dataset",
+  "conditions": {
+    "C1_schema": {
+      "completed": 10,
+      "runs": 10,
+      "statuses": [
+        "COMPLETED"
+      ],
+      "no_opportunity_sets_observed": [
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ]
+      ],
+      "summary": {
+        "generated": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "valid": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "executed": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "unique_operations": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "clean_pass_rate": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "detection_rate": {
+          "mean": 0.3333,
+          "min": 0.3333,
+          "max": 0.3333
+        },
+        "detection_rate_with_opportunity": {
+          "mean": 0.6667,
+          "min": 0.6667,
+          "max": 0.6667
+        },
+        "f1": {
+          "mean": 0.8,
+          "min": 0.8,
+          "max": 0.8
+        },
+        "runtime_seconds": {
+          "mean": 0.2911,
+          "min": 0.1844,
+          "max": 0.5764
+        },
+        "llm_calls": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "faults_total": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "faults_detected": {
+          "mean": 2.0,
+          "min": 2,
+          "max": 2
+        },
+        "faults_no_opportunity": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "applicable_faults": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "errors": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    "C1R_randomized": {
+      "completed": 10,
+      "runs": 10,
+      "statuses": [
+        "COMPLETED"
+      ],
+      "no_opportunity_sets_observed": [
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ]
+      ],
+      "summary": {
+        "generated": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "valid": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "executed": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "unique_operations": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "clean_pass_rate": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "detection_rate": {
+          "mean": 0.3333,
+          "min": 0.3333,
+          "max": 0.3333
+        },
+        "detection_rate_with_opportunity": {
+          "mean": 0.6667,
+          "min": 0.6667,
+          "max": 0.6667
+        },
+        "f1": {
+          "mean": 0.8,
+          "min": 0.8,
+          "max": 0.8
+        },
+        "runtime_seconds": {
+          "mean": 0.1916,
+          "min": 0.1833,
+          "max": 0.2112
+        },
+        "llm_calls": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "faults_total": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "faults_detected": {
+          "mean": 2.0,
+          "min": 2,
+          "max": 2
+        },
+        "faults_no_opportunity": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "applicable_faults": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "errors": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    "C3_multi_llm": {
+      "completed": 10,
+      "runs": 10,
+      "statuses": [
+        "COMPLETED"
+      ],
+      "no_opportunity_sets_observed": [
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ]
+      ],
+      "summary": {
+        "generated": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "valid": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "executed": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "unique_operations": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "clean_pass_rate": {
+          "mean": 0.8571,
+          "min": 0.8571,
+          "max": 0.8571
+        },
+        "detection_rate": {
+          "mean": 0.3333,
+          "min": 0.3333,
+          "max": 0.3333
+        },
+        "detection_rate_with_opportunity": {
+          "mean": 0.6667,
+          "min": 0.6667,
+          "max": 0.6667
+        },
+        "f1": {
+          "mean": 0.8,
+          "min": 0.8,
+          "max": 0.8
+        },
+        "runtime_seconds": {
+          "mean": 265.6347,
+          "min": 254.396,
+          "max": 326.8025
+        },
+        "llm_calls": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "faults_total": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "faults_detected": {
+          "mean": 2.0,
+          "min": 2,
+          "max": 2
+        },
+        "faults_no_opportunity": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "applicable_faults": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "errors": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    "C4_no_planner": {
+      "completed": 10,
+      "runs": 10,
+      "statuses": [
+        "COMPLETED"
+      ],
+      "no_opportunity_sets_observed": [
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ]
+      ],
+      "summary": {
+        "generated": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "valid": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "executed": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "unique_operations": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "clean_pass_rate": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "detection_rate": {
+          "mean": 0.3333,
+          "min": 0.3333,
+          "max": 0.3333
+        },
+        "detection_rate_with_opportunity": {
+          "mean": 0.6667,
+          "min": 0.6667,
+          "max": 0.6667
+        },
+        "f1": {
+          "mean": 0.8,
+          "min": 0.8,
+          "max": 0.8
+        },
+        "runtime_seconds": {
+          "mean": 153.6835,
+          "min": 141.3439,
+          "max": 247.8878
+        },
+        "llm_calls": {
+          "mean": 2.0,
+          "min": 2,
+          "max": 2
+        },
+        "faults_total": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "faults_detected": {
+          "mean": 2.0,
+          "min": 2,
+          "max": 2
+        },
+        "faults_no_opportunity": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "applicable_faults": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "errors": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    "C5_no_validator": {
+      "completed": 10,
+      "runs": 10,
+      "statuses": [
+        "COMPLETED"
+      ],
+      "no_opportunity_sets_observed": [
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ]
+      ],
+      "summary": {
+        "generated": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "valid": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "executed": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "unique_operations": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "clean_pass_rate": {
+          "mean": 0.8571,
+          "min": 0.8571,
+          "max": 0.8571
+        },
+        "detection_rate": {
+          "mean": 0.3333,
+          "min": 0.3333,
+          "max": 0.3333
+        },
+        "detection_rate_with_opportunity": {
+          "mean": 0.6667,
+          "min": 0.6667,
+          "max": 0.6667
+        },
+        "f1": {
+          "mean": 0.8,
+          "min": 0.8,
+          "max": 0.8
+        },
+        "runtime_seconds": {
+          "mean": 346.4397,
+          "min": 246.3311,
+          "max": 468.1095
+        },
+        "llm_calls": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "faults_total": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "faults_detected": {
+          "mean": 2.0,
+          "min": 2,
+          "max": 2
+        },
+        "faults_no_opportunity": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "applicable_faults": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "errors": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    "D7_no_repair": {
+      "completed": 10,
+      "runs": 10,
+      "statuses": [
+        "COMPLETED"
+      ],
+      "no_opportunity_sets_observed": [
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ]
+      ],
+      "summary": {
+        "generated": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "valid": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "executed": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "unique_operations": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "clean_pass_rate": {
+          "mean": 0.8571,
+          "min": 0.8571,
+          "max": 0.8571
+        },
+        "detection_rate": {
+          "mean": 0.3333,
+          "min": 0.3333,
+          "max": 0.3333
+        },
+        "detection_rate_with_opportunity": {
+          "mean": 0.6667,
+          "min": 0.6667,
+          "max": 0.6667
+        },
+        "f1": {
+          "mean": 0.8,
+          "min": 0.8,
+          "max": 0.8
+        },
+        "runtime_seconds": {
+          "mean": 402.1707,
+          "min": 343.211,
+          "max": 493.0032
+        },
+        "llm_calls": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "faults_total": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "faults_detected": {
+          "mean": 2.0,
+          "min": 2,
+          "max": 2
+        },
+        "faults_no_opportunity": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "applicable_faults": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "errors": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    "D7_execution_feedback": {
+      "completed": 10,
+      "runs": 10,
+      "statuses": [
+        "COMPLETED"
+      ],
+      "no_opportunity_sets_observed": [
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ]
+      ],
+      "summary": {
+        "generated": {
+          "mean": 8.0,
+          "min": 8,
+          "max": 8
+        },
+        "valid": {
+          "mean": 8.0,
+          "min": 8,
+          "max": 8
+        },
+        "executed": {
+          "mean": 8.0,
+          "min": 8,
+          "max": 8
+        },
+        "unique_operations": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "clean_pass_rate": {
+          "mean": 0.875,
+          "min": 0.875,
+          "max": 0.875
+        },
+        "detection_rate": {
+          "mean": 0.3333,
+          "min": 0.3333,
+          "max": 0.3333
+        },
+        "detection_rate_with_opportunity": {
+          "mean": 0.6667,
+          "min": 0.6667,
+          "max": 0.6667
+        },
+        "f1": {
+          "mean": 0.8,
+          "min": 0.8,
+          "max": 0.8
+        },
+        "runtime_seconds": {
+          "mean": 651.5819,
+          "min": 507.8731,
+          "max": 883.1226
+        },
+        "llm_calls": {
+          "mean": 5.0,
+          "min": 5,
+          "max": 5
+        },
+        "faults_total": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "faults_detected": {
+          "mean": 2.0,
+          "min": 2,
+          "max": 2
+        },
+        "faults_no_opportunity": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "applicable_faults": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "errors": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    "C8_status_oracle": {
+      "completed": 10,
+      "runs": 10,
+      "statuses": [
+        "COMPLETED"
+      ],
+      "no_opportunity_sets_observed": [
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ],
+        [
+          "L03",
+          "L05",
+          "L06"
+        ]
+      ],
+      "summary": {
+        "generated": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "valid": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "executed": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "unique_operations": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7
+        },
+        "clean_pass_rate": {
+          "mean": 0.8571,
+          "min": 0.8571,
+          "max": 0.8571
+        },
+        "detection_rate": {
+          "mean": 0.1667,
+          "min": 0.1667,
+          "max": 0.1667
+        },
+        "detection_rate_with_opportunity": {
+          "mean": 0.3333,
+          "min": 0.3333,
+          "max": 0.3333
+        },
+        "f1": {
+          "mean": 0.5,
+          "min": 0.5,
+          "max": 0.5
+        },
+        "runtime_seconds": {
+          "mean": 1276.9321,
+          "min": 360.3498,
+          "max": 2327.1484
+        },
+        "llm_calls": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "faults_total": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "faults_detected": {
+          "mean": 1.0,
+          "min": 1,
+          "max": 1
+        },
+        "faults_no_opportunity": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3
+        },
+        "applicable_faults": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6
+        },
+        "errors": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    }
+  }
+}

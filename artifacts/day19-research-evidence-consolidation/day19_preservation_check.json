@@ -1,0 +1,58 @@
+{
+  "day19_artifact_files": [
+    "artifacts/day19-research-evidence-consolidation/CLAIM_EVIDENCE_LEDGER.csv",
+    "artifacts/day19-research-evidence-consolidation/DATA_AVAILABILITY_STATEMENT.md",
+    "artifacts/day19-research-evidence-consolidation/EVIDENCE_MATRIX.md",
+    "artifacts/day19-research-evidence-consolidation/LIMITATIONS.md",
+    "artifacts/day19-research-evidence-consolidation/PAPER_OUTLINE.md",
+    "artifacts/day19-research-evidence-consolidation/REPRODUCIBILITY_STATEMENT.md",
+    "artifacts/day19-research-evidence-consolidation/RESULTS_SECTION_DRAFT.md",
+    "artifacts/day19-research-evidence-consolidation/SUPPORTED_CLAIMS.md",
+    "artifacts/day19-research-evidence-consolidation/UNSUPPORTED_CLAIMS.md"
+  ],
+  "delta_from_day12_baseline": {
+    "added_count": 719,
+    "changed": [
+      ".mypy_cache/3.12/agenticapi/evaluation/deskops_domain.data.json",
+      ".mypy_cache/3.12/agenticapi/evaluation/deskops_domain.meta.json",
+      ".mypy_cache/3.12/agenticapi/evaluation/domains.meta.json",
+      ".mypy_cache/3.12/agenticapi/evaluation/ground_truth.data.json",
+      ".mypy_cache/3.12/agenticapi/evaluation/ground_truth.meta.json",
+      ".mypy_cache/3.12/agenticapi/evaluation/metrics.meta.json",
+      ".pytest_cache/v/cache/nodeids",
+      "agenticapi/evaluation/__pycache__/deskops_domain.cpython-314.pyc",
+      "agenticapi/evaluation/__pycache__/ground_truth.cpython-314.pyc",
+      "agenticapi/evaluation/deskops_domain.py",
+      "agenticapi/evaluation/ground_truth.py",
+      "docs/evaluation.md"
+    ],
+    "changed_count": 12,
+    "removed_count": 0
+  },
+  "historical_hashes": {
+    "changed": [],
+    "missing": [],
+    "present": 16,
+    "unchanged": 16
+  },
+  "important_hashes": {
+    "changed": [
+      "agenticapi/evaluation/ground_truth.py",
+      "agenticapi/evaluation/deskops_domain.py",
+      "docs/evaluation.md"
+    ],
+    "missing": [],
+    "present": 45,
+    "unchanged": 42
+  },
+  "manifest": {
+    "file_count": 20263,
+    "sha256": "54e92cbef78b249367ce1bbc38b5521e96c2d53bb7c39da094734f3862de0de8"
+  },
+  "status_counts": {
+    "deleted": 0,
+    "entries": 10900,
+    "modified": 29,
+    "untracked": 10871
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "delta_from_day12_baseline": {
+    "added_count": 708,
+    "changed": [
+      ".mypy_cache/3.12/agenticapi/evaluation/deskops_domain.data.json",
+      ".mypy_cache/3.12/agenticapi/evaluation/deskops_domain.meta.json",
+      ".mypy_cache/3.12/agenticapi/evaluation/domains.meta.json",
+      ".mypy_cache/3.12/agenticapi/evaluation/ground_truth.data.json",
+      ".mypy_cache/3.12/agenticapi/evaluation/ground_truth.meta.json",
+      ".mypy_cache/3.12/agenticapi/evaluation/metrics.meta.json",
+      ".pytest_cache/v/cache/nodeids",
+      "agenticapi/evaluation/__pycache__/deskops_domain.cpython-314.pyc",
+      "agenticapi/evaluation/__pycache__/ground_truth.cpython-314.pyc",
+      "agenticapi/evaluation/deskops_domain.py",
+      "agenticapi/evaluation/ground_truth.py",
+      "docs/evaluation.md"
+    ],
+    "changed_count": 12,
+    "removed_count": 0
+  },
+  "historical_hashes": {
+    "changed": [],
+    "missing": [],
+    "present": 16,
+    "unchanged": 16
+  },
+  "important_hashes": {
+    "changed": [
+      "agenticapi/evaluation/ground_truth.py",
+      "agenticapi/evaluation/deskops_domain.py",
+      "docs/evaluation.md"
+    ],
+    "missing": [],
+    "present": 45,
+    "unchanged": 42
+  },
+  "manifest": {
+    "file_count": 20252,
+    "sha256": "5409ed4b289a1d8869c1e8822f803a3850df50220376b6e6e3d06f055a4ef451"
+  },
+  "status_counts": {
+    "deleted": 0,
+    "entries": 10889,
+    "modified": 29,
+    "untracked": 10860
+  }
+}

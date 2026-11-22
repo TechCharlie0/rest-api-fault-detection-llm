@@ -1,0 +1,14 @@
+{
+  "status": "LIMITATION_CONFIRMED",
+  "run_root": "artifacts/day13-corrected-execution/runs/day12_corrected_shop_v2/runs/20261122T065203Z-day12_corrected_shop_v2",
+  "local_model": "qwen2.5:1.5b",
+  "provider": "ollama",
+  "base_url": "http://127.0.0.1:11434",
+  "observed": [
+    "C3_multi_llm seed-1/2/3 BLOCKED after 5 LLM calls each with Ollama read timeouts at 180 seconds",
+    "C4_no_planner seed-1 directory exists without condition_result.json when the 30-minute execution window expired",
+    "Remaining C5_no_validator, D7_no_repair, D7_execution_feedback, and C8_status_oracle condition-seeds were not attempted in that run"
+  ],
+  "preservation": "Partial run directory preserved; no retry reused or overwrote it.",
+  "decision": "Do not continue LLM matrix execution under the current timeout/resource configuration. Use deterministic completed runs as corrected evidence and record LLM ablations as blocked."
+}

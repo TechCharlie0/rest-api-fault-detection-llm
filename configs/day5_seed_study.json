@@ -1,0 +1,16 @@
+{
+  "name": "day5-seed-study",
+  "spec_path": "datasets/shop_openapi3_v2.json",
+  "conditions": [
+    "C1_schema",
+    "C1R_randomized"
+  ],
+  "seeds": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "output_dir": "artifacts/day5-seed-study",
+  "max_cases_per_operation": 8,
+  "max_repairs": 2,
+  "max_llm_calls": 60,
+  "max_cost_usd": 0.0,
+  "allow_llm_fallback": false,
+  "notes": "Day 5 reproducibility study: C1_schema vs C1R_randomized across ten independent seeds on the aligned v2 specification; canonical oracle, deterministic provider."
+}

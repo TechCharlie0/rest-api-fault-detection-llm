@@ -20,6 +20,96 @@ checker functions interpret them against the runtime case fields.
 from __future__ import annotations
 
 from collections.abc import Callable
+from dataclasses import dataclass
+
+
+@dataclass(frozen=True)
+class OracleVariant:
+    """Deterministic injected defect in the spec-derived oracle.
+
+    ``canonical`` is the backward-compatible default and preserves the
+    existing status/schema/business-rule behavior exactly.  The other
+    variants are audit controls: they change only how outcomes are judged,
+    never the injected faults or their ground-truth definitions.
+    """
+
+    variant_id: str
+    description: str
+    skip_schema: bool = False
+    skip_rules: bool = False
+    require_exact_status: bool = False
+    force_schema: bool = False
+    force_rules: bool = False
+    blind_techniques: frozenset[str] = frozenset()
+    bias_techniques: frozenset[str] = frozenset()
+    bias_statuses: frozenset[int] = frozenset()
+
+
+ORACLE_VARIANTS: dict[str, OracleVariant] = {
+    "canonical": OracleVariant(
+        variant_id="canonical",
+        description=(
+            "Unmodified spec-derived oracle: canonical status equivalences, "
+            "schema checks in schema/full modes, and business-rule checks in full mode."
+        ),
+    ),
+    "status_only": OracleVariant(
+        variant_id="status_only",
+        description=(
+            "Status checks only; schema validation and business-rule checks are skipped. "
+            "Canonical status equivalences remain in force."
+        ),
+        skip_schema=True,
+        skip_rules=True,
+    ),
+    "too_strong": OracleVariant(
+        variant_id="too_strong",
+        description=(
+            "Requires exact expected status codes, disables canonical 400/422 and "
+            "auth 401/403 equivalences, and always applies schema and business-rule checks."
+        ),
+        require_exact_status=True,
+        force_schema=True,
+        force_rules=True,
+    ),
+    "auth_blind": OracleVariant(
+        variant_id="auth_blind",
+        description=(
+            "All status, schema, and rule checks are skipped for AUTH and AUTHZ cases; "
+            "execution errors are still reported."
+        ),
+        blind_techniques=frozenset({"auth", "authz"}),
+    ),
+    "state_blind": OracleVariant(
+        variant_id="state_blind",
+        description=(
+            "All status, schema, and rule checks are skipped for STATEFUL and IDEMPOTENCY "
+            "cases, and business-rule checks are skipped globally; execution errors are "
+            "still reported."
+        ),
+        skip_rules=True,
+        blind_techniques=frozenset({"stateful", "idempotency"}),
+    ),
+    "false_positive_bias": OracleVariant(
+        variant_id="false_positive_bias",
+        description=(
+            "After canonical checks, any NEGATIVE, BOUNDARY, AUTH, or AUTHZ case, or any "
+            "case expecting status 400/401/403/404/422, is forced to FAIL with "
+            "failure_kind='oracle_bias'."
+        ),
+        bias_techniques=frozenset({"negative", "boundary", "auth", "authz"}),
+        bias_statuses=frozenset({400, 401, 403, 404, 422}),
+    ),
+}
+
+
+def oracle_variant_by_id(variant_id: str) -> OracleVariant:
+    try:
+        return ORACLE_VARIANTS[variant_id]
+    except KeyError as exc:
+        known = ", ".join(ORACLE_VARIANTS)
+        raise KeyError(f"unknown oracle variant {variant_id!r}; expected one of: {known}") from exc
+
 
 # ------------------------------------------------------------------
 # Ground‑truth mapping (reference only).
