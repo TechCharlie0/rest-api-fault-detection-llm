@@ -1,4 +1,4 @@
-# Feedback-Driven Multi-Agent LLM Systems for REST API Fault Detection
+# Evaluating Feedback-Driven Multi-Agent LLMs for REST API Fault Detection
 
 ## Current status (verified through Day 20)
 
@@ -1070,7 +1070,7 @@ via relative links from the README and from each other.
 If you find this research implementation useful, you may cite it as an unpublished research project:
 
 ```
-Kandel, I. (2026). Beyond Schema-Based Testing: An Empirical Evaluation of Feedback-Driven Multi-Agent LLM Systems for REST API Fault Detection [Unpublished research implementation].
+Kandel, I. (2026). Evaluating Feedback-Driven Multi-Agent LLMs for REST API Fault Detection [Unpublished research implementation].
 https://github.com/TechCharlie0/rest-api-fault-detection-llm
 ```
 
