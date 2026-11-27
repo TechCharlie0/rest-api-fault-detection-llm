@@ -146,6 +146,11 @@ inferential statistical tests are reported.
 
 ## System Architecture
 
+![AgenticAPI system architecture](docs/diagrams/system_architecture.png)
+
+<details>
+<summary>Mermaid source for the system architecture</summary>
+
 ```mermaid
 flowchart TD
     %% Data sources
@@ -189,6 +194,8 @@ flowchart TD
     style Oracle fill:#ffe0b2,stroke:#ffa000,stroke-width:2px
     style Metrics_Computer fill:#e8f4fc,stroke:#2c5aa0,stroke-width:2px
 ```
+
+</details>
 
 ### Architecture overview
 
@@ -240,6 +247,11 @@ flowchart TD
 
 ### Deterministic condition workflow (C0_legacy, C1_schema, C1R_randomized)
 
+![Deterministic condition workflow](docs/diagrams/deterministic_workflow.png)
+
+<details>
+<summary>Mermaid source for the deterministic workflow</summary>
+
 ```mermaid
 flowchart TD
     A["Load OpenAPI spec"] --> B["Build operation graph"]
@@ -262,7 +274,14 @@ flowchart TD
     style I fill:#d4e6f1
 ```
 
+</details>
+
 ### Multi-agent LLM condition workflow (C2–C8, when an LLM provider is enabled)
+
+![Multi-agent LLM condition workflow](docs/diagrams/llm_workflow.png)
+
+<details>
+<summary>Mermaid source for the multi-agent LLM workflow</summary>
 
 ```mermaid
 flowchart TD
@@ -288,6 +307,8 @@ flowchart TD
     style I fill:#d4e6f1
     style J fill:#d4e6f1
 ```
+
+</details>
 
 ### Feedback loop
 
